@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.18.0 (2026-12-19)
+
+New `populate` command: enemies, treasure and checkpoints placed by Dijkstra depth from the start, with `--ramp`, `--safe` and `--range` pacing stats. A golden test now pins every grid generator. No seeded output moved.
+
 ## 0.17.0 (2026-12-19)
 
 New `mission` generator: a Dormans mission graph built by rewrite rules and embedded on a grid of rooms, with two keyed doors that are true gates. No seeded output of other commands moved.

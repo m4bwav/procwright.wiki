@@ -556,6 +556,19 @@ python pcg.py loot crit.json -n 10000 --seed 1 --mode prd --stats
 {"n": 10000, "counts": {"crit": 2018, "miss": 7982}, "longest_drought": {"crit": 12, "miss": 4}}
 ```
 
+### populate
+
+Encounter placement on any level grid. Since 0.18.0. Depth is the Dijkstra distance from `S` (or the first floor cell). Checkpoints `P` go at even depth fractions, treasure `$` is weighted by depth and favours dead ends, and enemies `m` are weighted by (depth/max)^`--ramp` outside a `--safe` radius, with a gap of two tiles between items. Only `.` is overwritten, so connectivity holds. Pass a grid file or `--gen NAME` with the usual `--seed`, `--width`, `--height`; `--range N` with `--gen` reports pacing over seeds 1..N instead of a grid.
+
+```sh
+python pcg.py populate --gen cave --seed 3 --width 40 --height 16
+python pcg.py populate --gen cave --range 5
+```
+
+```json
+{"seeds": 5, "enemies_placed_min": 2, "treasure_placed_min": 4, "far_third_share_p50": 0.375, "enemy_depth_p50": 0.588, "min_enemy_depth": 0.152, "treasure_dead_end_share": 0.05}
+```
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).
