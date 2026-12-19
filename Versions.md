@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.17.0 (2026-12-19)
+
+New `mission` generator: a Dormans mission graph built by rewrite rules and embedded on a grid of rooms, with two keyed doors that are true gates. No seeded output of other commands moved.
+
 ## 0.16.0 (2026-12-18)
 
 New `cyclic` generator: a Dormans lock-and-key cycle with a one-way valve (`>` or `<`) on a sieve room tree. `keylock` honours valves and `range` reports `valves`. No seeded output of other commands moved.

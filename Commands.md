@@ -238,6 +238,48 @@ python pcg.py keylock cy.txt
 {"solvable": true, "steps": 33, "keys_used": ["a"]}
 ```
 
+### mission
+
+Mission graph rendered onto rooms, after Joris Dormans: the mission comes first, then the space. Since 0.17.0. A rewrite grammar builds the graph: a chain S, five task rooms, E; the `lock` rule turns a main-path edge into door `A` or `B` and hangs its key as a side room before it; the `loop` rule adds a four-room cycle beside an open edge (grids only embed even cycles). The graph is embedded on 7-tile cells by backtracking, one room per node and one corridor per edge, so locks stay true gates. If the graph does not fit, loops, then locks, then length are dropped. In Python, `pcg.mission_graph(seed, length, locks, loops)` returns the graph itself. Options as for `cave`; `range mission` adds `locks` and `solve_steps`.
+
+```sh
+python pcg.py mission --seed 4 --width 61 --height 33 --out m.txt
+python pcg.py keylock m.txt
+```
+
+```text
+########......###############################################
+########......###############################################
+########......###############################################
+########......###############################################
+########.....a###############################################
+##########.##################################################
+#.....###....###....##.....##################################
+#.....###....###....##.b...##################################
+#...................##.....##################################
+#.....###....###....##.....##################################
+#.....###....###....##.....##################################
+#.....####.#####.S..####.####################################
+###.######.#############.####################################
+##....###.....##########.####################################
+##....###.....##....###.....#################################
+##...................A......#################################
+##....###.....##....###.....#################################
+##....###.....##....###.....#################################
+#########.....###.#####.....#################################
+##########.######.######B####################################
+#########.....#.....##.....###....###########################
+#########.....#.....##.....###....###########################
+#########...........##............###########################
+#########.....#.....##.....###..E.###########################
+#########.....#.....##.....###....###########################
+#########.....#.....##.....##################################
+```
+
+```json
+{"solvable": true, "steps": 79, "keys_used": ["a", "b"]}
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
