@@ -841,6 +841,41 @@ python pcg.py prefab --range 20
 {"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
 ```
 
+### history
+
+Faction history on a region graph, as a dated chronicle. Since 0.36.0. `--regions` seeded points are joined to their 2 nearest neighbours, and `--factions` factions rise on random regions. Each year factions settle free neighbouring regions, bordering factions declare war, ally or betray an alliance, wars end in peace or roll a battle weighted by power, land and allies (the winner takes a border region), a faction with no land falls, and a faction of 4 or more regions may split, the rebels taking a region and a neighbour and starting at war with their parent. Event kinds: `found settle war peace alliance betrayal conquest fall split secede`. `--json` prints the map, the factions (founded, fell, parent) and the chronicle; `--out` writes to a file.
+
+```sh
+python pcg.py history --seed 1
+```
+
+```text
+Year 0: Athquelfal rose in region 11.
+Year 0: Elwenor rose in region 8.
+Year 0: Ondgor rose in region 12.
+Year 0: Gorzanmar rose in region 14.
+Year 2: Ondgor settled region 2.
+Year 4: Ondgor settled region 13.
+Year 5: Gorzanmar settled region 4.
+Year 5: Ondgor and Gorzanmar swore an alliance.
+...
+Year 47: region 3 left Gorzanmar for Normar.
+Year 49: Normar took region 6 from Gorzanmar.
+Year 52: Harlorgor declared war on Normar.
+Year 52: Harlorgor took region 14 from Normar.
+Year 53: Harlorgor took region 6 from Normar.
+```
+
+`--stats` and `--range N` replay the chronicle on their own and count rule breaks: a year going back, an event naming a fallen or unknown faction, a claim on a region that is not adjacent, a conquest outside a war, peace without war, betrayal without an alliance, a fall while still holding land, or a replayed map or survivor list that differs from the final state.
+
+```sh
+python pcg.py history --range 50
+```
+
+```json
+{"seeds": 50, "rule_breaks": 0, "distinct": 50, "survivors": {"min": 1, "p50": 4, "max": 7}, "factions_ever": {"min": 7, "p50": 14, "max": 21}, "events": {"min": 66, "p50": 145, "max": 204}, "kinds": {"alliance": 595, "betrayal": 354, "conquest": 2260, "fall": 481, "found": 200, "peace": 737, "secede": 474, "settle": 600, "split": 491, "war": 797}}
+```
+
 ### sokoban
 
 Box-pushing puzzles, each proven solvable. Since 0.35.0. A room gets border walls and scattered interior walls (largest region kept), `--boxes` boxes start on goals, and `--pulls` reverse moves scramble them (walk, or pull the box behind you). Every candidate then goes through a push-optimal BFS solver (state = box set plus the smallest cell the player can reach; dead cells pruned); the fewest pushes is the difficulty, and of `--tries` rooms the hardest wins. Output is XSB text: `#` wall, `.` goal, `$` box, `*` box on goal, `@` player, `+` player on goal. `--json` adds the push list (`6,5U` = push the box at 6,5 up), `--solve level.xsb` solves your own level, `--limit` caps solver states.

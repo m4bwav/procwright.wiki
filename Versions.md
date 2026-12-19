@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.36.0 (2026-12-19)
+
+`history` command: factions on a region graph over N years (settle, war, conquest, alliance, betrayal, split, fall) as a dated chronicle, with `--stats`/`--range` replay checks that no fallen faction acts and every event names live factions (`pcg.history`, `pcg.history_stats`, `pcg.history_text`). No existing output moved.
+
 ## 0.35.0 (2026-12-19)
 
 `sokoban` command: box-pushing puzzles by reverse play, each proven solvable by a push-optimal BFS, minimum pushes as difficulty, `--solve` for your own levels, `--range` replay and re-solve check (`pcg.sokoban`, `pcg.soko_solve`, `pcg.sokoban_stats`). No existing output moved.
