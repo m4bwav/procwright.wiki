@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.15.0 (2026-12-18)
+
+New `lockkey` generator: a lock-and-key dungeon on a sieve room tree with a start, an exit and up to three keyed doors, each a true gate. `range` reports `locks` and `solve_steps` for any grid with `S` and `E`. No seeded output of other commands moved.
+
+## 0.14.0 (2026-12-18)
+
+New `ruin` generator (sieve rooms after three weathering passes) and the `weather` pass in Python, after rhinoc/xprite-phase: exposed walls crumble first, floor never returns to wall, the map stays one region. No seeded output of other commands moved.
+
 ## 0.13.0 (2026-12-18)
 
 New `sieve` generator: polyomino room sieving, one blob cut into irregular rooms joined by doors. Works with `range` and `sheet`. No seeded output of other commands moved.

@@ -136,6 +136,71 @@ python pcg.py sieve --seed 7 --width 33 --height 17
 #################################
 ```
 
+### ruin
+
+Ruined dungeon. Since 0.14.0. A `sieve` room layout, then three `weather` passes: each pass an inner wall tile crumbles to floor with chance 35% times the share of its eight neighbours that are floor, and only if it touches floor orthogonally. Exposed corners and thin walls go first, solid rock stays, floor never turns back to wall and the border is never touched, so the map stays one region and no sealed pockets appear. Options as for `cave`; works with `range ruin` and `sheet ruin`. In Python, `pcg.weather(grid, seed, passes=3, strength=35)` applies the same decay to any grid.
+
+```sh
+python pcg.py ruin --seed 7 --width 33 --height 17
+```
+
+```text
+#################################
+#####################...........#
+#####################...........#
+#####################...........#
+###############.#####...........#
+#############...................#
+#############...................#
+#############...................#
+##########.#.#...#.##.##..####..#
+#########....##.####........#...#
+########.....########.......#...#
+########....########............#
+#########...#.####.##....#.##...#
+#########...#.......#....###....#
+#########...#...........#####...#
+#########...............#####...#
+#################################
+```
+
+### lockkey
+
+Lock-and-key dungeon, built mission first (Dormans). Since 0.15.0. A `sieve` room tree gets a start `S` in a random room and an exit `E` in the room farthest from it. Up to three doors `A`, `B`, `C` sit on tree edges spread along the S-to-E path; key `a` opens `A` and so on. Each key lies in a room the previous door opens but before its own door, side branches first, so the player detours. Rooms join only through one-tile doors in a tree, so every door is a true gate: the map is solvable, and removing any key makes it unsolvable. Check one with `keylock`. Options as for `cave`; `range lockkey` adds `locks` and `solve_steps` (the shortest full solve, keys included).
+
+```sh
+python pcg.py lockkey --seed 3 --width 41 --height 21 --out lk.txt
+python pcg.py keylock lk.txt
+```
+
+```text
+#########################################
+#########..E#.......#####.......#.......#
+#########...#.......#####.......#.......#
+#########...Cc......#####.........S.....#
+##################B######.......#.#######
+#################..b....#.......#...#...#
+#################.......#.......#.......#
+#################.......A.......#...#...#
+###############################.#####...#
+#########################...........#...#
+#########################...........#...#
+#########################...........#...#
+#########################...........##.##
+#####################...#...........#...#
+#####################...#...........#...#
+#####################...............#...#
+#####################...#.####.##########
+#####################...#...#..........a#
+#####################...#...#.......#...#
+#####################...#...#.......#...#
+#########################################
+```
+
+```json
+{"solvable": true, "steps": 73, "keys_used": ["a", "b", "c"]}
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
