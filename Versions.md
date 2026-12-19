@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.65.0 (2026-12-19)
+
+New `hashi` command: bridges puzzles from a grown island network, each kept only when the search finds exactly one bridging (count tested against brute force), `--solve` for your own. Other outputs unchanged.
+
 ## 0.53.0 (2026-12-19)
 
 New `nonogram` command: picross puzzles repaired until line solving alone finds the picture, so each is unique with no guessing; solution count re-checked by search (tested against brute force), `--solve` for your own clues. Other outputs unchanged.

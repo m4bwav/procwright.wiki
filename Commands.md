@@ -1332,6 +1332,31 @@ python pcg.py autotile map.txt --terrain "~,.,^#" --out tiles.txt --png tiles.pn
 
 Over 20 seeds at 60x30 the edge set reaches 16 of 16 tiles on cave and ruin, and the corner set 16 on ruin, 15 on cave, 14 on sieve and 13 on maze, all with 0 rule breaks.
 
+### hashi (bridges puzzles)
+
+Hashiwokakero: connect numbered islands with single or double straight bridges so every island has its number, no bridges cross, and all islands join up. `hashi` grows a spanning network (each new island lands 2+ cells away over open water, never beside another island), writes each island's bridge total, and keeps the try only when the search finds exactly one bridging. Grade: easy when propagation alone solves it, medium or hard by search nodes per island.
+
+```sh
+python pcg.py hashi --seed 1
+python pcg.py hashi --seed 3 --blank --out puzzle.txt
+python pcg.py hashi --solve puzzle.txt
+python pcg.py hashi --range 20 --width 13 --height 13 --islands 30
+```
+
+```text
+2.3-3..1.
+H.H.H..|.
+3.H.3-2|.
+|.H...||.
+|.H...1|.
+5=5----3.
+H......|.
+H.1----2.
+2........
+```
+
+`-`/`|` are single bridges, `=`/`H` double. `--solve` reads rows of island totals (1-8, `.` for water) and prints the solution count and bridges; exit 0 only when unique. Over 20 seeds at 13x13 with 30 islands: 20 made, 0 rule breaks, 20 distinct, 13 easy and 7 medium.
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).
