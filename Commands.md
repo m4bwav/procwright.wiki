@@ -244,7 +244,7 @@ Mission graph rendered onto rooms, after Joris Dormans: the mission comes first,
 
 ```sh
 python pcg.py mission --seed 4 --width 61 --height 33 --out m.txt
-python pcg.py keylock m.txt
+python pcg.py keylock m.txt   # sample below drops all-wall rows
 ```
 
 ```text
