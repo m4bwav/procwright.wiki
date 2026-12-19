@@ -227,3 +227,39 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [Creatures from body parts](Generator-creature)
 
 ![creature](images/creature.svg)
+
+## [Item affixes (prefix and suffix rolls)](Generator-affix)
+
+![affix](images/affix.svg)
+
+## [Loot tables: roll, shuffle bag, pseudo-random distribution](Generator-loot)
+
+![loot](images/loot.svg)
+
+## [Tetris piece randomizers](Generator-pieces)
+
+![pieces](images/pieces.svg)
+
+## [Card decks with a mana curve](Generator-cards)
+
+![cards](images/cards.svg)
+
+## [Cocktail recipes from family templates](Generator-cocktail)
+
+![cocktail](images/cocktail.svg)
+
+## [Drum rhythms and a melody](Generator-rhythm)
+
+![rhythm](images/rhythm.svg)
+
+## [Four-part chord progressions](Generator-chords)
+
+![chords](images/chords.svg)
+
+## [Whole planets (planet.py)](Generator-planet)
+
+![planet](images/planet.png)
+
+## [3D voxel caves (voxcave.py)](Generator-voxcave)
+
+![voxcave](images/voxcave.png)

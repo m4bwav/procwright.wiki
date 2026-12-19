@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="334">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py cards --seed 1</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Keen Champion          1 common    minion 1/1 Taunt</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">1x Cinder Oracle          1 rare      minion 2/2 </text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Night Mender           2 rare      minion 1/1 Battlecry: Give a minion +2/+2.</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Dusk Familiar          2 rare      minion 1/1 Taunt Battlecry: Deal 3 damage.</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Keen Covenant          2 common    spell      Give a minion +2/+2. Gain 2 armor.</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Iron Covenant          3 epic      spell      Give a minion +4/+4.</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Night Ranger           3 common    minion 2/4 Battlecry: Restore 3 health.</text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Storm Champion         3 common    minion 4/1 Lifesteal Stealth</text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">1x Ashen Covenant I       4 legendary spell      Give a minion +4/+4. Deal 3 damage.</text>
+<text x="8" y="188" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Brazen Nova            4 common    spell      Gain 10 armor. Give a minion +1/+1.</text>
+<text x="8" y="204" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Vale Juggernaut        4 common    minion 1/3 Ranged Battlecry: Give a minion +2/+2.</text>
+<text x="8" y="220" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Jade Golem             5 rare      minion 5/5 Charge</text>
+<text x="8" y="236" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">1x Storm Drake I          5 rare      minion 6/6 </text>
+<text x="8" y="252" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Ember Nomad            5 common    minion 6/4 Taunt</text>
+<text x="8" y="268" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">1x Oath Knight            6 common    minion 4/2 Battlecry: Gain 10 armor.</text>
+<text x="8" y="284" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Rune Golem             6 common    minion 4/6 Charge Taunt</text>
+<text x="8" y="300" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">2x Oath Familiar I        8 rare      minion 10/7 Taunt</text>
+<text x="8" y="316" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">{"cards": 30, "curve": [3, 6, 6, 5, 5, 3, 2], "mean_cost": 3.73, "curve_error": 0.033, "m...</text>
+</svg>

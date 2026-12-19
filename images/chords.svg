@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="158">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py chords --seed 1  (C major, authentic cadence)</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">      I      iii    vi     ii     V      I      V      I    </text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">S     C5     B4     C5     D5     D5     E5     D5     E5   </text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">A     E4     E4     E4     F4     G4     G4     G4     G4   </text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">T     G3     G3     A3     A3     B3     C4     B3     C4   </text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">B     C3     E3     A2     D3     G3     C4     G3     C4   </text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve"></text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">parallels 0  crossings 0  illegal moves 0</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="142">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py rhythm --seed 1  (A3 minor)</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">kick    x...x...x...x...x...x...x...x...</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">snare   ....x.......x.......x.......x...</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">hat     ..x.x.x..x.x.x.x..x.x.x..x.x.x.x</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">melody  ..x..x..x..x..x...x..x..x..x..x.</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve"></text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">melody  A4 D5 E5 E5 D5 F5 C5 D5 C5 A4</text>
+</svg>

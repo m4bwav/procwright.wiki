@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="158">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py cocktail --seed 1</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Rye Ledger (stirred, stirred)</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2 oz      rye whiskey</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1 oz      sweet vermouth</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  0.25 oz   maraschino</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2 dashes  orange bitters</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  Stir with ice 30 s, strain into a nick and nora. Garnish: rosemary sprig.</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">{"family": "stirred", "method": "stirred", "ingredients": 4, "harmony": 1.0, "volume_oz":...</text>
+</svg>

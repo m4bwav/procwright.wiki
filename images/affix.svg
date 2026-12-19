@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="238">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py affix affixes.json --seed 3 -n 12</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">magic      Sturdy Axe of the Fox        dexterity +5, durability % +23</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Sharp Sword                  physical damage % +7</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">magic      Frozen Axe of the Fox        cold damage +3, dexterity +3</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Bow                          -</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Sword                        -</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">magic      Sharp Sword of the Bear      strength +3, physical damage % +12</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">rare       Sturdy Bow of Haste          durability % +19, physical damage % +10, attack s...</text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Sharp Sword                  physical damage % +5</text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">magic      Sharp Axe of the Bear        strength +4, physical damage % +11</text>
+<text x="8" y="188" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Axe                          -</text>
+<text x="8" y="204" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Sturdy Axe                   durability % +12</text>
+<text x="8" y="220" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">common     Bow                          -</text>
+</svg>

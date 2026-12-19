@@ -449,3 +449,75 @@ python skills/procwright/scripts/pcg.py creature --seed 1
 ```
 
 See [Creatures from body parts](Generator-creature).
+
+## Item affixes (prefix and suffix rolls)
+
+```
+python skills/procwright/scripts/pcg.py affix skills/procwright/examples/affixes.json --seed 3 -n 12
+```
+
+See [Item affixes (prefix and suffix rolls)](Generator-affix).
+
+## Loot tables: roll, shuffle bag, pseudo-random distribution
+
+```
+python skills/procwright/scripts/pcg.py loot skills/procwright/examples/loot.json --seed 1 -n 200 --mode bag --stats
+```
+
+See [Loot tables: roll, shuffle bag, pseudo-random distribution](Generator-loot).
+
+## Tetris piece randomizers
+
+```
+python skills/procwright/scripts/pcg.py pieces --seed 1 -n 42 --mode bag7
+```
+
+See [Tetris piece randomizers](Generator-pieces).
+
+## Card decks with a mana curve
+
+```
+python skills/procwright/scripts/pcg.py cards --seed 1
+```
+
+See [Card decks with a mana curve](Generator-cards).
+
+## Cocktail recipes from family templates
+
+```
+python skills/procwright/scripts/pcg.py cocktail --seed 1
+```
+
+See [Cocktail recipes from family templates](Generator-cocktail).
+
+## Drum rhythms and a melody
+
+```
+python skills/procwright/scripts/pcg.py rhythm --seed 1
+```
+
+See [Drum rhythms and a melody](Generator-rhythm).
+
+## Four-part chord progressions
+
+```
+python skills/procwright/scripts/pcg.py chords --seed 1
+```
+
+See [Four-part chord progressions](Generator-chords).
+
+## Whole planets (planet.py)
+
+```
+python skills/procwright/scripts/planet.py make mars --width 2048 --out out/
+```
+
+See [Whole planets (planet.py)](Generator-planet).
+
+## 3D voxel caves (voxcave.py)
+
+```
+python skills/procwright/scripts/voxcave.py ca --seed 1 --width 48 --height 48 --depth 8 --connect tunnel --sheet caves.png
+```
+
+See [3D voxel caves (voxcave.py)](Generator-voxcave).
