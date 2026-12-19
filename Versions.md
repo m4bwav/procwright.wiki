@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.9.2 (2026-12-18)
+
+`wfc`, `grammar`, `loot` and `markov` now exit with a clean error when their input file is missing or is not valid JSON, instead of a traceback. No seeded output moved.
+
+## 0.9.1 (2026-12-18)
+
+`dmap`, `path` and `keylock` now exit with a clean error when the grid file is missing. No seeded output moved.
+
 ## 0.9.0 (2026-12-18)
 
 Added `dmap`: Dijkstra maps with multiple sources, glyph costs, the farthest cell and a flee (safety) map. No seeded output moved.
