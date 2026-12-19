@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.13.0 (2026-12-18)
+
+New `sieve` generator: polyomino room sieving, one blob cut into irregular rooms joined by doors. Works with `range` and `sheet`. No seeded output of other commands moved.
+
+## 0.12.0 (2026-12-18)
+
+New `scripts/planet.py` (needs numpy, scipy and Pillow): whole-planet terrain for eight archetypes (earthlike, superearth, moon, mars, venus, lava, deadworld, europa) with globe renders, map export and a `check` command for physical plausibility. pcg.py unchanged.
+
 ## 0.11.0 (2026-12-18)
 
 New `prim` generator: a perfect maze by randomized Prim, bushier than `maze`. Works with `range` and `sheet`. No seeded output of other commands moved.

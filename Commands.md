@@ -108,6 +108,34 @@ python pcg.py prim --seed 7 --width 21 --height 11
 #####################
 ```
 
+### sieve
+
+Polyomino room sieving (two-pass room fitting from "The Labyrinth"). Since 0.13.0. A drunkard walk grows one blob on a coarse grid of 4-tile cells, a sieve pass cuts the blob greedily into rectangular rooms (3x3 cells down to 1x1, larger weighted higher), and a random spanning tree over room adjacency puts one door in each linked wall. One region by construction; rooms differ in size and never overlap. Options as for `cave`; works with `range sieve` and `sheet sieve`. A map smaller than two cells each way comes out all wall.
+
+```sh
+python pcg.py sieve --seed 7 --width 33 --height 17
+```
+
+```text
+#################################
+#####################...........#
+#####################...........#
+#####################...........#
+#####################...........#
+#############...................#
+#############.......#...........#
+#############.......#...........#
+#####################.#########.#
+#########...#########...#...#...#
+#########...#########...#...#...#
+#########...#########...#.......#
+#########...#########...#######.#
+#########...#.......#...#####...#
+#########...#.......#...#####...#
+#########...............#####...#
+#################################
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
