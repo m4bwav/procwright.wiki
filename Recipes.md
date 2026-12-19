@@ -500,17 +500,19 @@ See [Cocktail recipes from family templates](Generator-cocktail).
 
 ```
 python skills/procwright/scripts/pcg.py rhythm --seed 1
+python skills/procwright/scripts/pcg.py rhythm --seed 1 --wav rhythm.wav   # render it
 ```
 
-See [Drum rhythms and a melody](Generator-rhythm).
+[▶ Listen (MP3)](audio/rhythm-seed1.mp3). See [Drum rhythms and a melody](Generator-rhythm).
 
 ## Four-part chord progressions
 
 ```
 python skills/procwright/scripts/pcg.py chords --seed 1
+python skills/procwright/scripts/pcg.py chords --seed 1 --wav chords.wav   # render it
 ```
 
-See [Four-part chord progressions](Generator-chords).
+[▶ Listen (MP3)](audio/chords-seed1.mp3). See [Four-part chord progressions](Generator-chords).
 
 ## Whole planets (planet.py)
 

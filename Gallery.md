@@ -254,9 +254,13 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 ![rhythm](images/rhythm.svg)
 
+[▶ Listen: seed 1](audio/rhythm-seed1.mp3) · [▶ seed 2 dorian](audio/rhythm-seed2-dorian.mp3)
+
 ## [Four-part chord progressions](Generator-chords)
 
 ![chords](images/chords.svg)
+
+[▶ Listen: seed 1 C major](audio/chords-seed1.mp3) · [▶ seed 3 A minor](audio/chords-seed3-minor.mp3)
 
 ## [Whole planets (planet.py)](Generator-planet)
 
