@@ -1,5 +1,17 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.53.0 (2026-12-19)
+
+New `nonogram` command: picross puzzles repaired until line solving alone finds the picture, so each is unique with no guessing; solution count re-checked by search (tested against brute force), `--solve` for your own clues. Other outputs unchanged.
+
+## 0.52.2 and 0.52.1 (2026-12-19)
+
+planet.py 0.3.1 and 0.3.2: greener earthlike ground colours, and `profile` takes ground colours only from dry pixels at land sites. pcg.py output unchanged.
+
+## 0.52.0 (2026-12-19)
+
+`streets --field grid|radial|mix`: tensor-field street directions (Chen et al. 2008), with `field_alignment` in the output. Networks without `--field` unchanged.
+
 ## 0.51.1 (2026-12-19)
 
 `spacecol` is faster with the same output: 256x256 6.4 s to 1.7 s, 512x512 74 s to 20 s, 1024x1024 in 472 s. Attractors sit in grid buckets and a new branch node only checks buckets it could get closer to.

@@ -819,6 +819,18 @@ python pcg.py streets --seed 1 --lots
 
 `--range 10 --lots` adds `lots_p50` (196), `lots_min` (145) and `lot_rule_breaks`, which must be 0.
 
+`--field grid|radial|mix` (since 0.52.0) steers every proposed street along a tensor field (Chen et al. 2008): grid and radial basis elements blended by Gaussian distance weights, each proposal snapped to the nearest major or minor direction. `radial` gives ring-and-spoke districts, `mix` a grid city with a radial centre. Output gains `field_alignment`, the mean angle in degrees between streets and the field (about 0.01 when steered). Without `--field` the network is unchanged.
+
+```sh
+python pcg.py streets --seed 1 --segments 400 --field radial
+```
+
+```json
+{"nodes": 309, "edges": 400, "highway_edges": 35, "components": 1, "crossings": 0, "blocks": 92, "field_alignment": 0.01}
+```
+
+`--range N --field mix` adds `field_alignment_p50`.
+
 ### life
 
 Life-like and Generations cellular automata from a rule string. Since 0.33.0. `--rule` takes `B3/S23`, `S23/B3`, the S/B form `23/3`, Generations `B2/S/C3` or S/B/C `/2/3`, or a name (life, highlife, seeds, daynight, maze, coral, replicator, brian, starwars, frogs). It runs a seeded soup (`--fill` percent alive) or a `--grid` pattern file (`.` dead, `#` or `O` alive). In Generations rules an alive cell that fails S starts dying and ticks through states 2..C-1 back to dead; only alive cells count as neighbours. Each state is hashed per step, and the first repeat gives `period` (1 still life, 2 or more an oscillator, 0 extinct, null when nothing repeats within `--steps`) and `transient`. Dead border by default, `--wrap` for a torus. `--out` text, `--png` image, `--series` population per step.
@@ -1153,6 +1165,40 @@ python pcg.py history --range 50
 ```json
 {"seeds": 50, "rule_breaks": 0, "distinct": 50, "survivors": {"min": 1, "p50": 4, "max": 7}, "factions_ever": {"min": 7, "p50": 14, "max": 21}, "events": {"min": 66, "p50": 145, "max": 204}, "kinds": {"alliance": 595, "betrayal": 354, "conquest": 2260, "fall": 481, "found": 200, "peace": 737, "secede": 474, "settle": 600, "split": 491, "war": 797}}
 ```
+
+### nonogram
+
+Picross puzzles with a unique, guess-free solution. Since 0.53.0. A seeded picture (`--fill` black share, `--smooth` majority passes so shapes are blobs, `--sym` mirrors it left-right) gives run-length clues per row and column. An exact line solver keeps the cells every placement of a line's clue agrees on, rows and columns in turn until nothing changes. While cells stay unknown the generator flips the picture at one of them and tries again (`--edits` per picture, `--tries` pictures), so every kept puzzle is solvable by line logic alone and therefore unique. Every run re-checks: clues re-derived from the picture, solutions counted by a branching search (cap 2), line solving re-run; `rule_breaks` must be empty. `--json` gives clues and solution, `--solve clues.json` (`{"rows": [[3], [1, 1]], "cols": [...]}`) counts the solutions of your own puzzle.
+
+```sh
+python pcg.py nonogram --seed 2 --width 10 --height 10
+```
+
+```text
+  |                 2            
+  |  0  0  0  0  0  2  6  5  3  2
+---------------------------------
+0 |  .  .  .  .  .  .  .  .  .  .
+3 |  .  .  .  .  .  #  #  #  .  .
+5 |  .  .  .  .  .  #  #  #  #  #
+4 |  .  .  .  .  .  .  #  #  #  #
+3 |  .  .  .  .  .  .  #  #  #  .
+3 |  .  .  .  .  .  #  #  #  .  .
+2 |  .  .  .  .  .  #  #  .  .  .
+0 |  .  .  .  .  .  .  .  .  .  .
+0 |  .  .  .  .  .  .  .  .  .  .
+0 |  .  .  .  .  .  .  .  .  .  .
+```
+
+```sh
+python pcg.py nonogram --range 20
+```
+
+```json
+{"seeds": 20, "made": 20, "rule_breaks": 0, "distinct": 20, "edits_p50": 0, "edits_max": 3, "sweeps_p50": 5, "sweeps_max": 9, "fill_p50": 0.48}
+```
+
+`sweeps` (passes of the line solver) is a rough difficulty. `--smooth 0` draws noise pictures that need more repair: edits p50 3, sweeps p50 10.
 
 ### sokoban
 
