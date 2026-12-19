@@ -1015,6 +1015,32 @@ python pcg.py texsynth --range 20
 {"seeds": 20, "method": "quilt", "rule_breaks": 0, "distinct": 20, "window_match_p50": 0.9901, "window_match_min": 0.9822, "baseline_match_p50": 0.0267, "seam_err_mean_p50": 0.0, "seam_err_mean_max": 0.0}
 ```
 
+### verse
+
+Poems in meter and rhyme. Since 0.44.0. A built-in lexicon of about 230 words gives each word its stress per syllable (`1`, `0`, or `x` for a content one-syllable word that may take either), a rhyme key from the last stressed vowel on (`ight`, `ore`) and its parts of speech; 16 part-of-speech templates make the lines (determiner, adjective, noun, verb ...). Each line first picks an end word that fits the end of the meter and the rhyme, then fills the rest so every syllable lands on the right beat. Forms: `couplet` (AABB, iambic tetrameter), `quatrain` (ABAB, iambic pentameter), `trochaic` (AABB, trochaic tetrameter), `limerick` (AABBA), `sonnet` (ABAB CDCD EFEF GG, pentameter) and `haiku` (5-7-5 syllables, unrhymed). `--scheme AABBA --meter 01010101` makes your own form, `--lexicon words.json` (a JSON list of `"word stress rhyme pos"` strings) uses your own words, `--json` prints lines with their template and stress.
+
+```sh
+python pcg.py verse --form limerick --seed 1
+```
+
+```text
+Each forest streams over his pyre,
+The thunder beholds no desire,
+No lost bay waits still,
+Lone bark hides our chill,
+No raven returns in the spire.
+```
+
+The lines scan and rhyme but do not mean much; add theme tags to your lexicon, or use the poem as a skeleton to rewrite and check again. `--stats` re-scans the printed text alone: every word known, every line a template, stress on the meter, the same rhyme within a letter, different rhymes across letters and no end word used twice. `--range N` runs those checks over seeds 1..N.
+
+```sh
+python pcg.py verse --range 30 --form sonnet
+```
+
+```json
+{"form": "sonnet", "poems": 30, "fails": 0, "rule_breaks": 0, "distinct": 30, "rhyme_families": 28, "templates": 6, "distinct_end_words": 90, "vocab_used": 192, "attempts_max": 9}
+```
+
 ### conlang
 
 A constructed language per seed, with words and names that follow its rules. Since 0.37.0. Each seed picks a phoneme inventory (stops, fricatives, nasals, liquids and glides, vowels a i u plus up to four more), a syllable pattern such as `(C)(L)V(N)` (onset required or optional, obstruent plus l/r clusters or not, no coda, a nasal coda or a small coda set), banned consonant pairs at syllable joins, sometimes no two vowels in a row, and a spelling of one grapheme per phoneme (`sh`, `kh`, `ng` or `ñ` and so on). It then makes a glossed lexicon (`--words`, default 40: water, river, stone ...), place names compounded from two lexicon roots (`--places`) and person names with an optional family suffix (`--people`). `--json` prints the language, the phoneme lists and the spellings; `--out` writes to a file.

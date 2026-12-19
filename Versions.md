@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.44.0 (2026-12-19)
+
+`verse`: poems in meter and rhyme (couplet, quatrain, trochaic, limerick, sonnet, haiku, or your own scheme and meter), re-checked from the printed text (`pcg.verse`, `pcg.verse_stats`, `pcg.verse_range`). No existing output moved.
+
 ## 0.43.0 (2026-12-19)
 
 `autotile --set 16` (Wang edge set) and `--set corner` (Wang corner set on the dual grid), and `--terrain` for multi-terrain transitions, all checked edge to edge with every neighbour (`pcg.wang_edge`, `pcg.wang_corner`, `pcg.corner_layer`, `pcg.wang_edge_stats`, `pcg.wang_corner_stats`). No existing output moved.
