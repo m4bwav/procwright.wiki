@@ -749,6 +749,8 @@ python pcg.py populate --gen cave --range 5
 {"seeds": 5, "enemies_placed_min": 2, "treasure_placed_min": 4, "far_third_share_p50": 0.375, "enemy_depth_p50": 0.588, "min_enemy_depth": 0.152, "treasure_dead_end_share": 0.05}
 ```
 
+Since 0.49.0 every populate run is re-checked: only plain floor may change, only to `m`, `$` or `P`, and a fresh search from the start must reach every placed item. The JSON gets `rule_breaks` (a list for one grid, a count in `--range`). This covers `--gen prefab` and any grid file; over 30 prefab seeds at 60x30 there are 0 rule breaks. Prefab maps often fit fewer than 8 enemies because items keep a gap; lower `--enemies` there.
+
 Patrol routes, since 0.19.0: `--patrol K` gives every enemy a looped route through K waypoints within `--leash` steps (default 8) of its post. Waypoints and the paths between them stay at least three steps from every checkpoint `P` and the start `S`, so checkpoints stay safe. The route cells are drawn as `,` on floor, and the JSON gets a `patrol` summary and a `routes` list (each route starts and ends at the enemy). The routes use their own random stream, so the placement is the same with or without `--patrol`. In Python, `pcg.patrol(seed, grid)` takes a populated grid.
 
 ```sh
@@ -1179,6 +1181,55 @@ python pcg.py sokoban --range 20
 
 ```json
 {"seeds": 20, "levels": 20, "no_level": 0, "rule_breaks": 0, "distinct": 20, "pushes": {"min": 12, "p50": 15, "p90": 18, "max": 20}}
+```
+
+Enemies and coins, since 0.49.0: `--populate` adds `--enemies` enemies `m`, which block like walls, and `--treasure` coins `t`. An enemy cell is kept only if the level still solves in the same number of pushes with it walled off; a coin goes only where the player can walk at the start and no box passes during the solution. The JSON gets `items` and `rule_breaks` from a re-check that reads the text back, replays the solution and solves again.
+
+```sh
+python pcg.py sokoban --seed 3 --populate --json
+python pcg.py sokoban --range 20 --populate
+```
+
+```text
+#########
+#.      #
+#.  ##$ #
+#.      #
+#mt  @$ #
+#mt # $ #
+##t #   #
+#########
+```
+
+```json
+{"seeds": 20, "levels": 20, "rule_breaks": 0, "enemies_min": 2, "enemies_total": 40, "treasure_min": 0, "treasure_total": 54}
+```
+
+### forest
+
+A forest that grows itself, since 0.47.0. One tree per cell; each year a tree gets light 100 minus a share for every taller neighbour within two cells. Fast, shade-intolerant birch takes open ground, oak follows, and shade-tolerant beech replaces both; storms (`--storm`, chance per 1000 years) clear discs and let pioneers back in. Trees starve after too many dark years, die of age, and seed near themselves. `--species file.json` gives your own species. Output is a yearly census per species and an ASCII map (upper case = tall enough to seed).
+
+```sh
+python pcg.py forest --seed 1 --w 30 --h 10 --years 200 --every 50
+```
+
+```text
+year	trees	mean_h	beech	birch	oak
+0	38	1.0	12	9	17
+50	282	22.9	82	120	80
+100	275	28.7	180	19	76
+150	286	36.9	217	0	69
+200	282	40.2	210	0	72
+```
+
+`--stats` checks a per-species ledger every year (count change = born minus starved, old and storm deaths) and re-counts every final tree's light by brute force; `--range N` adds the succession rate and the dominant species over seeds.
+
+```sh
+python pcg.py forest --range 20 --years 300
+```
+
+```json
+{"seeds": 20, "rule_breaks": 0, "distinct": 20, "dominant": {"beech": 20}, "succession_rate": 1.0, "canopy": {"min": 0.432, "p50": 0.467, "max": 0.484}}
 ```
 
 ### autotile

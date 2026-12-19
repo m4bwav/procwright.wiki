@@ -1,5 +1,17 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.49.0 (2026-12-19)
+
+`sokoban --populate`: enemies and coins on a Sokoban level without changing its push count (`pcg.sokoban_populate`, `pcg.sokoban_populate_stats`). `populate` re-checks every run (`pcg.populate_stats`) and adds `rule_breaks` to its JSON; placements did not move.
+
+## 0.48.0 (2026-12-19)
+
+planet.py 0.2.2: gas-giant orbit views, carbon, titan, earthlike, eyeball and lava render fixes. pcg.py output unchanged.
+
+## 0.47.0 (2026-12-19)
+
+`forest`: a gap model where trees compete for light and pioneers give way to shade-tolerant species (`pcg.forest`, `pcg.forest_stats`). No existing output moved.
+
 ## 0.46.0 (2026-12-19)
 
 `saga --dialogue`: each quest giver's ruler offers its hooks in a checked `dialogue` graph (`pcg.saga_dialogues`, `pcg.saga_dialogue_stats`). Names starting with a glottal mark now capitalise the letter after it (`'Adu`, was `'adu`); those conlang and saga names moved, nothing else did.
