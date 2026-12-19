@@ -1133,6 +1133,20 @@ python pcg.py autotile --gen ruin --range 20
 {"gen": "ruin", "seeds": 20, "distinct_union": 47, "of": 47, "missing": [], "distinct_p50": 33, "distinct_min": 28, "rule_breaks": 0}
 ```
 
+Since 0.43.0 `--set` picks a Wang-16 set instead. `--set 16` is the edge set: each solid cell is keyed by its four edge neighbours (N=1, E=2, S=4, W=8), good for walls, pipes and roads. `--set corner` is the corner set (marching squares on the dual grid): one tile per grid vertex, so the output is one row and one column larger than the map, keyed by the four cells that meet there (NW=1, NE=2, SE=4, SW=8). Corner sets give the smooth look of blob-47 with 16 tiles and are the usual choice for terrain. The checks re-derive every bit and make every pair of neighbouring tiles agree on the edge or corners they share.
+
+`--terrain` lists glyph groups from low to high and turns on the corner set with several terrains. Each vertex tile is then four class ids, and the stats count each kind of transition and the distinct 16-tile index per layer (layer k is the mask of corners whose class is k or higher, so you draw n-1 transition sets of 16 tiles bottom up instead of n^4 tiles).
+
+```sh
+python pcg.py autotile map.txt --terrain "~,.,^#" --out tiles.txt --png tiles.png
+```
+
+```json
+{"set": "corner", "terrains": 3, "vertices": 40, "distinct": 11, "of": 81, "transitions": {"0-1": 8, "1-2": 6}, "layer_distinct": {"1": 7, "2": 5}, "rule_breaks": 0}
+```
+
+Over 20 seeds at 60x30 the edge set reaches 16 of 16 tiles on cave and ruin, and the corner set 16 on ruin, 15 on cave, 14 on sieve and 13 on maze, all with 0 rule breaks.
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).

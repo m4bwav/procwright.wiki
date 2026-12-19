@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.43.0 (2026-12-19)
+
+`autotile --set 16` (Wang edge set) and `--set corner` (Wang corner set on the dual grid), and `--terrain` for multi-terrain transitions, all checked edge to edge with every neighbour (`pcg.wang_edge`, `pcg.wang_corner`, `pcg.corner_layer`, `pcg.wang_edge_stats`, `pcg.wang_corner_stats`). No existing output moved.
+
 ## 0.42.0 (2026-12-19)
 
 `life`: Larger than Life range-r rules (Golly `R5,C0,M1,S34..58,B34..45,NM` form; named bosco, majority, waffle, globe), hexagonal (`B2/S34H`) and von Neumann (`V`) neighbourhoods, Golly RLE read (`--grid x.rle`) and write (`--rle`) (`pcg.life_rle`, `pcg.life_rle_parse`, `pcg.ltl_rule`, `pcg.life_offsets`). No existing output moved.
