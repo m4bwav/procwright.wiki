@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.19.0 (2026-12-19)
+
+`populate --patrol K` gives each enemy a looped patrol route that keeps clear of checkpoints (`pcg.patrol`). Populate output did not move.
+
+## 0.18.1 (2026-12-19)
+
+Performance pass: `spacecol` and `dla` run much faster with byte-identical output.
+
 ## 0.18.0 (2026-12-19)
 
 New `populate` command: enemies, treasure and checkpoints placed by Dijkstra depth from the start, with `--ramp`, `--safe` and `--range` pacing stats. A golden test now pins every grid generator. No seeded output moved.

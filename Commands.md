@@ -569,6 +569,17 @@ python pcg.py populate --gen cave --range 5
 {"seeds": 5, "enemies_placed_min": 2, "treasure_placed_min": 4, "far_third_share_p50": 0.375, "enemy_depth_p50": 0.588, "min_enemy_depth": 0.152, "treasure_dead_end_share": 0.05}
 ```
 
+Patrol routes, since 0.19.0: `--patrol K` gives every enemy a looped route through K waypoints within `--leash` steps (default 8) of its post. Waypoints and the paths between them stay at least three steps from every checkpoint `P` and the start `S`, so checkpoints stay safe. The route cells are drawn as `,` on floor, and the JSON gets a `patrol` summary and a `routes` list (each route starts and ends at the enemy). The routes use their own random stream, so the placement is the same with or without `--patrol`. In Python, `pcg.patrol(seed, grid)` takes a populated grid.
+
+```sh
+python pcg.py populate --gen cave --seed 3 --patrol 3
+python pcg.py populate --gen bsp --range 20 --patrol 3
+```
+
+```json
+{"seeds": 20, "enemies_placed_min": 8, "treasure_placed_min": 4, "far_third_share_p50": 0.625, "enemy_depth_p50": 0.745, "min_enemy_depth": 0.169, "treasure_dead_end_share": 0.0, "patrol": {"loop_len_p50": 20, "loop_len_min": 16, "loop_len_max": 24, "static_total": 0, "safe_intrusions_total": 0}}
+```
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).
