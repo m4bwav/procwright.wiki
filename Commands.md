@@ -783,6 +783,54 @@ With `--out`, the grid goes to the file and the stats to stdout; without it, the
 
 In Python, `pcg.roads(seed, w, h, ...)` returns (grid rows, heights, stats). Planet-scale rivers are in `planet.py`.
 
+### streets
+
+City street networks. Since 0.31.0. Roads grow Parish-Mueller style from a priority queue of proposed segments: long, gently bending highways and right-angle side streets inside a seeded city radius. Local constraints keep the graph planar: an end near a node joins it, a crossing cuts both roads at the crossing, an end near a road extends onto it, and joins under 30 degrees are dropped. Blocks are the bounded faces of the graph, found by a half-edge walk. `--out city.png` draws the map, `--json` adds block cycles.
+
+```sh
+python pcg.py streets --seed 1 --segments 400
+```
+
+```json
+{"nodes": 311, "edges": 400, "highway_edges": 35, "components": 1, "crossings": 0, "near_duplicate_nodes": 0, "euler_ok": true, "out_of_bounds": 0, "dead_ends": 34, "junctions": 168, "blocks": 90, "block_area_p50": 1096.2, "edge_len_min": 10.12, "total_length": 12411.8}
+```
+
+`--range N` re-checks crossings, components, near-duplicate nodes, bounds and Euler's formula on every seed; `rule_breaks` must be 0.
+
+```sh
+python pcg.py streets --range 10 --segments 600
+```
+
+```json
+{"seeds": 10, "edges_p50": 590, "blocks_p50": 162, "blocks_min": 119, "dead_ends_p50": 30, "junctions_p50": 271, "block_area_p50": 900.3, "distinct_lengths": 10, "rule_breaks": 0}
+```
+
+### autotile
+
+Blob-47 autotiling over any grid. Since 0.32.0. Each solid cell (`--solid`, default `#`) gets a mask of its 8 neighbours (N=1, NE=2, E=4, SE=8, S=16, SW=32, W=64, NW=128). A corner bit stays only when both edges beside it are set, which folds the 256 masks to 47 tiles, indexed 0-46 in sorted mask order (0 is an isolated cell, 46 is fully surrounded). Off-grid counts as solid unless `--edge empty`. The stats re-derive every bit from the neighbours (`rule_breaks` must be 0) and list the tiles the map does not use. `--out` writes the index grid, `--png` draws each cell as 3x3 subcells so a wrong mask shows as a seam.
+
+```sh
+python pcg.py autotile room.txt --edge empty --out tiles.txt
+```
+
+```text
+ 7 15 15 15 18
+ 6  .  .  .  6
+ 6  .  0  .  6
+ 6  .  .  .  6
+ 3 15 15 15 14
+```
+
+With `--gen G --range N` it reports which of the 47 tiles a generator needs over seeds 1..N, so an artist knows what to draw. At 60x30 over 20 seeds: ruin 47, sieve 46, cave 44, walk 44, bsp 28, maze 28.
+
+```sh
+python pcg.py autotile --gen ruin --range 20
+```
+
+```json
+{"gen": "ruin", "seeds": 20, "distinct_union": 47, "of": 47, "missing": [], "distinct_p50": 33, "distinct_min": 28, "rule_breaks": 0}
+```
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).

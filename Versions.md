@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.32.0 (2026-12-19)
+
+`autotile` command: blob-47 autotiling bitmask pass over any grid file or generator output, neighbour re-check, tile coverage over seeds, PNG render (`pcg.autotile`, `pcg.autotile_stats`, `pcg.BLOB47`). No existing output moved.
+
+## 0.31.0 (2026-12-19)
+
+`streets` command: Parish-Mueller city road growth with snapping and crossing cuts, a planar graph, blocks from its faces, rule checks over seeds (`pcg.streets`, `pcg.streets_stats`). No existing output moved.
+
 ## 0.30.0 (2026-12-19)
 
 `creature` command: body-plan part assembly from a part library, typed sockets each filled or capped, mirrored left/right subtrees, tag clash pairs and a cost budget, rule checks over seeds (`pcg.creature`, `pcg.creature_stats`). No existing output moved.
