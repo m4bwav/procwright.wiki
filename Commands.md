@@ -664,6 +664,42 @@ python pcg.py quest --range 200
 {"seeds": 200, "distinct": 196, "non_atomic": 0, "completable": 200, "within_bound": 200, "actions_p50": 5, "actions_max": 28, "nesting_p50": 3, "subquests_p50": 0, "motivations": {"ability": 22, "comfort": 26, "conquest": 22, "equipment": 17, "knowledge": 23, "protection": 18, "reputation": 20, "serenity": 22, "wealth": 30}}
 ```
 
+### creature
+
+Creature part assembly. Since 0.30.0. A root torso (quadruped, biped, serpent, insect) offers typed sockets: neck, limb, back, tail, hand, crest. Each socket takes a part whose `fits` lists that type, picked by weight while the cost stays within `--budget` (default 14), the depth within `--depth` (default 4) and no tag `clash` pair meets (avian with aquatic, avian or beast with insect); otherwise it takes a cap part (a stump or a blank head), so no socket is ever left open. A socket marked `mirror` grows one subtree for the left side and copies it to the right, costed twice, so bilateral symmetry holds by construction. `--parts lib.json` swaps in your own library (format: examples/creature_parts.json); `--json` prints the node list (id, part, parent, socket, side).
+
+```sh
+python pcg.py creature --seed 3
+```
+
+```text
+torso_insect
+  head_tentacled
+    sucker (L)
+    sucker (R)
+  stump (L)
+  stump (R)
+  fin (L)
+  fin (R)
+  arm (L)
+    claw_hand (L)
+  arm (R)
+    claw_hand (R)
+  spine_ridge (L)
+  spine_ridge (R)
+{"parts": 14, "caps": 2, "cost": 14, "open_sockets": 0, "bad_fit": 0, "asymmetric": 0, "over_budget": 0, "clashes": 0, "root": "torso_insect", "shape": "f9e14dd3"}
+```
+
+`--range N` re-checks every creature: open sockets, parts that do not fit their socket, mirror pairs that differ, over budget and tag clashes all count as `rule_breaks`, which must be 0. `distinct_shapes` counts different body trees.
+
+```sh
+python pcg.py creature --range 200
+```
+
+```json
+{"seeds": 200, "parts_p50": 10, "parts_max": 16, "cost_max": 14, "caps_p50": 2, "distinct_shapes": 191, "roots": {"torso_biped": 60, "torso_insect": 48, "torso_quadruped": 43, "torso_serpent": 49}, "rule_breaks": 0}
+```
+
 ### galaxy
 
 Galaxies and star systems. Since 0.29.0. Stars sit on 1-6 logarithmic spiral arms (`--arms`) with a Gaussian spread, plus a central bulge; spectral class follows main-sequence census weights (about 76% M dwarfs) and luminosity follows mass. Each star's planets are seeded by the seed and the star id alone, so `--system ID` prints the same system the star has inside the full galaxy. Orbits start at 0.1-0.3 AU times the square root of luminosity and step out by ratios of 1.4-2.0, a Titius-Bode-like spacing; planets inside the frost line (2.7 AU x sqrt(L)) are rocky, beyond it gas and ice giants; a rocky planet inside 0.95-1.37 AU x sqrt(L) is marked habitable. `--out map.png` draws the star map, `--json` prints everything.

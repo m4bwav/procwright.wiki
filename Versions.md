@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.30.0 (2026-12-19)
+
+`creature` command: body-plan part assembly from a part library, typed sockets each filled or capped, mirrored left/right subtrees, tag clash pairs and a cost budget, rule checks over seeds (`pcg.creature`, `pcg.creature_stats`). No existing output moved.
+
 ## 0.29.0 (2026-12-19)
 
 `galaxy` command: spiral-arm star placement with a planetary system per star, Titius-Bode-like orbit ratios, frost line and habitable zone, rule checks over seeds (`pcg.galaxy`, `pcg.star_system`, `pcg.galaxy_stats`). No existing output moved.
