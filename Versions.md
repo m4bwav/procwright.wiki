@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.35.0 (2026-12-19)
+
+`sokoban` command: box-pushing puzzles by reverse play, each proven solvable by a push-optimal BFS, minimum pushes as difficulty, `--solve` for your own levels, `--range` replay and re-solve check (`pcg.sokoban`, `pcg.soko_solve`, `pcg.sokoban_stats`). No existing output moved.
+
+## 0.34.0 (2026-12-19)
+
+`prefab` grid generator: hand-made room templates with rim door sockets stitched door to door in all rotations, overlap rejected, dead sockets sealed, `--prefabs` file, `--range` connectivity re-check (`pcg.prefab`, `pcg.prefab_stitch`, `pcg.prefab_stats`). No existing output moved.
+
 ## 0.33.0 (2026-12-19)
 
 `life` command: Life-like and Generations cellular automata from a rule string (B3/S23, B2/S/C3, named rules), still-life, oscillator and extinction detection, torus option, `--range` rule check (`pcg.life`, `pcg.life_rule`, `pcg.life_step`, `pcg.life_check`). No existing output moved.

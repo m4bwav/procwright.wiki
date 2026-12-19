@@ -827,6 +827,49 @@ python pcg.py life --range 20
 {"rule": "B3/S23", "seeds": 20, "periods": {"2": 3, "none": 17}, "pop_p50": 110, "pop_min": 47, "pop_max": 201, "distinct_finals": 20, "rule_breaks": 0}
 ```
 
+### prefab
+
+Dungeon prefab stitching, a grid generator. Since 0.34.0. Room templates carry door sockets `+` on their rim; each is tried in every distinct 90-degree rotation. From a centred start room an open socket is picked, a rotated prefab with an opposite-facing socket is aligned onto it and rejected if it leaves the map or lands on floor already placed (shared walls are allowed); after 30 failed tries the socket is sealed with `#`, and leftover sockets are sealed at the end. Every room joins through a door to a room already placed, so the map is a connected tree. `--prefabs file.txt` loads your own templates (a blank line between them; a template with no rim `+` is an error), `--rooms` caps the count, `--stats` prints the checks. Works with `range` and `sheet`.
+
+`--range N` re-checks every seed independently: re-stamps the rooms (no floor overlap), checks each door has floor on both sides and that all floor is one region.
+
+```sh
+python pcg.py prefab --range 20
+```
+
+```json
+{"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
+```
+
+### sokoban
+
+Box-pushing puzzles, each proven solvable. Since 0.35.0. A room gets border walls and scattered interior walls (largest region kept), `--boxes` boxes start on goals, and `--pulls` reverse moves scramble them (walk, or pull the box behind you). Every candidate then goes through a push-optimal BFS solver (state = box set plus the smallest cell the player can reach; dead cells pruned); the fewest pushes is the difficulty, and of `--tries` rooms the hardest wins. Output is XSB text: `#` wall, `.` goal, `$` box, `*` box on goal, `@` player, `+` player on goal. `--json` adds the push list (`6,5U` = push the box at 6,5 up), `--solve level.xsb` solves your own level, `--limit` caps solver states.
+
+```sh
+python pcg.py sokoban --seed 1
+```
+
+```text
+#########
+#.      #
+##      #
+#*   #  #
+#.  #   #
+#    $$##
+#   # @ #
+#########
+```
+
+`--range N` replays each stored solution (the player must walk to every push) and re-solves for the same push count.
+
+```sh
+python pcg.py sokoban --range 20
+```
+
+```json
+{"seeds": 20, "levels": 20, "no_level": 0, "rule_breaks": 0, "distinct": 20, "pushes": {"min": 12, "p50": 15, "p90": 18, "max": 20}}
+```
+
 ### autotile
 
 Blob-47 autotiling over any grid. Since 0.32.0. Each solid cell (`--solid`, default `#`) gets a mask of its 8 neighbours (N=1, NE=2, E=4, SE=8, S=16, SW=32, W=64, NW=128). A corner bit stays only when both edges beside it are set, which folds the 256 masks to 47 tiles, indexed 0-46 in sorted mask order (0 is an isolated cell, 46 is fully surrounded). Off-grid counts as solid unless `--edge empty`. The stats re-derive every bit from the neighbours (`rule_breaks` must be 0) and list the tiles the map does not use. `--out` writes the index grid, `--png` draws each cell as 3x3 subcells so a wrong mask shows as a seam.
