@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="206">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py melody --seed 1  (C major)</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">I    E4 f4 e4 f4 g4 f4 G4 a4 g4 f4 e4 g4 </text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">iii  G4 a4 g4 a4 g4 G4 a4 b4 a4 g4 a4 b4 </text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">vi   C5 b4 a4 b4 c5 C5 d5 c5 </text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">ii   D5 b4 c5 b4 c5 D5 e5 d5 e5 f5 </text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">V    D5 f5 e5 f5 G5 e5 </text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">I    E5 f5 e5 f5 e5 E5 d5 b4 c5 </text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">V    B4 c5 a4 b4 c5 B4 a4 c5 b4 </text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">I    C5 </text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve"></text>
+<text x="8" y="188" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">UPPER = chord tone on beats 1 and 3; peak at 0.562, max leap 3</text>
+</svg>

@@ -514,6 +514,15 @@ python skills/procwright/scripts/pcg.py chords --seed 1 --wav chords.wav   # ren
 
 [▶ Listen (MP3)](audio/chords-seed1.mp3). See [Four-part chord progressions](Generator-chords).
 
+## A melody over chords, or a whole song
+
+```
+python skills/procwright/scripts/pcg.py melody --seed 1
+python skills/procwright/scripts/pcg.py melody --seed 1 --song song.wav   # chords + bass + drums + melody
+```
+
+[▶ Listen to the song (MP3)](audio/melody-seed1-song.mp3) · [▶ melody alone](audio/melody-seed1.mp3). See [Melody over chords, and whole songs](Generator-melody).
+
 ## Whole planets (planet.py)
 
 ```

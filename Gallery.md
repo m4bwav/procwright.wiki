@@ -262,6 +262,12 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 [▶ Listen: seed 1 C major](audio/chords-seed1.mp3) · [▶ seed 3 A minor](audio/chords-seed3-minor.mp3)
 
+## [Melody over chords, and whole songs](Generator-melody)
+
+![melody](images/melody.svg)
+
+[▶ Listen: seed 1 song](audio/melody-seed1-song.mp3) · [▶ seed 1 melody alone](audio/melody-seed1.mp3) · [▶ seed 3 A minor song](audio/melody-seed3-minor-song.mp3)
+
 ## [Whole planets (planet.py)](Generator-planet)
 
 ![planet](images/planet.png)
