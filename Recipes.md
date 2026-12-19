@@ -1,5 +1,3 @@
-# Recipes
-
 One line per goal: what you want, the command, and the generator page with the picture.
 
 ## Organic caverns, mines, lairs

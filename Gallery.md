@@ -1,5 +1,3 @@
-# Gallery
-
 Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in the main repo. Click a name for the generator's page.
 
 ## [Cave (cellular automata)](Generator-cave)
