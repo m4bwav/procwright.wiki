@@ -1,4 +1,4 @@
-Every `pcg.py` subcommand in 0.4.0. Each example ran against the `v0.4.0` tag, from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
+Every `pcg.py` subcommand in 0.7.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
 
 ## Generators
 
@@ -62,6 +62,72 @@ python pcg.py walk --seed 1 --width 30 --height 10
 ##############...............#
 #############................#
 ##############################
+```
+
+### maze
+
+Perfect maze by an iterative recursive backtracker: cells sit on odd coordinates, so every floor cell is reachable by exactly one route (a spanning tree). Use odd width and height. Since 0.5.0. Options as for `cave`; works with `range maze` and `sheet maze`.
+
+```sh
+python pcg.py maze --seed 7 --width 31 --height 11
+```
+
+```text
+###############################
+#.......#.............#.......#
+#.###.#.###.#########.###.#.#.#
+#.#...#.#...#.#.....#...#.#.#.#
+###.###.#.###.#.###.###.#.#.#.#
+#...#...#...#.#...#.#...#.#.#.#
+#.###.#####.#.###.#.#.###.#.#.#
+#...#...#...#.....#.#...#.#.#.#
+#.#.###.#.###.#####.###.###.#.#
+#.#...#...#.......#.........#.#
+###############################
+```
+
+### dla
+
+Diffusion-limited aggregation: random walkers stick when they touch the cluster until about 30% of the grid is floor, giving coral or lightning branches. Since 0.6.0. Options as for `cave`; works with `range dla` and `sheet dla`.
+
+```sh
+python pcg.py dla --seed 7 --width 31 --height 11
+```
+
+```text
+###############################
+########.##..########.#########
+########......#####.#..########
+###.#.####.#...###....#########
+###......#.....#.#.############
+#####......##............######
+#####.#.##.#...........########
+######..#####.#####....########
+######.############.##.########
+###############################
+###############################
+```
+
+### spacecol
+
+Space colonization (Runions et al. 2007): attractor points pull branch tips up from the bottom middle; a tip removes attractors within 2 cells. Gives a tree or root system. Since 0.7.0. Options as for `cave`; works with `range spacecol` and `sheet spacecol`.
+
+```sh
+python pcg.py spacecol --seed 7 --width 31 --height 11
+```
+
+```text
+###############################
+###############################
+###############################
+################.##########.###
+##.####.#######..###.#####..###
+##..###.#######.####.#####.####
+###.....#######.............###
+#######..######.###############
+########............###########
+###############.###############
+###############################
 ```
 
 ### noise

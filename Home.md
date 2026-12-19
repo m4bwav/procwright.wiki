@@ -1,6 +1,6 @@
 procwright is an agent skill for procedural generation in games and art. It comes with `pcg.py`, one standard-library Python file that generates noise, caves, dungeons, scatter, WFC tilings, L-systems, grammar text and Markov names, and then checks what it made: determinism, connectivity, solvability and expressive range over many seeds.
 
-This wiki covers procwright 0.4.0.
+This wiki covers procwright 0.7.0.
 
 ## Pages
 
