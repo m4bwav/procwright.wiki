@@ -1,5 +1,17 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.51.1 (2026-12-19)
+
+`spacecol` is faster with the same output: 256x256 6.4 s to 1.7 s, 512x512 74 s to 20 s, 1024x1024 in 472 s. Attractors sit in grid buckets and a new branch node only checks buckets it could get closer to.
+
+## 0.51.0 (2026-12-19)
+
+planet.py 0.3.0: `profile` writes a colony backdrop JSON (sky, surface colours, hills, a height slice) for one spot on a planet; `stats` crater slope is a maximum-likelihood estimate with a standard error. pcg.py output unchanged.
+
+## 0.50.0 (2026-12-19)
+
+New `scripts/voxcave.py`: 3D voxel caves by cellular automaton or Perlin worms, region stats, `--connect tunnel`, Z-slice sheet, `range`. pcg.py output unchanged.
+
 ## 0.49.0 (2026-12-19)
 
 `sokoban --populate`: enemies and coins on a Sokoban level without changing its push count (`pcg.sokoban_populate`, `pcg.sokoban_populate_stats`). `populate` re-checks every run (`pcg.populate_stats`) and adds `rule_breaks` to its JSON; placements did not move.

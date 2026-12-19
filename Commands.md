@@ -1232,6 +1232,20 @@ python pcg.py forest --range 20 --years 300
 {"seeds": 20, "rule_breaks": 0, "distinct": 20, "dominant": {"beech": 20}, "succession_rate": 1.0, "canopy": {"min": 0.432, "p50": 0.467, "max": 0.484}}
 ```
 
+### voxcave (3D caves)
+
+`scripts/voxcave.py` (standard library, since 0.50.0) makes 3D voxel caves. `ca` smooths random rock with a 26-neighbour cellular automaton (`--fill`, `--birth`, `--survive`, `--steps`); `worms` carves branching Perlin worms (`--worms`, `--length`, `--radius`, `--turn`, `--branch`). Every run reports 6-connected air regions; `--connect tunnel` joins them into one. `--sheet out.png` draws the Z slices, `--out` writes them as text.
+
+```sh
+python voxcave.py ca --seed 1 --width 48 --height 48 --depth 16 --connect tunnel
+```
+
+```json
+{"size": [48, 48, 16], "air": 0.2682, "regions": 1, "largest": 1.0, "connected": true, "z_span": 14}
+```
+
+`range --method worms --seeds 8` gives the spread over seeds: worms at 48x48x16 are connected 8/8 with air 0.16 to 0.20.
+
 ### autotile
 
 Blob-47 autotiling over any grid. Since 0.32.0. Each solid cell (`--solid`, default `#`) gets a mask of its 8 neighbours (N=1, NE=2, E=4, SE=8, S=16, SW=32, W=64, NW=128). A corner bit stays only when both edges beside it are set, which folds the 256 masks to 47 tiles, indexed 0-46 in sorted mask order (0 is an isolated cell, 46 is fully surrounded). Off-grid counts as solid unless `--edge empty`. The stats re-derive every bit from the neighbours (`rule_breaks` must be 0) and list the tiles the map does not use. `--out` writes the index grid, `--png` draws each cell as 3x3 subcells so a wrong mask shows as a seam.
