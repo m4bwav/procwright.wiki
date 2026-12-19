@@ -6,6 +6,10 @@ Using it
 - [Commands](Commands)
 - [Determinism](Determinism)
 - [Evaluation](Evaluation)
+- [Recipes](Recipes)
+- [Gallery](Gallery)
+
+Generators: one page each, see the [Gallery](Gallery)
 
 The releases
 

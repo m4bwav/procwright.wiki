@@ -16,3 +16,5 @@ This wiki covers procwright 0.9.0.
 - `noise` prints the raw value range, not [-1, 1]. The PNG is min-max normalised, so two PNGs can look alike when their raw ranges differ.
 - In `keylock` grids a lower-case letter is a key and the upper-case letter is its door. `S` and `E` are start and exit, so there are no `s` or `e` doors.
 - `markov` leaves out every word from the training list, so a generated name is never a copy of an input name.
+
+Pictures of every generator: [Gallery](Gallery). Goal-first commands: [Recipes](Recipes).

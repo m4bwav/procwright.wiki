@@ -1,0 +1,163 @@
+# Recipes
+
+One line per goal: what you want, the command, and the generator page with the picture.
+
+## Organic caverns, mines, lairs
+
+```
+python skills/procwright/scripts/pcg.py cave --seed 1 --width 48 --height 32 --out cave.txt
+```
+
+See [Cave (cellular automata)](Generator-cave).
+
+## Classic rooms-and-corridors dungeons
+
+```
+python skills/procwright/scripts/pcg.py bsp --seed 1 --width 48 --height 32 --out bsp.txt
+```
+
+See [BSP dungeon](Generator-bsp).
+
+## Winding caves and tunnels with no rooms
+
+```
+python skills/procwright/scripts/pcg.py walk --seed 1 --width 48 --height 32 --out walk.txt
+```
+
+See [Drunkard walk](Generator-walk).
+
+## Labyrinths with one path between any two cells
+
+```
+python skills/procwright/scripts/pcg.py maze --seed 1 --width 41 --height 31 --out maze.txt
+```
+
+See [Maze (recursive backtracker)](Generator-maze).
+
+## Mazes that feel branchy rather than long
+
+```
+python skills/procwright/scripts/pcg.py prim --seed 1 --width 41 --height 31 --out prim.txt
+```
+
+See [Maze (randomized Prim)](Generator-prim).
+
+## Coral, frost, cave tunnels, lightning-like branching
+
+```
+python skills/procwright/scripts/pcg.py dla --seed 1 --width 48 --height 32 --out dla.txt
+```
+
+See [Diffusion-limited aggregation](Generator-dla).
+
+## Roots, rivers, veins, branching cave systems
+
+```
+python skills/procwright/scripts/pcg.py spacecol --seed 1 --width 48 --height 32 --out spacecol.txt
+```
+
+See [Space colonization](Generator-spacecol).
+
+## Retro roguelike floors
+
+```
+python skills/procwright/scripts/pcg.py rogue --seed 1 --width 48 --height 32 --out rogue.txt
+```
+
+See [Rogue (1980) layout](Generator-rogue).
+
+## Dungeons whose rooms pack tightly with no long corridors
+
+```
+python skills/procwright/scripts/pcg.py sieve --seed 1 --width 48 --height 32 --out sieve.txt
+```
+
+See [Polyomino room sieve](Generator-sieve).
+
+## Collapsed temples, abandoned bases
+
+```
+python skills/procwright/scripts/pcg.py ruin --seed 1 --width 48 --height 32 --out ruin.txt
+```
+
+See [Ruined dungeon](Generator-ruin).
+
+## Zelda-style key gating
+
+```
+python skills/procwright/scripts/pcg.py lockkey --seed 1 --width 48 --height 32 --out lockkey.txt
+```
+
+See [Lock-and-key dungeon](Generator-lockkey).
+
+## Levels that return you to the start by a shortcut
+
+```
+python skills/procwright/scripts/pcg.py cyclic --seed 1 --width 48 --height 32 --out cyclic.txt
+```
+
+See [Cyclic dungeon](Generator-cyclic).
+
+## Designing the play sequence first, then the space
+
+```
+python skills/procwright/scripts/pcg.py mission --seed 1 --width 64 --height 48 --out mission.txt
+```
+
+See [Mission graph to rooms](Generator-mission).
+
+## Large maps from small hand-made chunks without grid seams
+
+```
+python skills/procwright/scripts/pcg.py herringbone --seed 1 --width 48 --height 32 --out herringbone.txt
+```
+
+See [Herringbone Wang tiles](Generator-herringbone).
+
+## House and office interiors
+
+```
+python skills/procwright/scripts/pcg.py floorplan --seed 1 --width 32 --height 24 --out floorplan.txt
+```
+
+See [Building floorplan](Generator-floorplan).
+
+## Levels from authored rooms, like Spelunky or Binding of Isaac chunks
+
+```
+python skills/procwright/scripts/pcg.py prefab --seed 1 --width 48 --height 32 --out prefab.txt
+```
+
+See [Prefab stitching](Generator-prefab).
+
+## Heightmaps, clouds, textures, biome masks
+
+```
+python skills/procwright/scripts/pcg.py noise --seed 7 --octaves 5 --out noise.png
+```
+
+See [Noise and fBm](Generator-noise).
+
+## Terrain that looks weathered instead of noisy
+
+```
+python skills/procwright/scripts/pcg.py erode --seed 3 --out erode.png
+```
+
+See [Hydraulic erosion](Generator-erode).
+
+## Territories, biomes, cracked ground, stained glass
+
+```
+python skills/procwright/scripts/pcg.py voronoi --seed 5 --out voronoi.png
+```
+
+See [Voronoi regions](Generator-voronoi).
+
+## Plants, trees, fractal curves
+
+```
+python skills/procwright/scripts/pcg.py lsys --axiom X --rules '{"X":"F+[[X]-X]-F[-FX]+X","F":"FF"}' -n 5 --angle 25 --svg plant.svg
+```
+
+See [L-system](Generator-lsys).
