@@ -81,3 +81,35 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [L-system](Generator-lsys)
 
 ![lsys](images/lsys.svg)
+
+## [Poisson-disc scatter](Generator-poisson)
+
+![poisson](images/poisson.png)
+
+## [Wave function collapse (tiled)](Generator-wfc)
+
+![wfc](images/wfc.png)
+
+## [Room graph (Delaunay + MST + loops)](Generator-rooms)
+
+![rooms](images/rooms.png)
+
+## [A* path on a grid](Generator-path)
+
+![path](images/path.png)
+
+## [Dijkstra map](Generator-dmap)
+
+![dmap](images/dmap.png)
+
+## [Populate a level](Generator-populate)
+
+![populate](images/populate.png)
+
+## [Roads between towns over terrain](Generator-roads)
+
+![roads](images/roads.png)
+
+## [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile)
+
+![autotile](images/autotile.png)

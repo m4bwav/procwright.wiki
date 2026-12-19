@@ -161,3 +161,67 @@ python skills/procwright/scripts/pcg.py lsys --axiom X --rules '{"X":"F+[[X]-X]-
 ```
 
 See [L-system](Generator-lsys).
+
+## Even scatter of trees, rocks and props
+
+```
+python skills/procwright/scripts/pcg.py poisson --seed 1 --width 96 --height 60 --radius 4 --out points.json
+```
+
+See [Poisson-disc scatter](Generator-poisson).
+
+## Tiles that must fit their neighbours (pipes, roads, walls)
+
+```
+python skills/procwright/scripts/pcg.py wfc skills/procwright/examples/pipes.json --seed 1 --width 32 --height 20 --out pipes.txt
+```
+
+See [Wave function collapse (tiled)](Generator-wfc).
+
+## Dungeon room graph with a few loops
+
+```
+python skills/procwright/scripts/pcg.py rooms --seed 1 --width 100 --height 60 --radius 9 --loops 0.15
+```
+
+See [Room graph (Delaunay + MST + loops)](Generator-rooms).
+
+## Shortest path across a level, with terrain costs
+
+```
+python skills/procwright/scripts/pcg.py path cave.txt --start 30,1 --goal 21,30
+```
+
+See [A* path on a grid](Generator-path).
+
+## Distance field for chase, flee and pacing
+
+```
+python skills/procwright/scripts/pcg.py dmap cave.txt --out dist.txt
+```
+
+See [Dijkstra map](Generator-dmap).
+
+## Enemies, treasure and checkpoints paced by depth
+
+```
+python skills/procwright/scripts/pcg.py populate --gen bsp --seed 1 --width 60 --height 40 --out level.txt
+```
+
+See [Populate a level](Generator-populate).
+
+## Roads that follow valleys and share trunks
+
+```
+python skills/procwright/scripts/pcg.py roads --seed 1 --range 4 --sheet roads.png
+```
+
+See [Roads between towns over terrain](Generator-roads).
+
+## Wall/floor grid to tilemap indices
+
+```
+python skills/procwright/scripts/pcg.py autotile --gen cave --seed 1 --png tiles.png
+```
+
+See [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile).
