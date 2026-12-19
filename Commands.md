@@ -841,6 +841,34 @@ python pcg.py prefab --range 20
 {"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
 ```
 
+### conlang
+
+A constructed language per seed, with words and names that follow its rules. Since 0.37.0. Each seed picks a phoneme inventory (stops, fricatives, nasals, liquids and glides, vowels a i u plus up to four more), a syllable pattern such as `(C)(L)V(N)` (onset required or optional, obstruent plus l/r clusters or not, no coda, a nasal coda or a small coda set), banned consonant pairs at syllable joins, sometimes no two vowels in a row, and a spelling of one grapheme per phoneme (`sh`, `kh`, `ng` or `ñ` and so on). It then makes a glossed lexicon (`--words`, default 40: water, river, stone ...), place names compounded from two lexicon roots (`--places`) and person names with an optional family suffix (`--people`). `--json` prints the language, the phoneme lists and the spellings; `--out` writes to a file.
+
+```sh
+python pcg.py conlang --seed 1 --words 12 --places 4 --people 5
+```
+
+```text
+language 1  syllable (C)(L)V(C)  words of 2-3 syllables
+consonants: t k d f s ʃ<sh> m n ŋ<ñ> l r j<y>
+vowels: a i u aː<á> iː<ii>
+banned: ts, ʃn, nk, mʃ, VV
+lexicon: dimku 'water', fláshlasim 'river', iifá 'stone', friiki 'hill', áfrukñá 'mountain', ulá 'sea', mákim 'sun', ñiiluk 'moon', ñañiisiik 'fire', flakyik 'tree', ámudii 'forest', yiitkliikyá 'town'
+places: Mákimfriiki 'sun-hill', Iifáyiitkliikyá 'stone-town', Mákimfláshlasim 'sun-river', Ñiilukfláshlasim 'moon-river'
+people: Lákyitushám, Iiyukám, Akinsit, Tishmushám, Kiniisiish
+```
+
+`--stats` re-checks every word with an independent syllable parse (inventory, bans, no doubled consonants, the pattern, the syllable count) and its spelling. `--range N` also measures how distinct the languages are: for each ordered pair, `cross_pass` is the share of one language's words that the other's rules accept, and `jaccard` the inventory overlap.
+
+```sh
+python pcg.py conlang --range 30
+```
+
+```json
+{"languages": 30, "rule_breaks": 0, "distinct": 30, "patterns": ["(C)(L)V(C)", "(C)(L)V(N)", "(C)V", "(C)V(C)", "(C)V(N)", "C(L)V", "C(L)V(C)", "C(L)V(N)", "CV", "CV(C)", "CV(N)"], "cross_pass_p50": 0.05, "cross_pass_p90": 0.225, "cross_pass_max": 1.0, "jaccard_p50": 0.423}
+```
+
 ### history
 
 Faction history on a region graph, as a dated chronicle. Since 0.36.0. `--regions` seeded points are joined to their 2 nearest neighbours, and `--factions` factions rise on random regions. Each year factions settle free neighbouring regions, bordering factions declare war, ally or betray an alliance, wars end in peace or roll a battle weighted by power, land and allies (the winner takes a border region), a faction with no land falls, and a faction of 4 or more regions may split, the rebels taking a region and a neighbour and starting at war with their parent. Event kinds: `found settle war peace alliance betrayal conquest fall split secede`. `--json` prints the map, the factions (founded, fell, parent) and the chronicle; `--out` writes to a file.

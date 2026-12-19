@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.37.0 (2026-12-19)
+
+`conlang` command: constructed languages (phoneme inventory, syllable pattern, phonotactic bans, spelling) with a glossed lexicon, place names and person names, checked by an independent syllable parse; `--range` measures how distinct the languages are (`pcg.conlang`, `pcg.conlang_valid`, `pcg.conlang_stats`, `pcg.conlang_cross`). No existing output moved.
+
 ## 0.36.0 (2026-12-19)
 
 `history` command: factions on a region graph over N years (settle, war, conquest, alliance, betrayal, split, fall) as a dated chronicle, with `--stats`/`--range` replay checks that no fallen faction acts and every event names live factions (`pcg.history`, `pcg.history_stats`, `pcg.history_text`). No existing output moved.
