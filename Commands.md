@@ -242,6 +242,12 @@ python pcg.py keylock cy.txt
 
 Mission graph rendered onto rooms, after Joris Dormans: the mission comes first, then the space. Since 0.17.0. A rewrite grammar builds the graph: a chain S, five task rooms, E; the `lock` rule turns a main-path edge into door `A` or `B` and hangs its key as a side room before it; the `loop` rule adds a four-room cycle beside an open edge (grids only embed even cycles). The graph is embedded on 7-tile cells by backtracking, one room per node and one corridor per edge, so locks stay true gates. If the graph does not fit, loops, then locks, then length are dropped. In Python, `pcg.mission_graph(seed, length, locks, loops)` returns the graph itself. Options as for `cave`; `range mission` adds `locks` and `solve_steps`.
 
+Since 0.21.0 `mission` also takes `--length`, `--locks` and `--loops` (defaults 5, 2, 2) and two more mission rules. `--valves N` turns N loops into one-way returns: a valve `>` or `<` sits on a horizontal corridor of the loop's side path and lets the player through only from the deeper room back toward S (a Dormans valve). `--secrets N` adds up to N hidden shortcuts `%` between rooms on neighbouring cells that are three or more steps apart in the graph and share a lock region, so a secret never skips a door. `keylock` walks through `%` by default; in Python, `pcg.keylock(g, secrets=False)` treats them as wall, and `range` reports `secrets` and `solve_steps_no_secrets`. `--json` prints the graph (nodes, edges as `[a, b, kind]` where kind is empty, a door letter, `>` for a valve passable from a to b, or `%`; rules; cell positions), the grid and the `keylock` result. `pcg.mission_plan(...)` returns `(grid, graph)`. Without the new flags the output is the same as 0.20.0.
+
+```sh
+python pcg.py mission --seed 3 --width 61 --height 33 --valves 1 --secrets 1 --json
+```
+
 ```sh
 python pcg.py mission --seed 4 --width 61 --height 33 --out m.txt
 python pcg.py keylock m.txt   # sample below drops all-wall rows
