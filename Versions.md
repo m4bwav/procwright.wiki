@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.69.0 (2026-12-19)
+
+New `golf` command: golf holes and par-72 courses with doglegs, bunkers, water and trees, par from measured yardage, every green reachable in regulation by a shot graph. Other outputs unchanged.
+
 ## 0.65.0 (2026-12-19)
 
 New `hashi` command: bridges puzzles from a grown island network, each kept only when the search finds exactly one bridging (count tested against brute force), `--solve` for your own. Other outputs unchanged.

@@ -154,6 +154,10 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 ![platform](images/platform.png)
 
+## [Golf holes and courses](Generator-golf)
+
+![golf](images/golf.png)
+
 ## [Closed racetrack circuits](Generator-racetrack)
 
 ![racetrack](images/racetrack.png)

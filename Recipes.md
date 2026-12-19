@@ -304,6 +304,14 @@ python skills/procwright/scripts/pcg.py platform --seed 1
 
 See [Side-view platformer levels](Generator-platform).
 
+## A golf hole or 18-hole course with a fair par
+
+```
+python skills/procwright/scripts/pcg.py golf --seed 1 --holes 18 --stats
+```
+
+See [Golf holes and courses](Generator-golf).
+
 ## Race tracks that never cross themselves
 
 ```
