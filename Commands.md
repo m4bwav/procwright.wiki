@@ -1015,6 +1015,54 @@ python pcg.py texsynth --range 20
 {"seeds": 20, "method": "quilt", "rule_breaks": 0, "distinct": 20, "window_match_p50": 0.9901, "window_match_min": 0.9822, "baseline_match_p50": 0.0267, "seam_err_mean_p50": 0.0, "seam_err_mean_max": 0.0}
 ```
 
+### saga
+
+History, language and quests from one seed. Since 0.45.0. `saga` runs `history`, `conlang` and `quest` together: the seed's language names every region, faction and ruler, and the chronicle's open threads (a fall, a betrayal, a war with no peace, a conquest of a living loser) become quest hooks. Each hook's quest draws its places, NPCs, items and foes only from the history's own names. `--hooks` caps the hooks, `--depth` bounds each quest, `--json` prints everything.
+
+```sh
+python pcg.py saga --seed 1
+```
+
+```text
+Language: pattern (C)(L)V(C), vowels a i u á ii
+Itliiká, ruled by Iinshrashushit
+Tanu, ruled by Mañii
+Ñundu, ruled by Kishka
+Iimishlat, ruled by Nutishit
+Shiiliinluk, ruled by Ñakriishunshit
+Fayara, ruled by Frasiimfu
+Udutki, ruled by Diiyusashit
+Iñii, ruled by Yiñi
+Yushta, ruled by Dushláshit
+Dukaru, ruled by Yukáshit
+Nami, ruled by Shádán
+Year 0: Itliiká rose in Diiniifláshlasim.
+Year 0: Tanu rose in Shitatitusrá.
+...
+```
+
+`--stats` replays the history, parses every name in the language and spells it back, matches each hook to its event, checks every quest target comes from the history and every quest is completable. `--range 30`: 0 rule breaks, 30 distinct, hooks p50 2.
+
+Since 0.46.0 `--dialogue` gives each quest giver's ruler a conversation in the `dialogue` format: the hub has one topic per hook, the ruler tells the event, then offers the quest; accepting ends with `quest:<n>`. The checks run `dialogue` checks on every graph and make sure each hook is offered once, by its own giver, with the accept ending reachable. `--stats` and `--range` include them. Names that start with a glottal mark now capitalise the next letter (`'Adu`).
+
+```sh
+python pcg.py saga --seed 1 --dialogue
+```
+
+```text
+Mañii (ruler), topics: h0, h1
+[greet] Mañii: "Mañii of Tanu receives you."
+  1. "I come to serve." -> hub
+  2. "[Leave]" -> END:left
+[h0_1] Mañii: "In the year 195, Dukaru broke faith with Tanu."
+  1. "What would you have me do?" -> h0_2 set heard_h0
+  2. "[Back]" -> hub set done_h0
+[h0_2] Mañii: "Check on npc. Begin with this: goto Shitatfláshlasim."
+  1. "I'll do it." -> END:quest:0 set accepted_h0
+  2. "Not now." -> hub set done_h0
+...
+```
+
 ### verse
 
 Poems in meter and rhyme. Since 0.44.0. A built-in lexicon of about 230 words gives each word its stress per syllable (`1`, `0`, or `x` for a content one-syllable word that may take either), a rhyme key from the last stressed vowel on (`ight`, `ore`) and its parts of speech; 16 part-of-speech templates make the lines (determiner, adjective, noun, verb ...). Each line first picks an end word that fits the end of the meter and the rhyme, then fills the rest so every syllable lands on the right beat. Forms: `couplet` (AABB, iambic tetrameter), `quatrain` (ABAB, iambic pentameter), `trochaic` (AABB, trochaic tetrameter), `limerick` (AABBA), `sonnet` (ABAB CDCD EFEF GG, pentameter) and `haiku` (5-7-5 syllables, unrhymed). `--scheme AABBA --meter 01010101` makes your own form, `--lexicon words.json` (a JSON list of `"word stress rhyme pos"` strings) uses your own words, `--json` prints lines with their template and stress.

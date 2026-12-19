@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.46.0 (2026-12-19)
+
+`saga --dialogue`: each quest giver's ruler offers its hooks in a checked `dialogue` graph (`pcg.saga_dialogues`, `pcg.saga_dialogue_stats`). Names starting with a glottal mark now capitalise the letter after it (`'Adu`, was `'adu`); those conlang and saga names moved, nothing else did.
+
+## 0.45.0 (2026-12-19)
+
+`saga`: history, conlang and quest on one seed; every region, faction and ruler named in the seed's language, quest hooks from the chronicle's open threads with targets only from its names (`pcg.saga`, `pcg.saga_stats`, `pcg.saga_range`). `quest()` takes optional `pools=`. No existing output moved.
+
 ## 0.44.0 (2026-12-19)
 
 `verse`: poems in meter and rhyme (couplet, quatrain, trochaic, limerick, sonnet, haiku, or your own scheme and meter), re-checked from the printed text (`pcg.verse`, `pcg.verse_stats`, `pcg.verse_range`). No existing output moved.
