@@ -86,6 +86,28 @@ python pcg.py maze --seed 7 --width 31 --height 11
 ###############################
 ```
 
+### prim
+
+Perfect maze by randomized Prim. Since 0.11.0. Starts from one cell and opens a random frontier wall each step, so like `maze` every floor cell is reachable by exactly one path, but the texture is bushier: many short dead ends and shorter start-to-exit paths than the backtracker's long corridors. Options as for `maze`; works with `range prim` and `sheet prim`.
+
+```sh
+python pcg.py prim --seed 7 --width 21 --height 11
+```
+
+```text
+#####################
+#...#.....#.....#.#.#
+###.#####.#.#####.#.#
+#.............#.#...#
+#####.#.#.#####.#.###
+#.....#.#.......#...#
+#.#.#.###.#.#.###.###
+#.#.#...#.#.#.....#.#
+#.###.#####.#.###.#.#
+#.#...#.....#...#...#
+#####################
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.

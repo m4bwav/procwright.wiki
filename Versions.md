@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.11.0 (2026-12-18)
+
+New `prim` generator: a perfect maze by randomized Prim, bushier than `maze`. Works with `range` and `sheet`. No seeded output of other commands moved.
+
 ## 0.10.0 (2026-12-18)
 
 New `rogue` generator: the classic Rogue 3x3 grid of rooms, joined by a spanning tree plus one loop. Works with `range` and `sheet`. No seeded output of other commands moved.
