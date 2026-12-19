@@ -5,12 +5,12 @@
 **Use it for:** Space games with a browsable galaxy, star maps where any system can be generated on demand without generating the rest.
 
 ```
-python skills/procwright/scripts/pcg.py galaxy --seed 4 --out galaxy.png
+python skills/procwright/scripts/pcg.py galaxy --seed 4 --stars 4000 --out galaxy.png
 ```
 
 ![galaxy](images/galaxy.png)
 
-The image is `galaxy --seed 4 --out`: the top-down star map.
+The image is `galaxy --seed 4 --stars 4000 --out`: the top-down star map.
 
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 

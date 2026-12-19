@@ -253,7 +253,7 @@ See [Texture synthesis from an exemplar](Generator-texsynth).
 ## A galaxy whose star systems generate on demand
 
 ```
-python skills/procwright/scripts/pcg.py galaxy --seed 4 --out galaxy.png
+python skills/procwright/scripts/pcg.py galaxy --seed 4 --stars 4000 --out galaxy.png
 ```
 
 See [Spiral galaxy with star systems](Generator-galaxy).
