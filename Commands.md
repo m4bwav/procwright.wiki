@@ -853,6 +853,68 @@ python pcg.py prefab --range 20
 {"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
 ```
 
+### dialogue
+
+A branching NPC conversation as a graph with flag conditions. Since 0.41.0. Each seed picks a role (`--role` innkeeper, guard, smuggler or hermit), a name, a place, a rumour and a ware, then `--topics` topics (1-7) from name, rumor, trade, persuade, quest, secret and threaten, pulling in prerequisites: quest needs rumor, secret needs rumor and persuade. The graph runs greet, then a hub, then one branch per topic. Each choice can carry `if` conditions (`"flag"` or `"!flag"`), `set` flags, and either a `goto` node or an `end` outcome. Every way back to the hub sets `done_<topic>`, so the hub loop shrinks and each conversation ends.
+
+```sh
+python pcg.py dialogue --seed 2 --topics 3
+```
+
+```text
+Hollis (innkeeper), topics: rumor, persuade, quest
+[greet] Hollis: "Another traveller at the Broken Oar. Speak."
+  1. "Good day to you." -> hub
+  2. "I'm in a hurry." -> hub set curt
+  3. "Out of my way." -> hub set angered
+  4. "[Leave]" -> END:left
+[hub] Hollis: "Anything else?"
+  1. "Heard any news?" -> rumor_1 if !done_rumor
+  2. "I could use a friend here." -> persuade_1 if !angered !done_persuade
+  3. "Tell me more about lights in the old mill." -> quest_1 if knows_rumor !done_quest
+  4. "Farewell." -> END:farewell
+[rumor_1] Hollis: "Word is, lights in the old mill."
+  1. "Go on." -> rumor_2
+  2. "Spare me the gossip." -> hub set done_rumor
+[rumor_2] Hollis: "Mind you keep that to yourself."
+  1. "Go on." -> rumor_3
+  2. "Spare me the gossip." -> hub set done_rumor
+[rumor_3] Hollis: "And that's not the half of it."
+  1. "Interesting." -> hub set knows_rumor done_rumor
+  2. "Spare me the gossip." -> hub set done_rumor
+[persuade_1] Hollis: "Friends are earned, stranger."
+  1. "Then let me earn it." -> hub set trusted done_persuade
+  2. "You'd be wise to help me." -> END:hostile set angered
+  3. "Fair enough." -> hub set done_persuade
+[quest_1] Hollis: "If you mean lights in the old mill, someone ought to look into it. I'd pay."
+  1. "I'll do it." -> END:quest set quest_accepted
+  2. "How much?" -> quest_2
+  3. "Not my problem." -> hub set done_quest
+[quest_2] Hollis: "More than you'd think. Well?"
+  1. "Deal." -> END:quest set quest_accepted
+  2. "Still no." -> hub set done_quest
+```
+
+`--stats` checks the graph by walking every reachable (node, flags) state from the start, not just the node graph, so it catches a choice gated on a flag that can only be set after it. A rule break is a goto to a missing node, a test of a flag nothing sets, an unreachable node, a choice never enabled, a flag never set on a reachable path, a state with no enabled choice, or a loop in the state graph (a path that could go on forever). It also reports the number of distinct paths, the endings reachable and the longest path. The exit code is 1 on any rule break.
+
+```sh
+python pcg.py dialogue --seed 2 --topics 3 --stats
+```
+
+```json
+{"rule_breaks": [], "nodes": 8, "choices": 22, "flags": 8, "states": 72, "paths": 118, "endings": ["farewell", "hostile", "left", "quest"], "longest": 11}
+```
+
+`--check my.json` runs the same checks on a graph you wrote: `{"start": "a", "nodes": {"a": {"text": "...", "choices": [{"text": "...", "if": ["met"], "set": ["k"], "goto": "b"}, {"text": "Bye", "end": "farewell"}]}}}`. `--range N` runs the checks over seeds 1..N and reports path counts and how many seeds can reach each ending.
+
+```sh
+python pcg.py dialogue --range 30
+```
+
+```json
+{"seeds": 30, "rule_breaks": 0, "distinct": 30, "paths": {"min": 106, "p50": 373, "max": 1438}, "longest_p50": 11, "ending_seeds": {"farewell": 30, "fight": 15, "hostile": 27, "left": 30, "quest": 13}}
+```
+
 ### ecosim
 
 A predator-prey ecosystem as an agent simulation. Since 0.40.0. This is the Wilensky wolf-sheep-grass model on a torus (`--w` by `--h`, default 40 x 40). Each grass cell is grown or regrowing for `--regrow` steps. Every step, each animal in a seeded shuffled order moves to one of its 8 neighbours and pays 1 energy. Prey eat grown grass (`--prey-gain`) and predators eat a prey on their cell (`--pred-gain`). An animal at 0 energy dies; otherwise it breeds with chance `--prey-birth` or `--pred-birth` percent and gives the young half its energy. The output is the grass, prey and predator count every `--every` steps; `--json` gives the parameters, the full series, each step's births and deaths and the final census.

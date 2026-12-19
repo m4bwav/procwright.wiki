@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.41.0 (2026-12-19)
+
+`dialogue` command: seeded NPC conversation graphs with flag conditions; `--stats` walks the node-and-flags state graph to prove every node is reachable, every path ends and no choice tests a flag that nothing sets; `--check` runs the same checks on your own JSON graph; `--range` reports path counts and endings over seeds (`pcg.dialogue`, `pcg.dialogue_stats`, `pcg.dialogue_range`). No existing output moved.
+
 ## 0.40.0 (2026-12-19)
 
 `ecosim` command: a predator, prey and grass agent ecosystem with a seeded agent order; `--stats` checks every step against a births-and-deaths ledger and reports the outcome and the oscillation period, and `--range` reports the coexistence rate over seeds (`pcg.ecosim`, `pcg.ecosim_stats`, `pcg.ecosim_range`, `pcg.eco_period`). No existing output moved.
