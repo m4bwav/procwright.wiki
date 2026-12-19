@@ -114,6 +114,12 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 ![autotile](images/autotile.png)
 
+## [Hex, circular and square mazes](Generator-polymaze)
+
+![polymaze hex](images/polymaze-hex.svg)
+
+![polymaze polar](images/polymaze-polar.svg)
+
 ## [Minesweeper with no guessing](Generator-minesweeper)
 
 ![minesweeper](images/minesweeper.png)

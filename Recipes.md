@@ -226,6 +226,14 @@ python skills/procwright/scripts/pcg.py autotile --gen cave --seed 1 --png tiles
 
 See [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile).
 
+## A hex or circular maze with its solution drawn
+
+```
+python skills/procwright/scripts/pcg.py polymaze --seed 3 --shape polar --width 12 --svg round.svg --path
+```
+
+See [Hex, circular and square mazes](Generator-polymaze).
+
 ## Minesweeper boards that never force a guess
 
 ```
