@@ -233,3 +233,67 @@ python skills/procwright/scripts/pcg.py minesweeper --seed 3 --width 30 --height
 ```
 
 See [Minesweeper with no guessing](Generator-minesweeper).
+
+## Life, Generations and range rules on a grid
+
+```
+python skills/procwright/scripts/pcg.py life --seed 2 --width 96 --height 64 --steps 60 --png life.png
+```
+
+See [Cellular automata: Life, Generations, Larger than Life](Generator-life).
+
+## Bigger texture from a small sample
+
+```
+python skills/procwright/scripts/pcg.py texsynth --exemplar bricks --seed 1 --width 64 --height 32 --patch 6
+```
+
+See [Texture synthesis from an exemplar](Generator-texsynth).
+
+## A galaxy whose star systems generate on demand
+
+```
+python skills/procwright/scripts/pcg.py galaxy --seed 4 --out galaxy.png
+```
+
+See [Spiral galaxy with star systems](Generator-galaxy).
+
+## City streets, blocks and lots
+
+```
+python skills/procwright/scripts/pcg.py streets --seed 1 --out streets.png
+```
+
+See [City streets by road growth](Generator-streets).
+
+## A night sky with named constellations
+
+```
+python skills/procwright/scripts/pcg.py constellation --seed 1 --json
+```
+
+See [Constellations, star names and myths](Generator-constellation).
+
+## Forest that grows by competing for light
+
+```
+python skills/procwright/scripts/pcg.py forest --seed 1 --years 400
+```
+
+See [Forest succession (gap model)](Generator-forest).
+
+## Predator and prey populations that cycle
+
+```
+python skills/procwright/scripts/pcg.py ecosim --seed 1 --stats
+```
+
+See [Predator, prey and grass ecosystem](Generator-ecosim).
+
+## Platformer levels that are always beatable
+
+```
+python skills/procwright/scripts/pcg.py platform --seed 1
+```
+
+See [Side-view platformer levels](Generator-platform).

@@ -117,3 +117,35 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [Minesweeper with no guessing](Generator-minesweeper)
 
 ![minesweeper](images/minesweeper.png)
+
+## [Cellular automata: Life, Generations, Larger than Life](Generator-life)
+
+![life](images/life.png)
+
+## [Texture synthesis from an exemplar](Generator-texsynth)
+
+![texsynth](images/texsynth.png)
+
+## [Spiral galaxy with star systems](Generator-galaxy)
+
+![galaxy](images/galaxy.png)
+
+## [City streets by road growth](Generator-streets)
+
+![streets](images/streets.png)
+
+## [Constellations, star names and myths](Generator-constellation)
+
+![constellation](images/constellation.png)
+
+## [Forest succession (gap model)](Generator-forest)
+
+![forest](images/forest.png)
+
+## [Predator, prey and grass ecosystem](Generator-ecosim)
+
+![ecosim](images/ecosim.png)
+
+## [Side-view platformer levels](Generator-platform)
+
+![platform](images/platform.png)
