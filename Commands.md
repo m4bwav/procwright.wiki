@@ -1,4 +1,4 @@
-Every `pcg.py` subcommand in 0.9.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`, loot against `v0.8.0`, dmap against `v0.9.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
+Every `pcg.py` subcommand in 0.25.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`, loot against `v0.8.0`, dmap against `v0.9.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
 
 ## Generators
 
@@ -286,6 +286,35 @@ python pcg.py keylock m.txt   # sample below drops all-wall rows
 {"solvable": true, "steps": 79, "keys_used": ["a", "b"]}
 ```
 
+### herringbone
+
+Sean Barrett's herringbone Wang tiles. Since 0.24.0. Bricks of 2x1 units (a unit is 6 cells) lie in a herringbone: unit (u, v) belongs to a horizontal brick when (u - v) mod 4 is 0 or 1, a vertical one otherwise. Every shared unit edge is open or shut by a coordinate hash, so both bricks agree whatever order they are built in, and each brick draws one of 4 tile variants for its kind and edge signature. The largest region is kept. The rectangular tiles hide the visible grid that square Wang tiles show. Works with `range` and `sheet`.
+
+```sh
+python pcg.py herringbone --seed 1 --width 36 --height 18
+```
+
+```text
+####################################
+###.......######.####..#############
+######....######.##....#############
+###.................#..............#
+###.#################.####.........#
+###.#################.###########.##
+###.#################.###########.##
+###.##########...####.###########..#
+###.##########...####.###..######..#
+#...###########.#####.###..######..#
+#...#####.......#####.###....####..#
+#...#####.###########.###....####.##
+#...#####.###########.#####..####.##
+#...#####.###########.#####..####.##
+#...#####..#####....#.#####..###..##
+#.#.#####.............#####........#
+###.#####..####....########.####...#
+####################################
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
@@ -561,6 +590,20 @@ python pcg.py loot crit.json -n 10000 --seed 1 --mode prd --stats
 ```text
 {"n": 10000, "counts": {"crit": 2018, "miss": 7982}, "longest_drought": {"crit": 12, "miss": 4}}
 ```
+
+### affix
+
+Diablo-style items from a JSON spec. Since 0.25.0. Each item draws a rarity by weight, a base by weight and an affix count from the rarity's `affixes: [lo, hi]`, then draws affixes by weight without replacement. An affix is eligible only while its exclusion `group` is untaken (no two cold-damage prefixes), its kind has a free slot (`max_prefix`, `max_suffix`, default 3 each), the item's rarity reaches its `min_rarity` (rarities rank in the order listed) and its `cost` fits what is left of the rarity's value `budget`. The stat value is uniform in `[min, max]`. Item k is seeded by (seed, k), so it stays the same whatever `-n` is. The name is the first prefix, the base and the first suffix. `--stats` prints only the expressive range: rarity mix, affix-count spread, budget use p50, distinct names and rolls, and two rule checks, `group_clashes` and `over_budget`, which must be 0.
+
+```sh
+python pcg.py affix affixes.json -n 1000 --seed 5 --stats
+```
+
+```text
+{"n": 1000, "rarity": {"magic": 296, "common": 590, "rare": 90, "legendary": 24}, "affix_count": {"0": 303, "1": 433, "2": 150, "3": 52, "4": 38, "5": 13, "6": 11}, "budget_use_p50": 0.393, "short_of_count": 0, "distinct_names": 117, "distinct_rolls": 525, "group_clashes": 0, "over_budget": 0}
+```
+
+with `affixes.json` from `skills/procwright/examples/` (4 rarities, 4 bases, 12 affixes in 9 groups). Among the first 40 items at seed 5 is a rare "Frozen Bow of the Leech" with cold damage 7, life on hit 8, attack speed 8% and dexterity 4, spending 21 of its 28 budget. `short_of_count` counts items that got fewer affixes than drawn because no eligible affix fitted; if it is high, raise the budgets or add cheap affixes.
 
 ### populate
 

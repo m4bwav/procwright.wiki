@@ -1,5 +1,17 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.25.0 (2026-12-19)
+
+`affix` command: items with weighted rarity tiers, affix exclusion groups, prefix and suffix caps, `min_rarity` gates and a value budget per rarity (`pcg.affixes`, `pcg.affix_stats`). No existing output moved.
+
+## 0.24.0 (2026-12-19)
+
+`herringbone` generator: Sean Barrett's herringbone Wang tiles with hash-coloured edges (`pcg.herringbone`). No existing output moved.
+
+## 0.22.0 and 0.23.0 (2026-12-19)
+
+planet.py 0.2.0 and 0.2.1: photoreal planet rendering, 26 archetypes, `ground`, `orbit` and `space` views, `ground --pano` panoramas. pcg.py unchanged.
+
 ## 0.21.0 (2026-12-19)
 
 `mission` gains `--valves` (one-way loop returns), `--secrets` (hidden `%` shortcuts that never skip a door), `--length/--locks/--loops` and `--json` (the mission graph). `pcg.mission_plan`, `keylock(g, secrets=False)`. No existing output moved.
