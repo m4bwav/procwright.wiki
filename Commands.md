@@ -638,6 +638,54 @@ python pcg.py rhythm --range 50 --bars 4
 {"seeds": 50, "distinct_melodies": 50, "out_of_range": 0, "out_of_scale": 0, "ends_on_tonic": 50, "max_leap": 10, "step_share_p50": 0.579, "span_p50": 14}
 ```
 
+### quest
+
+Quest trees. Since 0.28.0. Doran and Parberry's 2011 grammar, built from about 3,000 MMORPG quests: an NPC motivation (knowledge, comfort, reputation, serenity, protection, conquest, wealth, ability, equipment) picks one of its strategies, and the strategy's nonterminals (`<get>`, `<goto>`, `<learn>`, `<steal>`, `<spy>`, `<capture>`, `<kill>`, `<subquest>`) expand by rules until only atomic actions remain. `<subquest>` can nest a whole new motivation. Rule 0 of every nonterminal is all-atomic and is forced once `--depth` is reached, so every branch closes. Leaves get place, NPC, item and foe targets. `--json` prints the tree with stats.
+
+```sh
+python pcg.py quest --seed 4 --depth 2
+```
+
+```text
+conquest: attack enemy
+  <goto>
+    explore Ashford gate
+    goto the bandit camp
+  damage the cultists
+```
+
+`--range N` checks seeds 1..N: `non_atomic` must be 0 and every quest completable (walked in order, every give or exchange needs an item already held and every report a fact already learned).
+
+```sh
+python pcg.py quest --range 200
+```
+
+```json
+{"seeds": 200, "distinct": 196, "non_atomic": 0, "completable": 200, "within_bound": 200, "actions_p50": 5, "actions_max": 28, "nesting_p50": 3, "subquests_p50": 0, "motivations": {"ability": 22, "comfort": 26, "conquest": 22, "equipment": 17, "knowledge": 23, "protection": 18, "reputation": 20, "serenity": 22, "wealth": 30}}
+```
+
+### galaxy
+
+Galaxies and star systems. Since 0.29.0. Stars sit on 1-6 logarithmic spiral arms (`--arms`) with a Gaussian spread, plus a central bulge; spectral class follows main-sequence census weights (about 76% M dwarfs) and luminosity follows mass. Each star's planets are seeded by the seed and the star id alone, so `--system ID` prints the same system the star has inside the full galaxy. Orbits start at 0.1-0.3 AU times the square root of luminosity and step out by ratios of 1.4-2.0, a Titius-Bode-like spacing; planets inside the frost line (2.7 AU x sqrt(L)) are rocky, beyond it gas and ice giants; a rocky planet inside 0.95-1.37 AU x sqrt(L) is marked habitable. `--out map.png` draws the star map, `--json` prints everything.
+
+```sh
+python pcg.py galaxy --seed 1 --system 3
+```
+
+```json
+{"id": 3, "x": -16510.2, "y": 25928.6, "arm": 1, "class": "M", "mass": 0.445, "system": {"id": 3, "mass": 0.445, "luminosity": 0.03921, "frost_line": 0.5347, "hz": [0.1881, 0.2713], "planets": [{"a": 0.02422, "kind": "hot rocky", "habitable": false}, {"a": 0.04167, "kind": "hot rocky", "habitable": false}, {"a": 0.06069, "kind": "hot rocky", "habitable": false}, {"a": 0.09598, "kind": "rocky", "habitable": false}, {"a": 0.2368, "kind": "rocky", "habitable": true}, {"a": 0.3508, "kind": "rocky", "habitable": false}, {"a": 0.5909, "kind": "ice giant", "habitable": false}, {"a": 1.046, "kind": "gas giant", "habitable": false}, {"a": 3.584, "kind": "dwarf", "habitable": false}, {"a": 6.009, "kind": "ice giant", "habitable": false}, {"a": 11.83, "kind": "dwarf", "habitable": false}]}}
+```
+
+`--range N` re-checks every orbit (spacing, order, frost-line kind, habitable flag): `rule_breaks` must be 0. `arm_fraction` is the share of disc stars near an arm; a uniform disc scores 0.25.
+
+```sh
+python pcg.py galaxy --range 20
+```
+
+```json
+{"seeds": 20, "arm_fraction_p50": 0.969, "arm_fraction_min": 0.949, "planets_p50": 3185, "habitable_p50": 176, "rule_breaks": 0}
+```
+
 ### affix
 
 Diablo-style items from a JSON spec. Since 0.25.0. Each item draws a rarity by weight, a base by weight and an affix count from the rarity's `affixes: [lo, hi]`, then draws affixes by weight without replacement. An affix is eligible only while its exclusion `group` is untaken (no two cold-damage prefixes), its kind has a free slot (`max_prefix`, `max_suffix`, default 3 each), the item's rarity reaches its `min_rarity` (rarities rank in the order listed) and its `cost` fits what is left of the rarity's value `budget`. The stat value is uniform in `[min, max]`. Item k is seeded by (seed, k), so it stays the same whatever `-n` is. The name is the first prefix, the base and the first suffix. `--stats` prints only the expressive range: rarity mix, affix-count spread, budget use p50, distinct names and rolls, and two rule checks, `group_clashes` and `over_budget`, which must be 0.

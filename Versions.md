@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.29.0 (2026-12-19)
+
+`galaxy` command: spiral-arm star placement with a planetary system per star, Titius-Bode-like orbit ratios, frost line and habitable zone, rule checks over seeds (`pcg.galaxy`, `pcg.star_system`, `pcg.galaxy_stats`). No existing output moved.
+
+## 0.28.0 (2026-12-19)
+
+`quest` command: Doran-Parberry quest grammar with completability checks (`pcg.quest`, `pcg.quest_stats`, `pcg.quest_text`). No existing output moved.
+
 ## 0.27.0 (2026-12-19)
 
 `rhythm` command: Euclidean drum rhythms by Bjorklund's algorithm plus a scale-constrained Markov melody as a note list (`pcg.euclid`, `pcg.rhythm`, `pcg.rhythm_stats`). No existing output moved.
