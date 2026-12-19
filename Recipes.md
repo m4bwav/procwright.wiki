@@ -305,3 +305,67 @@ python skills/procwright/scripts/pcg.py platform --seed 1
 ```
 
 See [Side-view platformer levels](Generator-platform).
+
+## Race tracks that never cross themselves
+
+```
+python skills/procwright/scripts/pcg.py racetrack --seed 1 --stats
+```
+
+See [Closed racetrack circuits](Generator-racetrack).
+
+## Ship deck plans with every room reachable
+
+```
+python skills/procwright/scripts/pcg.py ship --seed 1 --kind freighter
+```
+
+See [Ship and vehicle deck plans](Generator-ship).
+
+## Sokoban levels proven solvable
+
+```
+python skills/procwright/scripts/pcg.py sokoban --seed 1 --boxes 3 --out level.xsb
+```
+
+See [Sokoban puzzles](Generator-sokoban).
+
+## Nonograms with one answer
+
+```
+python skills/procwright/scripts/pcg.py nonogram --seed 1 --width 15 --height 15
+```
+
+See [Nonogram (picross) puzzles](Generator-nonogram).
+
+## Kakuro with a unique filling
+
+```
+python skills/procwright/scripts/pcg.py kakuro --seed 4 --blank
+```
+
+See [Kakuro (cross sums) puzzles](Generator-kakuro).
+
+## Slitherlink with exactly one loop
+
+```
+python skills/procwright/scripts/pcg.py slitherlink --seed 1 --blank
+```
+
+See [Slitherlink loop puzzles](Generator-slitherlink).
+
+## Star battle grids with one placement
+
+```
+python skills/procwright/scripts/pcg.py starbattle --seed 1 --size 8 --blank
+```
+
+See [Star battle puzzles](Generator-starbattle).
+
+## Hashi puzzles with one bridging
+
+```
+python skills/procwright/scripts/pcg.py hashi --seed 1 --blank
+```
+
+See [Hashi (bridges) puzzles](Generator-hashi).

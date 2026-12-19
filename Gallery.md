@@ -155,3 +155,35 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [Side-view platformer levels](Generator-platform)
 
 ![platform](images/platform.png)
+
+## [Closed racetrack circuits](Generator-racetrack)
+
+![racetrack](images/racetrack.png)
+
+## [Ship and vehicle deck plans](Generator-ship)
+
+![ship](images/ship.png)
+
+## [Sokoban puzzles](Generator-sokoban)
+
+![sokoban](images/sokoban.png)
+
+## [Nonogram (picross) puzzles](Generator-nonogram)
+
+![nonogram](images/nonogram.png)
+
+## [Kakuro (cross sums) puzzles](Generator-kakuro)
+
+![kakuro](images/kakuro.png)
+
+## [Slitherlink loop puzzles](Generator-slitherlink)
+
+![slitherlink](images/slitherlink.png)
+
+## [Star battle puzzles](Generator-starbattle)
+
+![starbattle](images/starbattle.png)
+
+## [Hashi (bridges) puzzles](Generator-hashi)
+
+![hashi](images/hashi.png)
