@@ -113,3 +113,7 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile)
 
 ![autotile](images/autotile.png)
+
+## [Minesweeper with no guessing](Generator-minesweeper)
+
+![minesweeper](images/minesweeper.png)

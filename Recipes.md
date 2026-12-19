@@ -225,3 +225,11 @@ python skills/procwright/scripts/pcg.py autotile --gen cave --seed 1 --png tiles
 ```
 
 See [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile).
+
+## Minesweeper boards that never force a guess
+
+```
+python skills/procwright/scripts/pcg.py minesweeper --seed 3 --width 30 --height 16 --mines 99
+```
+
+See [Minesweeper with no guessing](Generator-minesweeper).
