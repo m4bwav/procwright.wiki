@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.42.0 (2026-12-19)
+
+`life`: Larger than Life range-r rules (Golly `R5,C0,M1,S34..58,B34..45,NM` form; named bosco, majority, waffle, globe), hexagonal (`B2/S34H`) and von Neumann (`V`) neighbourhoods, Golly RLE read (`--grid x.rle`) and write (`--rle`) (`pcg.life_rle`, `pcg.life_rle_parse`, `pcg.ltl_rule`, `pcg.life_offsets`). No existing output moved.
+
 ## 0.41.0 (2026-12-19)
 
 `dialogue` command: seeded NPC conversation graphs with flag conditions; `--stats` walks the node-and-flags state graph to prove every node is reachable, every path ends and no choice tests a flag that nothing sets; `--check` runs the same checks on your own JSON graph; `--range` reports path counts and endings over seeds (`pcg.dialogue`, `pcg.dialogue_stats`, `pcg.dialogue_range`). No existing output moved.

@@ -839,6 +839,26 @@ python pcg.py life --range 20
 {"rule": "B3/S23", "seeds": 20, "periods": {"2": 3, "none": 17}, "pop_p50": 110, "pop_min": 47, "pop_max": 201, "distinct_finals": 20, "rule_breaks": 0}
 ```
 
+Since 0.42.0 `--rule` also takes other neighbourhoods. A trailing `H` makes a B/S rule hexagonal (`B2/S34H`, Golly's skewed square grid with 6 neighbours) and `V` makes it von Neumann (4 neighbours). Larger than Life rules use Golly's form `R5,C0,M1,S34..58,B34..45,NM`: range R (1-50), C states (0 means two), M1 counts the cell itself, S and B count ranges joined by `;`, and N is M (Moore), N (von Neumann) or H (hex). Named LtL rules: bosco, majority, waffle, globe. `majority` (radius 4 majority vote) turns a 50% soup into smooth blobs, which makes it a cave generator. `--range` checks these rules too.
+
+```sh
+python pcg.py life --rule majority --fill 50 --wrap --range 10 --width 48 --height 32 --steps 40
+```
+
+```json
+{"rule": "R4,C0,M1,S41..81,B41..81,NM", "seeds": 10, "periods": {"1": 7, "extinct": 3}, "pop_p50": 829, "pop_min": 0, "pop_max": 1536, "distinct_finals": 5, "rule_breaks": 0}
+```
+
+Patterns in Golly RLE: `--grid x.rle` reads one (`b`/`o` cells, `.`/`A`-`X` for Generations states, `$` row ends, `#` comment lines) and centres it in `--width` x `--height`; the header's `rule =` is used unless you pass `--rule`. `--rle out.rle` writes the final grid as RLE. A glider (`x = 3, y = 3, rule = B3/S23` then `bob$2bo$3o!`) on an 8x8 torus:
+
+```sh
+python pcg.py life --grid glider.rle --width 8 --height 8 --wrap --steps 100 --rle g.rle
+```
+
+```json
+{"rule": "B3/S23", "states": 2, "steps": 32, "period": 32, "transient": 0, "population": 5, "pop_max": 5, "pop_min": 5}
+```
+
 ### prefab
 
 Dungeon prefab stitching, a grid generator. Since 0.34.0. Room templates carry door sockets `+` on their rim; each is tried in every distinct 90-degree rotation. From a centred start room an open socket is picked, a rotated prefab with an opposite-facing socket is aligned onto it and rejected if it leaves the map or lands on floor already placed (shared walls are allowed); after 30 failed tries the socket is sealed with `#`, and leftover sockets are sealed at the end. Every room joins through a door to a room already placed, so the map is a connected tree. `--prefabs file.txt` loads your own templates (a blank line between them; a template with no rim `+` is an error), `--rooms` caps the count, `--stats` prints the checks. Works with `range` and `sheet`.
