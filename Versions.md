@@ -1,0 +1,19 @@
+Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
+
+## 0.2.0 (2026-12-18)
+
+Added to `pcg.py`:
+
+- `noise --kind worley` and `--kind simplex`.
+- `chunks`, `rooms`, `keylock` and `erode`.
+- `range --diversity` and `range --heatmap`.
+
+No seeded output from 0.1.0 moved. The new `range` fields appear only when their flag is given, so 0.1.0 `range` output stays the same.
+
+## 0.1.0 (2026-12-18)
+
+First release: `seed`, `noise` (perlin and value), `poisson`, `cave`, `bsp`, `walk`, `wfc`, `lsys`, `grammar`, `markov`, `connect`, `range`, `sheet` and `determinism`.
+
+## Upgrading
+
+Nothing to change: every 0.1.0 command and option works the same in 0.2.0. For this wiki the 0.1.0 commands on these pages were run under both tags: every output matched except the `--version` line.
