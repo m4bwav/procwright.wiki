@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.9.0 (2026-12-18)
+
+Added `dmap`: Dijkstra maps with multiple sources, glyph costs, the farthest cell and a flee (safety) map. No seeded output moved.
+
+## 0.8.1 (2026-12-18)
+
+`loot --mode prd` with three or more entries now exits with a clean error instead of a traceback.
+
 ## 0.8.0 (2026-12-18)
 
 Added `loot`: weighted drops with independent rolls, a shuffle bag or pseudo-random distribution. No seeded output moved.

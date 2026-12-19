@@ -1,4 +1,4 @@
-Every `pcg.py` subcommand in 0.8.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`, loot against `v0.8.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
+Every `pcg.py` subcommand in 0.9.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`, loot against `v0.8.0`, dmap against `v0.9.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
 
 ## Generators
 
@@ -195,6 +195,29 @@ python pcg.py path d.txt
 
 ```text
 {"start": [4, 1], "goal": [28, 14], "cost": 41, "steps": 41}
+```
+
+### dmap
+
+Since 0.9.0. A Dijkstra map (the Brogue technique): the step cost from every floor cell to the nearest source, over a grid file from `cave`, `bsp`, `walk` or `maze`. `--sources` takes `x,y;x,y` and defaults to the first floor cell; `--costs` works as for `path`. `farthest` is the cell with the highest distance, a good place for an exit or a boss. `--flee 1.2` turns it into a safety map: distances are multiplied by -1.2 and relaxed again, so a monster rolling downhill runs away but routes around dead ends. `--out` writes the distances as base-36 digits (capped at `z`, `#` wall, `?` unreachable).
+
+```sh
+python pcg.py cave --seed 7 --width 30 --height 12 --out cave.txt
+python pcg.py dmap cave.txt --out d.txt
+```
+
+```text
+{"sources": [[12, 2]], "reachable": 173, "unreachable": 0, "max": 21, "farthest": [26, 9], "mean": 11.006}
+```
+
+`d.txt` then starts:
+
+```text
+##############################
+##############################
+############0123#######defg###
+###########2123456789abcdefg##
+######87654323456789abcdefgh##
 ```
 
 ### poisson
