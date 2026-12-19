@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="158">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py conlang --seed 1</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">language 1  syllable (C)(L)V(C)  words of 2-3 syllables</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">consonants: t k d f s ʃ&lt;sh&gt; m n ŋ&lt;ñ&gt; l r j&lt;y&gt;</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">vowels: a i u aː&lt;á&gt; iː&lt;ii&gt;</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">banned: ts, ʃn, nk, mʃ, VV</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">lexicon: dimku 'water', fláshlasim 'river', iifá 'stone', friiki 'hill', áfrukñá 'mountain', ulá 'sea', mák...</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">places: Shitatliiránla 'horse-bridge', Shitatfláshlasim 'horse-river', Ñudislashyiitkliikyá 'great-town', M...</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">people: Nani, Limumfusu, Aniimli, Ráñasu, Dashtramsu, Duknut, Ána, Áfrasiimsu</text>
+</svg>

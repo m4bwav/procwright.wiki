@@ -369,3 +369,83 @@ python skills/procwright/scripts/pcg.py hashi --seed 1 --blank
 ```
 
 See [Hashi (bridges) puzzles](Generator-hashi).
+
+## Crosswords that fill with real words
+
+```
+python skills/procwright/scripts/pcg.py crossword --seed 1
+```
+
+See [Crossword fills](Generator-crossword).
+
+## Sentences from a Tracery grammar
+
+```
+python skills/procwright/scripts/pcg.py grammar skills/procwright/examples/tale.json --seed 1 -n 4
+```
+
+See [Tracery grammars](Generator-grammar).
+
+## Fantasy names trained on a word list
+
+```
+python skills/procwright/scripts/pcg.py markov skills/procwright/examples/names.txt --seed 1 -n 12
+```
+
+See [Markov names](Generator-markov).
+
+## Poems in meter and rhyme
+
+```
+python skills/procwright/scripts/pcg.py verse --seed 1 --form limerick
+```
+
+See [Metered, rhyming verse](Generator-verse).
+
+## A naming language per culture
+
+```
+python skills/procwright/scripts/pcg.py conlang --seed 1
+```
+
+See [Constructed languages](Generator-conlang).
+
+## A dated chronicle of rising and falling factions
+
+```
+python skills/procwright/scripts/pcg.py history --seed 1 --years 60
+```
+
+See [World history chronicles](Generator-history).
+
+## History, names and quests from one seed
+
+```
+python skills/procwright/scripts/pcg.py saga --seed 1 --hooks 3
+```
+
+See [Sagas: history, language and quests](Generator-saga).
+
+## NPC conversations with no dead ends
+
+```
+python skills/procwright/scripts/pcg.py dialogue --seed 1 --role innkeeper
+```
+
+See [NPC dialogue graphs](Generator-dialogue).
+
+## Quests built from a motivation
+
+```
+python skills/procwright/scripts/pcg.py quest --seed 1 --motivation knowledge
+```
+
+See [Quest trees](Generator-quest).
+
+## Creatures assembled from parts
+
+```
+python skills/procwright/scripts/pcg.py creature --seed 1
+```
+
+See [Creatures from body parts](Generator-creature).

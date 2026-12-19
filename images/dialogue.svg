@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="494">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py dialogue --seed 1</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Old Mother Rook (hermit), topics: rumor, trade, persuade, secret</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[greet] Old Mother Rook: "Another traveller at the hollow oak. Speak."</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Good day to you." -&gt; hub</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "I'm in a hurry." -&gt; hub set curt</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  3. "[Leave]" -&gt; END:left</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[hub] Old Mother Rook: "What else do you want?"</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Heard any news?" -&gt; rumor_1 if !done_rumor</text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "What have you got?" -&gt; trade_1 if !angered !done_trade</text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  3. "I could use a friend here." -&gt; persuade_1 if !angered !done_persuade</text>
+<text x="8" y="188" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  4. "What aren't you telling me?" -&gt; secret_1 if knows_rumor trusted !done_secret</text>
+<text x="8" y="204" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  5. "Farewell." -&gt; END:farewell</text>
+<text x="8" y="220" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[rumor_1] Old Mother Rook: "Word is, a star that fell last winter."</text>
+<text x="8" y="236" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Go on." -&gt; rumor_2</text>
+<text x="8" y="252" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "Spare me the gossip." -&gt; hub set done_rumor</text>
+<text x="8" y="268" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[rumor_2] Old Mother Rook: "Mind you keep that to yourself."</text>
+<text x="8" y="284" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Interesting." -&gt; hub set knows_rumor done_rumor</text>
+<text x="8" y="300" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "Spare me the gossip." -&gt; hub set done_rumor</text>
+<text x="8" y="316" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[trade_1] Old Mother Rook: "I can offer a sprig of moonwort."</text>
+<text x="8" y="332" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "I'll take it." -&gt; trade_2 set bought</text>
+<text x="8" y="348" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "Not today." -&gt; hub set done_trade</text>
+<text x="8" y="364" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[trade_2] Old Mother Rook: "A fair deal. Pleasure doing business."</text>
+<text x="8" y="380" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Likewise." -&gt; hub set done_trade</text>
+<text x="8" y="396" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[persuade_1] Old Mother Rook: "Friends are earned, stranger."</text>
+<text x="8" y="412" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "Then let me earn it." -&gt; hub set trusted done_persuade</text>
+<text x="8" y="428" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  2. "You'd be wise to help me." -&gt; END:hostile set angered</text>
+<text x="8" y="444" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  3. "Fair enough." -&gt; hub set done_persuade</text>
+<text x="8" y="460" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">[secret_1] Old Mother Rook: "Since you've been straight with me: a star that fell last wi...</text>
+<text x="8" y="476" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">  1. "I'll keep it quiet." -&gt; hub set knows_secret done_secret</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="190">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py verse --seed 1 --form limerick, then --form haiku</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Each forest streams over his pyre,</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">The thunder beholds no desire,</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">No lost bay waits still,</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Lone bark hides our chill,</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">No raven returns in the spire.</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve"></text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Dark door binds each song,</text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">And his clay parts on my eye,</text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">Lone tune keeps my bark.</text>
+</svg>

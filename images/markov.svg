@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="302">
+<rect width="100%" height="100%" fill="#e8e0cc"/>
+<text x="8" y="22" font-family="monospace" font-size="14" font-weight="bold" fill="#d03030">pcg.py markov names.txt --seed 1 -n 16</text>
+<text x="8" y="44" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">garic</text>
+<text x="8" y="60" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">orund</text>
+<text x="8" y="76" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">rowen</text>
+<text x="8" y="92" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">quillowen</text>
+<text x="8" y="108" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">peren</text>
+<text x="8" y="124" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">faelowen</text>
+<text x="8" y="140" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">faelen</text>
+<text x="8" y="156" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">faelon</text>
+<text x="8" y="172" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">bren</text>
+<text x="8" y="188" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">liorian</text>
+<text x="8" y="204" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">tan</text>
+<text x="8" y="220" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">isoldrian</text>
+<text x="8" y="236" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">jorwen</text>
+<text x="8" y="252" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">ulrian</text>
+<text x="8" y="268" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">elon</text>
+<text x="8" y="284" font-family="monospace" font-size="13" fill="#20222a" xml:space="preserve">perys</text>
+</svg>

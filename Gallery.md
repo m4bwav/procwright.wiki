@@ -187,3 +187,43 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 ## [Hashi (bridges) puzzles](Generator-hashi)
 
 ![hashi](images/hashi.png)
+
+## [Crossword fills](Generator-crossword)
+
+![crossword](images/crossword.svg)
+
+## [Tracery grammars](Generator-grammar)
+
+![grammar](images/grammar.svg)
+
+## [Markov names](Generator-markov)
+
+![markov](images/markov.svg)
+
+## [Metered, rhyming verse](Generator-verse)
+
+![verse](images/verse.svg)
+
+## [Constructed languages](Generator-conlang)
+
+![conlang](images/conlang.svg)
+
+## [World history chronicles](Generator-history)
+
+![history](images/history.svg)
+
+## [Sagas: history, language and quests](Generator-saga)
+
+![saga](images/saga.svg)
+
+## [NPC dialogue graphs](Generator-dialogue)
+
+![dialogue](images/dialogue.svg)
+
+## [Quest trees](Generator-quest)
+
+![quest](images/quest.svg)
+
+## [Creatures from body parts](Generator-creature)
+
+![creature](images/creature.svg)
