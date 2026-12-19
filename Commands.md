@@ -853,6 +853,47 @@ python pcg.py prefab --range 20
 {"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
 ```
 
+### ecosim
+
+A predator-prey ecosystem as an agent simulation. Since 0.40.0. This is the Wilensky wolf-sheep-grass model on a torus (`--w` by `--h`, default 40 x 40). Each grass cell is grown or regrowing for `--regrow` steps. Every step, each animal in a seeded shuffled order moves to one of its 8 neighbours and pays 1 energy. Prey eat grown grass (`--prey-gain`) and predators eat a prey on their cell (`--pred-gain`). An animal at 0 energy dies; otherwise it breeds with chance `--prey-birth` or `--pred-birth` percent and gives the young half its energy. The output is the grass, prey and predator count every `--every` steps; `--json` gives the parameters, the full series, each step's births and deaths and the final census.
+
+```sh
+python pcg.py ecosim --seed 1 --every 100
+```
+
+```text
+t	grass	prey	pred
+0	794	100	25
+100	1064	80	143
+200	927	117	90
+300	929	90	156
+400	1000	100	76
+500	1072	77	138
+600	1048	70	120
+700	980	78	140
+800	1093	88	100
+```
+
+`--stats` checks the run against a ledger without rerunning the model: no count is negative, grass stays within the grid, each step's population equals the last plus births minus starvation and predation, grass equals the last minus eaten plus regrown, the last row equals the final census, and no live animal has 0 energy or sits off the grid. It then names the outcome (coexist, predators extinct, prey extinct, all dead) and finds the oscillation period by autocorrelation of the smoothed series after 100 burn-in steps, with how far the predator peak trails the prey peak.
+
+```sh
+python pcg.py ecosim --seed 1 --stats
+```
+
+```json
+{"steps_run": 800, "coexist": true, "outcome": "coexist", "prey_period": 211, "prey_ac": 0.546, "pred_period": 195, "pred_ac": 0.568, "oscillating": true, "peak_prey": 160, "peak_pred": 172, "rule_breaks": [], "pred_lag": 70}
+```
+
+`--range N` runs seeds 1 to N and reports the coexistence rate and how many seeds cycle. At Wilensky's own rates (prey birth 4, predator gain 20) predators die out in most seeds and nothing cycles clearly, which is why the defaults raise prey birth to 10 and predator gain to 30.
+
+```sh
+python pcg.py ecosim --range 30
+```
+
+```json
+{"seeds": 30, "rule_breaks": 0, "distinct": 30, "outcomes": {"coexist": 30}, "coexist_rate": 1.0, "oscillating": 23, "period": {"min": 140, "p50": 177, "max": 329}, "pred_lag_p50": 54}
+```
+
 ### texsynth
 
 Texture synthesis from a small exemplar. Since 0.38.0. The exemplar is a text grid (one glyph per cell), a PPM image (P3 or P6) or a built-in (`bricks`, `weave`, `pebbles`). `--method quilt` (the default) is Efros-Freeman image quilting: `--patch` squares are laid with `--overlap`, each picked at random among the exemplar patches whose overlap error is within (1 + `--tol`) of the best, and joined to their neighbours along a minimum-error boundary cut. `--method efros` is Efros-Leung sampling: cell by cell in scanline order, copying an exemplar cell whose neighbourhood above and to the left (half-width `-n`) best matches what is already placed. Text output prints to the terminal or `--out`; an RGB exemplar needs `--out file.ppm` or `--out file.png`.
