@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.39.0 (2026-12-19)
+
+`streets --lots`: building lots along every street, each with a `floorplan` whose front door faces the street, checked so no building leaves its lot or block and every door reaches its street (`pcg.street_lots`, `pcg.lots_stats`). The skill description was shortened to fit the 1024-character limit. No existing output moved.
+
 ## 0.38.0 (2026-12-19)
 
 `texsynth` command: texture synthesis from a text-grid, PPM or built-in exemplar by image quilting with a minimum-error seam cut or Efros-Leung sampling; `--stats` and `--range` check every cell against its exemplar source and measure window match against a shuffled baseline (`pcg.texsynth`, `pcg.texsynth_quilt`, `pcg.texsynth_efros`, `pcg.texsynth_stats`). No existing output moved.

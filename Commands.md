@@ -805,6 +805,18 @@ python pcg.py streets --range 10 --segments 600
 {"seeds": 10, "edges_p50": 590, "blocks_p50": 162, "blocks_min": 119, "dead_ends_p50": 30, "junctions_p50": 271, "block_area_p50": 900.3, "distinct_lengths": 10, "rule_breaks": 0}
 ```
 
+`--lots` (since 0.39.0) turns every block into a town: lots are cut along each block edge in the street's frame (2 units back from the road, 7-12 by 7-10 tiles of 2 units, 2-unit gaps), kept only when the whole lot is inside the block and overlaps no other lot, and each lot gets a `floorplan` building whose entrance row faces its street. `lots_stats` checks every building tile is inside its lot and its block, no two lots overlap, each building has one entrance, and walking out of that door reaches its own street. `--out town.png` draws walls, floors and doors; `--json` adds the lots with their floorplans.
+
+```sh
+python pcg.py streets --seed 1 --lots
+```
+
+```json
+"lots": {"lots": 190, "blocks_with_lots": 88, "out_of_lot": 0, "out_of_block": 0, "overlaps": 0, "doors_off_street": 0, "rule_breaks": 0}
+```
+
+`--range 10 --lots` adds `lots_p50` (196), `lots_min` (145) and `lot_rule_breaks`, which must be 0.
+
 ### life
 
 Life-like and Generations cellular automata from a rule string. Since 0.33.0. `--rule` takes `B3/S23`, `S23/B3`, the S/B form `23/3`, Generations `B2/S/C3` or S/B/C `/2/3`, or a name (life, highlife, seeds, daynight, maze, coral, replicator, brian, starwars, frogs). It runs a seeded soup (`--fill` percent alive) or a `--grid` pattern file (`.` dead, `#` or `O` alive). In Generations rules an alive cell that fails S starts dying and ticks through states 2..C-1 back to dead; only alive cells count as neighbours. Each state is hashed per step, and the first repeat gives `period` (1 still life, 2 or more an oscillator, 0 extinct, null when nothing repeats within `--steps`) and `transient`. Dead border by default, `--wrap` for a torus. `--out` text, `--png` image, `--series` population per step.
