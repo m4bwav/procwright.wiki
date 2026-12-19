@@ -68,6 +68,16 @@ python pcg.py range bsp --seeds 30 --diversity
 
 `--heatmap FILE --x METRIC --y METRIC` writes a 2D histogram PNG of one metric against another, the usual expressive-range plot.
 
+`range rooms` (since 0.4.0) measures the room graph from `rooms` instead of a grid: per seed the room count, edges, cycles, depth (graph diameter in hops), dead ends and mean degree. `--radius` and `--loops` pass through to `rooms`; the heatmap defaults to rooms against depth.
+
+```sh
+python pcg.py range rooms --seeds 20 --csv r.csv
+```
+
+```text
+{"rooms": {"p05": 6, "p50": 8, "p95": 9, "min": 6, "max": 9}, "edges": {"p05": 6, "p50": 8, "p95": 10, "min": 6, "max": 10}, "cycles": {"p05": 1, "p50": 1, "p95": 2, "min": 1, "max": 2}, "depth": {"p05": 3, "p50": 5, "p95": 5, "min": 3, "max": 5}, "dead_ends": {"p05": 1, "p50": 2, "p95": 4, "min": 0, "max": 4}, "mean_degree": {"p05": 2.0, "p50": 2.0, "p95": 2.25, "min": 2.0, "max": 2.25}, "distinct_outputs": 20}
+```
+
 ## sheet
 
 A contact sheet PNG of a grid generator over many seeds, for looking at the spread by eye. `--first` sets the first seed and `--cols` the columns.

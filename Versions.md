@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.4.0 (2026-12-18)
+
+Added `range rooms`: graph metrics (rooms, edges, cycles, depth, dead ends, mean degree) over many `rooms` seeds. No seeded output moved.
+
+## 0.3.0 (2026-12-18)
+
+Added `voronoi` (with Lloyd `--relax`), `path` (A* with glyph costs) and `erode --thermal`/`--talus`. No seeded output moved; `thermal_moved` appears only with its flag.
+
 ## 0.2.0 (2026-12-18)
 
 Added to `pcg.py`:
@@ -16,4 +24,4 @@ First release: `seed`, `noise` (perlin and value), `poisson`, `cave`, `bsp`, `wa
 
 ## Upgrading
 
-Nothing to change: every 0.1.0 command and option works the same in 0.2.0. For this wiki the 0.1.0 commands on these pages were run under both tags: every output matched except the `--version` line.
+Nothing to change: every earlier command and option works the same in 0.4.0. For this wiki the 0.1.0 commands on these pages were run under both tags: every output matched except the `--version` line.

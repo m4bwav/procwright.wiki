@@ -22,7 +22,7 @@ python skills/procwright/scripts/pcg.py --version
 ```
 
 ```text
-0.2.0
+0.4.0
 ```
 
 A first cave, 40 by 12, seed 7. Without `--out` the grid goes to the terminal; with it, to a file:

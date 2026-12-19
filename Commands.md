@@ -1,4 +1,4 @@
-Every `pcg.py` subcommand in 0.2.0. Each example ran against the `v0.2.0` tag, from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
+Every `pcg.py` subcommand in 0.4.0. Each example ran against the `v0.4.0` tag, from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
 
 ## Generators
 
@@ -94,6 +94,41 @@ python pcg.py erode --seed 2 --size 128 --drops 20000 --out eroded.png
 
 ```text
 {"drops": 20000, "moved": 415.8775, "out": "eroded.png"}
+```
+
+`--thermal N` (since 0.3.0) runs N thermal-erosion passes after the droplets: wherever a slope is steeper than `--talus`, material slides downhill. It conserves mass and softens the cliffs droplets leave. The droplet result is unchanged; `thermal_moved` is added only when the flag is given.
+
+```sh
+python pcg.py erode --seed 2 --size 128 --drops 20000 --thermal 30 --out eroded.png
+```
+
+```text
+{"drops": 20000, "moved": 415.8775, "out": "eroded.png", "thermal_moved": 20.849}
+```
+
+### voronoi
+
+Since 0.3.0. Nearest-site regions over a grid, written as a PNG. `--relax N` runs N Lloyd steps (each site moves to its region's centroid); 2 or 3 steps even out the cells. `area_cv` is the coefficient of variation of region areas: lower means more even cells.
+
+```sh
+python pcg.py voronoi --seed 7 --sites 12 --relax 2 --out vor.png
+```
+
+```text
+{"sites": 12, "relax": 2, "min_area": 212, "max_area": 728, "area_cv": 0.328, "out": "vor.png"}
+```
+
+### path
+
+Since 0.3.0. A* over a grid file from `cave`, `bsp` or `walk`. `--start` and `--goal` take `x,y` and default to the first and last floor cells. `--costs` is JSON mapping glyphs to step costs; `null` blocks a glyph, e.g. `{"~":5,"^":null}`.
+
+```sh
+python pcg.py bsp --seed 3 --width 30 --height 16 > d.txt
+python pcg.py path d.txt
+```
+
+```text
+{"start": [4, 1], "goal": [28, 14], "cost": 41, "steps": 41}
 ```
 
 ### poisson
