@@ -1,5 +1,13 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.27.0 (2026-12-19)
+
+`rhythm` command: Euclidean drum rhythms by Bjorklund's algorithm plus a scale-constrained Markov melody as a note list (`pcg.euclid`, `pcg.rhythm`, `pcg.rhythm_stats`). No existing output moved.
+
+## 0.26.0 (2026-12-19)
+
+`floorplan` generator: building interiors by recursive room subdivision with spanning-tree doors, one loop door and a front entrance (`pcg.floorplan`). No existing output moved.
+
 ## 0.25.0 (2026-12-19)
 
 `affix` command: items with weighted rarity tiers, affix exclusion groups, prefix and suffix caps, `min_rarity` gates and a value budget per rarity (`pcg.affixes`, `pcg.affix_stats`). No existing output moved.

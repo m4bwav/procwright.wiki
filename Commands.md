@@ -315,6 +315,31 @@ python pcg.py herringbone --seed 1 --width 36 --height 18
 ####################################
 ```
 
+### floorplan
+
+Building interiors by recursive room subdivision. Since 0.26.0. The footprint (optionally L-shaped, by cutting a corner room) is split with one-tile walls until rooms are 3-9 cells a side. Doors `+` follow a spanning tree over neighbouring rooms plus one loop door, and the front entrance sits on the bottom wall, so every room is reachable. Works with `range` and `sheet`.
+
+```sh
+python pcg.py floorplan --seed 1 --width 30 --height 14
+```
+
+```text
+##############################
+###########....#.......#.....#
+###########....#.......#.....#
+###########....#.......+.....#
+###########+####.......#.....#
+###########....#.......#.....#
+#.........#....#.......#####+#
+#.........#....+.......#.....#
+#.........#....#########.....#
+#.........#....#.......#.....#
+#.........+....#.......#.....#
+#.........#....#.......+.....#
+#.........#....+.......#.....#
+############+#################
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
@@ -589,6 +614,28 @@ python pcg.py loot crit.json -n 10000 --seed 1 --mode prd --stats
 
 ```text
 {"n": 10000, "counts": {"crit": 2018, "miss": 7982}, "longest_drought": {"crit": 12, "miss": 4}}
+```
+
+### rhythm
+
+Music sequences. Since 0.27.0. Drum voices `name:hits[:rotation]` (default `kick:4,snare:2:4,hat:7:1`) are laid by Bjorklund's algorithm, the Euclidean rhythms Toussaint showed behind many traditional patterns: E(3,8) is `x..x..x.`, E(5,8) the cinquillo `x.xx.xx.`, and onsets are always maximally even. The melody gets its own seeded Euclidean rhythm (hits per bar from `--hits` or the seed); each note lasts to the next onset. Its pitch is a Markov walk over scale degrees, steps weighted 6, thirds 3, repeats 2, fourths and fifths 1, reflected back inside `--low`..`--high`, and the last note snaps to the nearest tonic. Scales: major, minor, dorian, phrygian, mixolydian, harmonic, pentatonic, minpent, blues. The output is a JSON note list (step, MIDI number, name, duration in steps) to write as MIDI or feed a synth.
+
+```sh
+python pcg.py rhythm --seed 3 --bars 1
+```
+
+```json
+{"steps": 16, "bars": 1, "scale": "minor", "root": "A3", "root_midi": 57, "patterns": {"kick": "x...x...x...x...", "snare": "....x.......x...", "hat": "..x.x.x..x.x.x.x", "melody": "x..x..x...x..x.."}, "notes": [{"step": 0, "midi": 69, "note": "A4", "dur": 3}, {"step": 3, "midi": 69, "note": "A4", "dur": 3}, {"step": 6, "midi": 65, "note": "F4", "dur": 4}, {"step": 10, "midi": 71, "note": "B4", "dur": 3}, {"step": 13, "midi": 69, "note": "A4", "dur": 3}], "stats": {"notes": 5, "out_of_range": 0, "out_of_scale": 0, "ends_on_tonic": true, "max_leap": 6, "step_share": 0.5, "span": 6}}
+```
+
+`--range N` checks seeds 1..N: `out_of_range` and `out_of_scale` must be 0.
+
+```sh
+python pcg.py rhythm --range 50 --bars 4
+```
+
+```json
+{"seeds": 50, "distinct_melodies": 50, "out_of_range": 0, "out_of_scale": 0, "ends_on_tonic": 50, "max_leap": 10, "step_share_p50": 0.579, "span_p50": 14}
 ```
 
 ### affix
