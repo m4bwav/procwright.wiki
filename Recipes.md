@@ -523,6 +523,15 @@ python skills/procwright/scripts/pcg.py melody --seed 1 --song song.wav   # chor
 
 [▶ Listen to the song (MP3)](audio/melody-seed1-song.mp3) · [▶ melody alone](audio/melody-seed1.mp3). See [Melody over chords, and whole songs](Generator-melody).
 
+## Retro sound effects (coin, jump, laser, explosion)
+
+```
+python skills/procwright/scripts/pcg.py sfx --preset coin --seed 1 --wav coin.wav
+python skills/procwright/scripts/pcg.py sfx --preset laser --range 200 --mutate 0.5   # expressive range
+```
+
+[▶ coin](audio/sfx-coin-seed1.mp3) · [▶ laser](audio/sfx-laser-seed1.mp3) · [▶ explosion](audio/sfx-explosion-seed1.mp3). See [Retro sound effects](Generator-sfx).
+
 ## Whole planets (planet.py)
 
 ```
