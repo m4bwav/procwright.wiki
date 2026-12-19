@@ -805,6 +805,28 @@ python pcg.py streets --range 10 --segments 600
 {"seeds": 10, "edges_p50": 590, "blocks_p50": 162, "blocks_min": 119, "dead_ends_p50": 30, "junctions_p50": 271, "block_area_p50": 900.3, "distinct_lengths": 10, "rule_breaks": 0}
 ```
 
+### life
+
+Life-like and Generations cellular automata from a rule string. Since 0.33.0. `--rule` takes `B3/S23`, `S23/B3`, the S/B form `23/3`, Generations `B2/S/C3` or S/B/C `/2/3`, or a name (life, highlife, seeds, daynight, maze, coral, replicator, brian, starwars, frogs). It runs a seeded soup (`--fill` percent alive) or a `--grid` pattern file (`.` dead, `#` or `O` alive). In Generations rules an alive cell that fails S starts dying and ticks through states 2..C-1 back to dead; only alive cells count as neighbours. Each state is hashed per step, and the first repeat gives `period` (1 still life, 2 or more an oscillator, 0 extinct, null when nothing repeats within `--steps`) and `transient`. Dead border by default, `--wrap` for a torus. `--out` text, `--png` image, `--series` population per step.
+
+```sh
+python pcg.py life --grid blinker.txt
+```
+
+```json
+{"rule": "B3/S23", "states": 2, "steps": 2, "period": 2, "transient": 0, "population": 3, "pop_max": 3, "pop_min": 3}
+```
+
+`--range N` re-checks the first step of every soup with an independent neighbour count (`rule_breaks` must be 0) and reports the period mix and distinct final grids.
+
+```sh
+python pcg.py life --range 20
+```
+
+```json
+{"rule": "B3/S23", "seeds": 20, "periods": {"2": 3, "none": 17}, "pop_p50": 110, "pop_min": 47, "pop_max": 201, "distinct_finals": 20, "rule_breaks": 0}
+```
+
 ### autotile
 
 Blob-47 autotiling over any grid. Since 0.32.0. Each solid cell (`--solid`, default `#`) gets a mask of its 8 neighbours (N=1, NE=2, E=4, SE=8, S=16, SW=32, W=64, NW=128). A corner bit stays only when both edges beside it are set, which folds the 256 masks to 47 tiles, indexed 0-46 in sorted mask order (0 is an isolated cell, 46 is fully surrounded). Off-grid counts as solid unless `--edge empty`. The stats re-derive every bit from the neighbours (`rule_breaks` must be 0) and list the tiles the map does not use. `--out` writes the index grid, `--png` draws each cell as 3x3 subcells so a wrong mask shows as a seam.

@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.33.0 (2026-12-19)
+
+`life` command: Life-like and Generations cellular automata from a rule string (B3/S23, B2/S/C3, named rules), still-life, oscillator and extinction detection, torus option, `--range` rule check (`pcg.life`, `pcg.life_rule`, `pcg.life_step`, `pcg.life_check`). No existing output moved.
+
 ## 0.32.0 (2026-12-19)
 
 `autotile` command: blob-47 autotiling bitmask pass over any grid file or generator output, neighbour re-check, tile coverage over seeds, PNG render (`pcg.autotile`, `pcg.autotile_stats`, `pcg.BLOB47`). No existing output moved.
