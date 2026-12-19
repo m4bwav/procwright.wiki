@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.8.0 (2026-12-18)
+
+Added `loot`: weighted drops with independent rolls, a shuffle bag or pseudo-random distribution. No seeded output moved.
+
 ## 0.7.0 (2026-12-18)
 
 Added `spacecol`: a space colonization tree. No seeded output moved.

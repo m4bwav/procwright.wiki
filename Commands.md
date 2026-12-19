@@ -1,4 +1,4 @@
-Every `pcg.py` subcommand in 0.7.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
+Every `pcg.py` subcommand in 0.8.0. Each example ran against the `v0.4.0` tag (maze, dla and spacecol against `v0.7.0`, loot against `v0.8.0`), from a folder holding `pcg.py` and copies of the files in `skills/procwright/examples/`. Run `pcg.py <command> -h` for the full option list.
 
 ## Generators
 
@@ -286,6 +286,28 @@ python pcg.py markov names.txt -n 8 --seed 1
 
 ```text
 {"names": ["garic", "orund", "rowen", "quillowen", "peren", "faelowen", "faelen", "faelon"], "tries": 11, "note": "training words excluded"}
+```
+
+### loot
+
+Draws from a JSON table of `{item: integer weight}`. Since 0.8.0. `--mode roll` draws each pick independently, `bag` deals a shuffled bag holding every item `weight` times and refills it when empty, and `prd` (pseudo-random distribution) takes exactly two entries, hit then miss: the hit chance starts low and rises after every miss, so the long-run rate matches the weights but droughts stay short. `--stats` prints counts and the longest run without each item, leaving out the draws.
+
+```sh
+python pcg.py loot loot.json -n 10 --seed 1 --mode bag
+```
+
+```text
+{"n": 10, "counts": {"sword": 1, "potion": 6, "gold": 3}, "longest_drought": {"sword": 7, "potion": 2, "gold": 2}, "draws": ["potion", "potion", "gold", "potion", "potion", "gold", "potion", "sword", "gold", "potion"]}
+```
+
+with `loot.json` = `{"sword": 1, "potion": 6, "gold": 3}`. Over 1000 draws at seed 1, `roll` let the sword go 55 draws without dropping; `bag` capped it at 17. For a 1-in-5 crit (`{"crit": 1, "miss": 4}`, 10000 draws, seed 1), `prd` gave 2018 crits with a longest drought of 12, against 35 for `roll`:
+
+```sh
+python pcg.py loot crit.json -n 10000 --seed 1 --mode prd --stats
+```
+
+```text
+{"n": 10000, "counts": {"crit": 2018, "miss": 7982}, "longest_drought": {"crit": 12, "miss": 4}}
 ```
 
 ## Checks
