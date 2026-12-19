@@ -201,6 +201,43 @@ python pcg.py keylock lk.txt
 {"solvable": true, "steps": 73, "keys_used": ["a", "b", "c"]}
 ```
 
+### cyclic
+
+Lock-and-key cycle, after Joris Dormans' cyclic dungeon generation. Since 0.16.0. Built on a `sieve` room tree like `lockkey`: `S` in a random room, `E` in the farthest room behind door `A`. One extra door closes the longest loop on S's side of `A` and is a one-way valve, `>` or `<`: it opens from the loop's deep end back toward `S`, never the other way. Key `a` sits in the deepest loop room, so the player walks out along the loop, takes the key and returns through the valve as a shortcut. `keylock` honours valves (a valve tile is entered and left only in its arrow's direction); `range cyclic` adds `valves` to `locks` and `solve_steps`. Options as for `cave`.
+
+```sh
+python pcg.py cyclic --seed 3 --width 41 --height 21 --out cy.txt
+python pcg.py keylock cy.txt
+```
+
+```text
+#########################################
+#########...#.......#####.......#.......#
+#########...#.......#####.......#.......#
+#########...........#####...............#
+##################.######.......#.#######
+#################.......#.......#...#...#
+#################......S#.......#......a#
+#################...............#...#...#
+###############################.#####...#
+#########################...........#...#
+#########################...........<...#
+#########################...........#...#
+#########################...........##A##
+#####################...#...........#E..#
+#####################...#...........#...#
+#####################...............#...#
+#####################...#.####.##########
+#####################...#...#...........#
+#####################...#...#.......#...#
+#####################...#...#.......#...#
+#########################################
+```
+
+```json
+{"solvable": true, "steps": 33, "keys_used": ["a"]}
+```
+
 ### rogue
 
 Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.

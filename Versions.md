@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.16.0 (2026-12-18)
+
+New `cyclic` generator: a Dormans lock-and-key cycle with a one-way valve (`>` or `<`) on a sieve room tree. `keylock` honours valves and `range` reports `valves`. No seeded output of other commands moved.
+
 ## 0.15.0 (2026-12-18)
 
 New `lockkey` generator: a lock-and-key dungeon on a sieve room tree with a start, an exit and up to three keyed doors, each a true gate. `range` reports `locks` and `solve_steps` for any grid with `S` and `E`. No seeded output of other commands moved.
