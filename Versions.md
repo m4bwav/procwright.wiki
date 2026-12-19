@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.38.0 (2026-12-19)
+
+`texsynth` command: texture synthesis from a text-grid, PPM or built-in exemplar by image quilting with a minimum-error seam cut or Efros-Leung sampling; `--stats` and `--range` check every cell against its exemplar source and measure window match against a shuffled baseline (`pcg.texsynth`, `pcg.texsynth_quilt`, `pcg.texsynth_efros`, `pcg.texsynth_stats`). No existing output moved.
+
 ## 0.37.0 (2026-12-19)
 
 `conlang` command: constructed languages (phoneme inventory, syllable pattern, phonotactic bans, spelling) with a glossed lexicon, place names and person names, checked by an independent syllable parse; `--range` measures how distinct the languages are (`pcg.conlang`, `pcg.conlang_valid`, `pcg.conlang_stats`, `pcg.conlang_cross`). No existing output moved.

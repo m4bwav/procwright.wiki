@@ -841,6 +841,45 @@ python pcg.py prefab --range 20
 {"seeds": 20, "rule_breaks": 0, "disconnected": 0, "rooms_min": 6, "rooms_p50": 40, "rooms_max": 40, "overlap_rejections": 4121, "distinct": 20}
 ```
 
+### texsynth
+
+Texture synthesis from a small exemplar. Since 0.38.0. The exemplar is a text grid (one glyph per cell), a PPM image (P3 or P6) or a built-in (`bricks`, `weave`, `pebbles`). `--method quilt` (the default) is Efros-Freeman image quilting: `--patch` squares are laid with `--overlap`, each picked at random among the exemplar patches whose overlap error is within (1 + `--tol`) of the best, and joined to their neighbours along a minimum-error boundary cut. `--method efros` is Efros-Leung sampling: cell by cell in scanline order, copying an exemplar cell whose neighbourhood above and to the left (half-width `-n`) best matches what is already placed. Text output prints to the terminal or `--out`; an RGB exemplar needs `--out file.ppm` or `--out file.png`.
+
+```sh
+python pcg.py texsynth --exemplar bricks --seed 1 --width 32 --height 8
+```
+
+```text
+################################
+..#..#...#.....#....#...#....#..
+################################
+.#....#...#.....#....#...#....#.
+################################
+..#..#...#.....#........#......#
+################################
+.#....#...#.....#....#...#....#.
+```
+
+Every output cell records which exemplar cell it copied. `--stats` checks that each cell equals its source and uses only exemplar values, then reports `window_match`, the share of output 3 x 3 windows (`--window`) found verbatim in the exemplar, next to `baseline_match`, the same share after shuffling the output's cells, plus the error along each quilting seam.
+
+```sh
+python pcg.py texsynth --seed 1 --stats
+```
+
+```json
+{"rule_breaks": [], "window": 3, "window_match": 0.9901, "baseline_match": 0.0247, "seams": 232, "seam_err_mean": 0.0, "seam_err_max": 0.0}
+```
+
+`--range N` runs seeds 1 to N. Watch `distinct` beside `window_match`: a large Efros neighbourhood matches the exemplar perfectly by copying it whole (weave with `-n 3` gave 2 distinct outputs of 5). Irregular exemplars such as `pebbles` score lower (about 0.40 against a 0.02 baseline) because a 10 x 10 sample holds few of the possible 3 x 3 windows. The search is exhaustive, so keep exemplars under about 32 x 32.
+
+```sh
+python pcg.py texsynth --range 20
+```
+
+```json
+{"seeds": 20, "method": "quilt", "rule_breaks": 0, "distinct": 20, "window_match_p50": 0.9901, "window_match_min": 0.9822, "baseline_match_p50": 0.0267, "seam_err_mean_p50": 0.0, "seam_err_mean_max": 0.0}
+```
+
 ### conlang
 
 A constructed language per seed, with words and names that follow its rules. Since 0.37.0. Each seed picks a phoneme inventory (stops, fricatives, nasals, liquids and glides, vowels a i u plus up to four more), a syllable pattern such as `(C)(L)V(N)` (onset required or optional, obstruent plus l/r clusters or not, no coda, a nasal coda or a small coda set), banned consonant pairs at syllable joins, sometimes no two vowels in a row, and a spelling of one grapheme per phoneme (`sh`, `kh`, `ng` or `ñ` and so on). It then makes a glossed lexicon (`--words`, default 40: water, river, stone ...), place names compounded from two lexicon roots (`--places`) and person names with an optional family suffix (`--people`). `--json` prints the language, the phoneme lists and the spellings; `--out` writes to a file.
