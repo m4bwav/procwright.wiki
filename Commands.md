@@ -86,6 +86,35 @@ python pcg.py maze --seed 7 --width 31 --height 11
 ###############################
 ```
 
+### rogue
+
+Classic Rogue (1980) layout. Since 0.10.0. The map is split into a 3x3 grid with one room per cell; neighbouring cells are joined by a random spanning tree plus one extra link (a loop), with L-shaped corridors between room centres, so the map is one region by construction. Options as for `cave`; works with `range rogue` and `sheet rogue`.
+
+```sh
+python pcg.py rogue --seed 7 --width 40 --height 18
+```
+
+```text
+########################################
+########################################
+##...###################################
+##..................#########....#######
+##...#.#######......#########....#######
+######.########################.########
+######.####################.........####
+###......##########.................####
+###.......................#.........####
+###......##########.......#####.########
+######################.########.########
+######################.########.########
+####.........#########.########.########
+####.........#########....#####.......##
+########..............................##
+########################################
+########################################
+########################################
+```
+
 ### dla
 
 Diffusion-limited aggregation: random walkers stick when they touch the cluster until about 30% of the grid is floor, giving coral or lightning branches. Since 0.6.0. Options as for `cave`; works with `range dla` and `sheet dla`.
