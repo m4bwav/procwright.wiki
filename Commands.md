@@ -580,6 +580,29 @@ python pcg.py populate --gen bsp --range 20 --patrol 3
 {"seeds": 20, "enemies_placed_min": 8, "treasure_placed_min": 4, "far_third_share_p50": 0.625, "enemy_depth_p50": 0.745, "min_enemy_depth": 0.169, "treasure_dead_end_share": 0.0, "patrol": {"loop_len_p50": 20, "loop_len_min": 16, "loop_len_max": 24, "static_total": 0, "safe_intrusions_total": 0}}
 ```
 
+### roads
+
+Since 0.20.0. Rivers and roads on a heightmap. `roads` makes an fBm heightmap, floods the lowest `--sea` share (default 0.25) as sea `~`, and drains the land by priority flood (Barnes et al. 2014), so pits fill and every river runs to the sea or the map edge. Cells that drain at least `--river` of the map (default 0.012) become river `w` and are cut a little deeper. Towns `T` are Poisson-disc points on the largest landmass, joined along a Delaunay minimum spanning tree. Each road `=` is an 8-connected A* whose step cost is length times (1 + `--slope` times the rise), plus `--bridge` per river cell crossed (drawn as bridge `H`); cells already on a road cost `--reuse` times as much, so roads merge into a network. Roads never slip diagonally between two river or sea cells.
+
+```
+python pcg.py roads --seed 3 --out map.txt --sheet map.png
+python pcg.py roads --range 20 --sheet roads.png
+```
+
+With `--out`, the grid goes to the file and the stats to stdout; without it, the grid goes to stdout and the stats to stderr:
+
+```
+{"towns": 6, "components": 1, "connected": true, "unlinked": 0, "road_cells": 110, "bridges": 0, "river_cells": 90, "sea_share": 0.25, "grade_mean": 0.00611, "grade_p95": 0.01438, "straight_grade_mean": 0.00943}
+```
+
+`--range N` reports over seeds 1 to N; `flatter_than_straight_share` is the share of maps whose roads climb less per step than straight lines between the same towns:
+
+```
+{"seeds": 20, "connected_share": 1.0, "towns_min": 6, "bridges_total": 10, "road_cells_min": 92, "road_cells_max": 158, "grade_mean_p50": 0.00642, "flatter_than_straight_share": 1.0, "diversity": 0.4167}
+```
+
+In Python, `pcg.roads(seed, w, h, ...)` returns (grid rows, heights, stats). Planet-scale rivers are in `planet.py`.
+
 ## Checks
 
 `connect`, `keylock`, `range`, `sheet`, `chunks` and `determinism` are covered on [Evaluation](Evaluation) and [Determinism](Determinism).

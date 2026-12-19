@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.20.0 (2026-12-19)
+
+`roads` command: priority-flood rivers on a heightmap and towns joined by slope-aware A* roads with bridges (`pcg.roads`). No existing output moved.
+
 ## 0.19.0 (2026-12-19)
 
 `populate --patrol K` gives each enemy a looped patrol route that keeps clear of checkpoints (`pcg.patrol`). Populate output did not move.
