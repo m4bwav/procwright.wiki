@@ -45,6 +45,18 @@ rarity common 52, uncommon 161, rare 77, epic 9, legendary 1
 
 Knobs: `--budget` (part cost cap, default 12), `--parts` (a part library JSON of the same shape as `PARTS` in the script; parts may carry `s` stats and `len`/`ht` sizes), `gen --json` (the full part tree with per-node rolls), `gen --png`.
 
+## Suffix affixes (since 0.99.0)
+
+Rare, epic and legendary guns earn a second word from their second-best stat: of Embers (damage), of Haste (rate), of Reach (range), of Frost (low heat), of the Feather (low mass). Common and uncommon guns keep the plain name.
+
+```sh
+python skills/procwright/scripts/raygun.py gen --seed 6
+```
+
+```text
+Searing Blaster of Haste [rare]
+```
+
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
 Back to the [Gallery](Gallery) or the [Recipes](Recipes).

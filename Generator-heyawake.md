@@ -72,6 +72,8 @@ python skills/procwright/scripts/heyawake.py solve my-puzzle.txt
 
 Knobs: `--width`, `--height` (4..14), `--clues min|all` (drop spare clues, or number every room), `gen --json`, `gen --png` (with `--solution` the answer is drawn beside it).
 
+Since 0.99.0 (heyawake.py 0.1.1) a clue in a shaded cell of the answer image is drawn light yellow on the dark fill; it was red on navy and hard to read.
+
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
 Back to the [Gallery](Gallery) or the [Recipes](Recipes).

@@ -135,3 +135,13 @@ Banded agate slices: offset rings of the distance from the stone's wall, bent by
 ```sh
 python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --png agate.png
 ```
+
+## [Eye agate](Generator-agate)
+
+The same slices with eye spots: small ring-and-pupil circles set into the outer bands (`--eyes 5`).
+
+![agate eyes](images/agate-eyes.png)
+
+```sh
+python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --eyes 5 --png agate-eyes.png
+```

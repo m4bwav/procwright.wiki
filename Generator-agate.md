@@ -41,6 +41,16 @@ python skills/procwright/scripts/agate.py range --seeds 50 --style geode
 
 Knobs: `--style fort|geode`, `--palette mix|carnelian|blue-lace|moss|grey|amethyst`, `--warp` (band wobble, 0 gives pure offset rings), `--size` (pixels; bands keep their pixel width, so bigger slices get more bands), `gen --json` (summary with band count, core share, crystal count and hash), `gen --png`.
 
+## Eye agate (since 0.99.0)
+
+`--eyes N` sets up to N eye spots (four rings around a dark pupil) in the outer third of the bands, apart from each other and inside the stone. They come from their own seeded stream, so `--eyes 0` (the default) leaves every slice byte-identical.
+
+![agate eyes](images/agate-eyes.png)
+
+```sh
+python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --eyes 5 --png agate-eyes.png
+```
+
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
 Back to the [Gallery](Gallery) or the [Recipes](Recipes).

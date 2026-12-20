@@ -31,6 +31,16 @@ pcb range over 25 seeds: completion mean 1.00 (min 1.00), nets 37.2, vias/net 0.
 
 Knobs: `--width`, `--height`, `--parts` (besides the header), `--density` (share of pads that start a net), `--tries`; `gen --json` prints the board (parts, nets, routes as `[x, y, layer]` cells).
 
+## Contact sheet (since 0.99.0)
+
+`sheet` routes seeds `<seed>-1` .. `<seed>-N` and lays the boards out three to a row, so you can compare layouts at a glance.
+
+![pcb sheet](images/pcb-sheet.png)
+
+```sh
+python skills/procwright/scripts/pcb.py sheet --seed 1 --count 6 --png pcb-sheet.png
+```
+
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
 Back to the [Gallery](Gallery) or the [Recipes](Recipes).

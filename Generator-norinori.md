@@ -69,6 +69,21 @@ python skills/procwright/scripts/norinori.py solve my-puzzle.txt
 
 Knobs: `--width`, `--height` (4..16), `--density` (target shaded share, default 0.5), `gen --json`, `gen --png` (with `--solution` the answer is drawn beside it).
 
+## Difficulty grade (since 0.99.0)
+
+Each puzzle gets a grade from the search nodes a fresh solve needs to prove its answer unique, scaled to 8x8: easy up to 50, medium up to 180, hard above. It shows in `gen`, `gen --json` (`grade`, `solve_nodes`), each `sheet` row and a `range` histogram. The puzzles themselves did not change.
+
+```sh
+python skills/procwright/scripts/norinori.py sheet --seed 1 --count 4 --png norinori.png
+```
+
+```text
+1-1    regions 15 repairs   0 regrows  0 medium ok
+1-2    regions 16 repairs   0 regrows  0 easy   ok
+1-3    regions 14 repairs  26 regrows  1 medium ok
+1-4    regions 15 repairs   1 regrows  0 hard   ok
+```
+
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
 Back to the [Gallery](Gallery) or the [Recipes](Recipes).
