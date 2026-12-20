@@ -10,7 +10,7 @@ python skills/procwright/scripts/pcg.py kakuro --seed 4 --blank
 
 ![kakuro](images/kakuro.png)
 
-The image is seed 4 solved; black cells dark, the down sum bottom-left and the across sum top-right of each clue cell. At the defaults the kept puzzles are small (8 to 28 white cells over seeds 1-8), so seed 4 is shown.
+The image is seed 4 solved; black cells dark, the down sum bottom-left and the across sum top-right of each clue cell. Since 0.103.0 layouts under `--min-white` (0.35 of the interior) are redrawn and a 2x2-swap ambiguity is fixed by blackening a cell, so 9x9 puzzles keep 23 to 32 white cells over seeds 1-8 (8 to 28 before); `--min-white 0` gives the old any-size behaviour.
 
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
