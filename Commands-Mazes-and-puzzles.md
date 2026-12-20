@@ -168,3 +168,14 @@ python norinori.py sheet --seed 1 --count 4 --png norinori.png
 python norinori.py range --seeds 100
 python norinori.py solve my-puzzle.txt
 ```
+
+### lits.py (LITS puzzles)
+
+Separate script, built on norinori.py. Shade one L, I, T or S tetromino per region, all connected, no 2x2 block, no same-shape tetrominoes touching; every puzzle has exactly one answer, checked by search.
+
+```
+python lits.py gen --seed 1 --solution --png lits.png
+python lits.py sheet --seed 1 --count 4 --png lits.png
+python lits.py range --seeds 40
+python lits.py solve my-puzzle.txt
+```

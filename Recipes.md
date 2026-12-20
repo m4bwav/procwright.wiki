@@ -6,7 +6,7 @@ One line per goal: what you want, the command, and the generator page with the p
 
 **[Dungeons and caves](Recipes-Dungeons)**: rooms, corridors, caves and dungeon structure (13).<br clear="left">
 
-**[Mazes and puzzles](Recipes-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (12).<br clear="left">
+**[Mazes and puzzles](Recipes-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (13).<br clear="left">
 
 **[Levels, tracks and courses](Recipes-Levels)**: platformers, golf, racetracks, ships, paths and pacing (7).<br clear="left">
 

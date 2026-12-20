@@ -88,6 +88,14 @@ python skills/procwright/scripts/norinori.py gen --seed 1 --solution --png nori.
 
 See [Norinori puzzles](Generator-norinori).
 
+## LITS puzzles with one answer
+
+```
+python skills/procwright/scripts/lits.py gen --seed 1 --solution --png lits.png
+```
+
+See [LITS puzzles](Generator-lits).
+
 ## Crosswords that fill with real words
 
 ```

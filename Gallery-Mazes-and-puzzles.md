@@ -130,6 +130,16 @@ Packs isolated dominoes densely, grows and pairs regions around them, and repair
 python skills/procwright/scripts/norinori.py sheet --seed 1 --count 4 --png norinori.png
 ```
 
+## [LITS puzzles](Generator-lits)
+
+Plants connected tetrominoes, grows a region around each, then anneals the region walls until the search finds exactly one shading; each puzzle is shown beside its answer.
+
+![lits](images/lits.png)
+
+```sh
+python skills/procwright/scripts/lits.py sheet --seed 1 --count 4 --png lits.png
+```
+
 ## [Crossword fills](Generator-crossword)
 
 Lays 180-degree symmetric blocks so every entry runs 3 to 5 letters, then fills the grid by backtracking from a bundled two-tier word list: most-constrained slot first, forward checking, no word used twice.
