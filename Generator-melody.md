@@ -18,11 +18,20 @@ The image is seed 1 in C major, one row per bar (chord): capital note names are 
 
 ## Listen
 
-- [▶ Seed 1 song: chords, bass, drums and melody (MP3)](audio/melody-seed1-song.mp3): `pcg.py melody --seed 1 --song song.wav`
-- [▶ Seed 1 melody alone (MP3)](audio/melody-seed1.mp3): `pcg.py melody --seed 1 --wav melody.wav`
-- [▶ Seed 3 song, A minor, 90 BPM (MP3)](audio/melody-seed3-minor-song.mp3): `pcg.py melody --seed 3 --minor --key A --bpm 90 --song song.wav`
+**▶ Seed 1 song: chords, bass, drums and melody**: `pcg.py melody --seed 1 --song song.wav --mp4 song.mp4`
 
-(GitHub wikis strip in-page audio players, so each link opens the MP3 in your browser's own player.)
+https://github.com/user-attachments/assets/0ca01cfd-9ddc-40e4-a219-570398b0870e
+
+**▶ Seed 1 melody alone**: `pcg.py melody --seed 1 --mp4 melody.mp4`
+
+https://github.com/user-attachments/assets/6586dc05-3c8c-4021-8d1c-0a6d0b8d5f8a
+
+**▶ Seed 3 song, A minor, 90 BPM**: `pcg.py melody --seed 3 --minor --key A --bpm 90 --song song.wav --mp4 song.mp4`
+
+https://github.com/user-attachments/assets/777365c7-242b-45d7-9fd6-5dac3ff7f3c6
+
+
+Each clip is an MP4 made by `--mp4 PATH` (0.74.0, `avclip.py`): a piano roll with the chord strip on top, bass and drum rows below; the sounding note, chord and hit light up under the playhead.
 
 ## Checks
 

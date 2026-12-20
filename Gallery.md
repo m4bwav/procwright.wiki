@@ -254,25 +254,77 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 ![rhythm](images/rhythm.svg)
 
-[▶ Listen: seed 1](audio/rhythm-seed1.mp3) · [▶ seed 2 dorian](audio/rhythm-seed2-dorian.mp3)
+**▶ seed 1**
+
+https://github.com/user-attachments/assets/d4b8f830-5a40-4348-9b0d-346b51d8d311
+
+**▶ seed 2 dorian**
+
+https://github.com/user-attachments/assets/49110c15-898f-4495-b01b-92eaf9effe5d
+
 
 ## [Four-part chord progressions](Generator-chords)
 
 ![chords](images/chords.svg)
 
-[▶ Listen: seed 1 C major](audio/chords-seed1.mp3) · [▶ seed 3 A minor](audio/chords-seed3-minor.mp3)
+**▶ seed 1 C major**
+
+https://github.com/user-attachments/assets/2033609a-01a6-44c3-a45b-97a99ce23022
+
+**▶ seed 3 A minor**
+
+https://github.com/user-attachments/assets/e5dd8264-8df2-4914-95cc-941cd9b7d746
+
 
 ## [Melody over chords, and whole songs](Generator-melody)
 
 ![melody](images/melody.svg)
 
-[▶ Listen: seed 1 song](audio/melody-seed1-song.mp3) · [▶ seed 1 melody alone](audio/melody-seed1.mp3) · [▶ seed 3 A minor song](audio/melody-seed3-minor-song.mp3)
+**▶ seed 1 song**
+
+https://github.com/user-attachments/assets/0ca01cfd-9ddc-40e4-a219-570398b0870e
+
+**▶ seed 1 melody alone**
+
+https://github.com/user-attachments/assets/6586dc05-3c8c-4021-8d1c-0a6d0b8d5f8a
+
+**▶ seed 3 A minor song**
+
+https://github.com/user-attachments/assets/777365c7-242b-45d7-9fd6-5dac3ff7f3c6
+
 
 ## [Retro sound effects](Generator-sfx)
 
 ![sfx](images/sfx.svg)
 
-[▶ coin](audio/sfx-coin-seed1.mp3) · [▶ jump](audio/sfx-jump-seed1.mp3) · [▶ laser](audio/sfx-laser-seed1.mp3) · [▶ explosion](audio/sfx-explosion-seed1.mp3) · [▶ powerup](audio/sfx-powerup-seed1.mp3) · [▶ hit](audio/sfx-hit-seed1.mp3) · [▶ blip](audio/sfx-blip-seed1.mp3)
+**▶ coin**
+
+https://github.com/user-attachments/assets/b7ac13b9-bbd5-46df-8c11-eeab47224e18
+
+**▶ jump**
+
+https://github.com/user-attachments/assets/8af3ceac-4337-4832-a477-8f97a88e8d5b
+
+**▶ laser**
+
+https://github.com/user-attachments/assets/db28f5e3-2933-4ac7-960f-8e60f6ec93a0
+
+**▶ explosion**
+
+https://github.com/user-attachments/assets/2d59d0ef-13ad-491a-a83f-ec3aed2a8c2c
+
+**▶ powerup**
+
+https://github.com/user-attachments/assets/700dead2-c51c-4414-b649-b6d68faeb8be
+
+**▶ hit**
+
+https://github.com/user-attachments/assets/4a206ccc-ea57-449f-a54a-dd4c7ac64274
+
+**▶ blip**
+
+https://github.com/user-attachments/assets/f1d93099-c074-4818-85ab-0d869ac22ca4
+
 
 ## [Whole planets (planet.py)](Generator-planet)
 

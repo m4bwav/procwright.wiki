@@ -503,7 +503,11 @@ python skills/procwright/scripts/pcg.py rhythm --seed 1
 python skills/procwright/scripts/pcg.py rhythm --seed 1 --wav rhythm.wav   # render it
 ```
 
-[▶ Listen (MP3)](audio/rhythm-seed1.mp3). See [Drum rhythms and a melody](Generator-rhythm).
+**▶ rhythm-seed1**
+
+https://github.com/user-attachments/assets/d4b8f830-5a40-4348-9b0d-346b51d8d311
+
+See [Drum rhythms and a melody](Generator-rhythm).
 
 ## Four-part chord progressions
 
@@ -512,7 +516,11 @@ python skills/procwright/scripts/pcg.py chords --seed 1
 python skills/procwright/scripts/pcg.py chords --seed 1 --wav chords.wav   # render it
 ```
 
-[▶ Listen (MP3)](audio/chords-seed1.mp3). See [Four-part chord progressions](Generator-chords).
+**▶ chords-seed1**
+
+https://github.com/user-attachments/assets/2033609a-01a6-44c3-a45b-97a99ce23022
+
+See [Four-part chord progressions](Generator-chords).
 
 ## A melody over chords, or a whole song
 
@@ -521,7 +529,15 @@ python skills/procwright/scripts/pcg.py melody --seed 1
 python skills/procwright/scripts/pcg.py melody --seed 1 --song song.wav   # chords + bass + drums + melody
 ```
 
-[▶ Listen to the song (MP3)](audio/melody-seed1-song.mp3) · [▶ melody alone](audio/melody-seed1.mp3). See [Melody over chords, and whole songs](Generator-melody).
+**▶ song**
+
+https://github.com/user-attachments/assets/0ca01cfd-9ddc-40e4-a219-570398b0870e
+
+**▶ melody alone**
+
+https://github.com/user-attachments/assets/6586dc05-3c8c-4021-8d1c-0a6d0b8d5f8a
+
+See [Melody over chords, and whole songs](Generator-melody).
 
 ## Retro sound effects (coin, jump, laser, explosion)
 
@@ -530,7 +546,19 @@ python skills/procwright/scripts/pcg.py sfx --preset coin --seed 1 --wav coin.wa
 python skills/procwright/scripts/pcg.py sfx --preset laser --range 200 --mutate 0.5   # expressive range
 ```
 
-[▶ coin](audio/sfx-coin-seed1.mp3) · [▶ laser](audio/sfx-laser-seed1.mp3) · [▶ explosion](audio/sfx-explosion-seed1.mp3). See [Retro sound effects](Generator-sfx).
+**▶ coin**
+
+https://github.com/user-attachments/assets/b7ac13b9-bbd5-46df-8c11-eeab47224e18
+
+**▶ laser**
+
+https://github.com/user-attachments/assets/db28f5e3-2933-4ac7-960f-8e60f6ec93a0
+
+**▶ explosion**
+
+https://github.com/user-attachments/assets/2d59d0ef-13ad-491a-a83f-ec3aed2a8c2c
+
+See [Retro sound effects](Generator-sfx).
 
 ## Whole planets (planet.py)
 

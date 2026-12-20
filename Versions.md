@@ -1,5 +1,9 @@
 Releases are tags on [m4bwav/procwright](https://github.com/m4bwav/procwright/releases). procwright is not on a package registry; install it as a plugin or copy the skill folder.
 
+## 0.74.0 (2026-12-19)
+
+`--mp4 PATH` on `rhythm`, `chords`, `melody` (with `--song`) and `sfx`: an H.264+AAC MP4 whose video lights each note, chord, drum hit or waveform position as it plays, cut from the same event list that made the audio. New shared script `scripts/avclip.py` (stdlib plus ffmpeg) that musicwright and sfxwright reuse. Audio examples on this wiki are now inline video players. Seeded WAV bytes unchanged.
+
 ## 0.69.0 (2026-12-19)
 
 New `golf` command: golf holes and par-72 courses with doglegs, bunkers, water and trees, par from measured yardage, every green reachable in regulation by a shot graph. Other outputs unchanged.

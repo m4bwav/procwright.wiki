@@ -16,16 +16,40 @@ The image lists seed 1 of every preset: wave, length, start and end pitch, and t
 
 ## Listen
 
-- [▶ coin, seed 1 (MP3)](audio/sfx-coin-seed1.mp3)
-- [▶ jump, seed 1 (MP3)](audio/sfx-jump-seed1.mp3)
-- [▶ laser, seed 1 (MP3)](audio/sfx-laser-seed1.mp3)
-- [▶ explosion, seed 1 (MP3)](audio/sfx-explosion-seed1.mp3)
-- [▶ powerup, seed 1 (MP3)](audio/sfx-powerup-seed1.mp3)
-- [▶ hit, seed 1 (MP3)](audio/sfx-hit-seed1.mp3)
-- [▶ blip, seed 1 (MP3)](audio/sfx-blip-seed1.mp3)
-- [▶ laser, seed 7, `--mutate 0.8` (MP3)](audio/sfx-laser-mutate-seed7.mp3)
+**▶ coin, seed 1**
 
-Each is `pcg.py sfx --preset <name> --seed <n> --wav out.wav`. GitHub wikis strip in-page audio players, so each link opens the MP3 in your browser's own player.
+https://github.com/user-attachments/assets/b7ac13b9-bbd5-46df-8c11-eeab47224e18
+
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/8af3ceac-4337-4832-a477-8f97a88e8d5b
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/db28f5e3-2933-4ac7-960f-8e60f6ec93a0
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/2d59d0ef-13ad-491a-a83f-ec3aed2a8c2c
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/700dead2-c51c-4414-b649-b6d68faeb8be
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/4a206ccc-ea57-449f-a54a-dd4c7ac64274
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/f1d93099-c074-4818-85ab-0d869ac22ca4
+
+**▶ laser, seed 7, `--mutate 0.8`**
+
+https://github.com/user-attachments/assets/2400bd1c-d593-4390-9c2b-cc40ddd46848
+
+
+Each is `pcg.py sfx --preset <name> --seed <n> --mp4 out.mp4` (0.74.0, `avclip.py`): the whole waveform, the played part tinted blue, with a playhead at the current sample (x = t / duration x width).
 
 ## Checks
 

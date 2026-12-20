@@ -14,10 +14,16 @@ The image shows the seed 1 patterns (x is a hit, 16 steps a bar, two bars) and t
 
 ## Listen
 
-- [▶ Seed 1, A minor, 2 bars at 110 bpm (MP3)](audio/rhythm-seed1.mp3): `pcg.py rhythm --seed 1 --wav rhythm.wav`
-- [▶ Seed 2, A dorian, 4 bars (MP3)](audio/rhythm-seed2-dorian.mp3): `pcg.py rhythm --seed 2 --scale dorian --bars 4 --wav rhythm.wav`
+**▶ Seed 1, A minor, 2 bars at 110 bpm**: `pcg.py rhythm --seed 1 --mp4 rhythm.mp4`
 
-(GitHub wikis strip in-page audio players, so each link opens the MP3 in your browser's own player.) `--wav PATH` (0.71.0) renders the drums (kick, snare, hat by voice name, any other name a tom) and the melody to a 16-bit mono WAV with the standard library; `--bpm` sets the tempo. The same seed gives the same bytes.
+https://github.com/user-attachments/assets/d4b8f830-5a40-4348-9b0d-346b51d8d311
+
+**▶ Seed 2, A dorian, 4 bars**: `pcg.py rhythm --seed 2 --scale dorian --bars 4 --mp4 rhythm.mp4`
+
+https://github.com/user-attachments/assets/49110c15-898f-4495-b01b-92eaf9effe5d
+
+
+Each clip is an MP4 made by `--mp4 PATH` (0.74.0, `avclip.py`): the video lights each drum hit and melody note as it sounds. `--wav PATH` (0.71.0) renders the drums (kick, snare, hat by voice name, any other name a tom) and the melody to a 16-bit mono WAV with the standard library; `--bpm` sets the tempo. The same seed gives the same bytes.
 
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
