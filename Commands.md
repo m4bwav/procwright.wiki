@@ -8,7 +8,7 @@ The generator commands are split into sub-pages by family, the same families as 
 | [Dungeon graphs](Commands-Dungeon-graphs) | `lockkey`, `cyclic`, `mission` |
 | [Mazes and puzzles](Commands-Mazes-and-puzzles) | `maze`, `prim`, `nonogram`, `sokoban`, `hashi`, `norinori`, `lits`, `heyawake` |
 | [Levels, tracks and courses](Commands-Levels) | `path`, `dmap`, `populate`, `dress` |
-| [Music](Commands-Audio) | `rhythm` |
+| [Music](Commands-Audio) | `rhythm`, `ambience.py` |
 | [Terrain and nature](Commands-Terrain-and-nature) | `noise`, `erode`, `voronoi`, `poisson`, `roads`, `streets`, `ecosim`, `forest`, `voxcave` |
 | [Patterns, tiles and space](Commands-Patterns-and-space) | `dla`, `spacecol`, `wfc`, `lsys`, `creature`, `galaxy`, `life`, `texsynth`, `autotile`, `pcb.py`, `raygun.py`, `agate.py`, `sprite.py`, `icon.py` |
 | [Text and tables](Commands-Text) | `grammar`, `markov`, `loot`, `quest`, `affix`, `dialogue`, `saga`, `verse`, `conlang`, `history` |

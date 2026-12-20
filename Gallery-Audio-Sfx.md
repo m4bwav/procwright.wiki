@@ -1,4 +1,4 @@
-Sound effects: seeded retro sound effects, each with a player. One part of the [Gallery](Gallery); the others are in the sidebar.
+Sound effects: seeded retro sound effects and seamless weather ambience loops, each with a player. One part of the [Gallery](Gallery); the others are in the sidebar.
 
 ## [Retro sound effects](Generator-sfx)
 
@@ -71,4 +71,16 @@ https://github.com/user-attachments/assets/f1d93099-c074-4818-85ab-0d869ac22ca4
 
 ```sh
 python skills/procwright/scripts/pcg.py sfx --preset blip --seed 1 --mp4 sfx-blip-seed1.mp4
+```
+
+## [Weather and night ambience loops](Generator-ambience)
+
+Seamless rain, wind, thunder and cricket loops; the strip lights whichever part sounds (frames from rain, storm and night, seed 1). Players pending upload (see the generator page).
+
+![ambience](images/ambience.png)
+
+```sh
+python skills/procwright/scripts/ambience.py gen --preset rain --seed 1 --mp4 ambience-rain-seed1.mp4
+python skills/procwright/scripts/ambience.py gen --preset storm --seed 1 --mp4 ambience-storm-seed1.mp4
+python skills/procwright/scripts/ambience.py gen --preset night --seed 1 --mp4 ambience-night-seed1.mp4
 ```

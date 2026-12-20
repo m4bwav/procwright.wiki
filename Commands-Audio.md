@@ -25,3 +25,29 @@ python pcg.py rhythm --range 50 --bars 4
 ```json
 {"seeds": 50, "distinct_melodies": 50, "out_of_range": 0, "out_of_scale": 0, "ends_on_tonic": 50, "max_leap": 10, "step_share_p50": 0.579, "span_p50": 14}
 ```
+
+### ambience.py
+
+Seamless weather and day-night ambience loops (since 0.105.0, a sibling script of pcg.py). Presets rain, wind, thunder, crickets, storm, night; `--seconds` sets the loop length, `--wav`/`--mp4` render it, `--json` prints layers, events and the seam check. See [Weather and night ambience loops](Generator-ambience).
+
+```sh
+python ambience.py gen --preset storm --seed 1 --seconds 4
+```
+
+```text
+ambience storm seed 1: 4.0 s loop, layers rain+wind:0.7+thunder, 11 events, seam ok (0.1197 <= 0.6058), head/tail +1.22 dB -> OK
+```
+
+```sh
+python ambience.py range --preset night --seeds 5 --seconds 3
+```
+
+```text
+{
+ "preset": "night",
+ "seeds": 5,
+ "failures": [],
+ "events_min": 13,
+ "events_max": 22
+}
+```
