@@ -79,3 +79,11 @@ One bit and a 6502 counting cycles: square tones that fade by narrowing the puls
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip APPLE2 --preset jingle --seed 1 --mp4 apple2-jingle-seed1.mp4
 ```
+
+## [PC speaker sounds](Generator-chip-PCSPK)
+
+The 8253 timer's one square wave, cut off rather than faded, plus PWM-played noise and a 60 Hz arpeggio jingle; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip PCSPK --preset jingle --seed 1 --mp4 pcspk-jingle-seed1.mp4
+```

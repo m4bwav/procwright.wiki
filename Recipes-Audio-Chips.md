@@ -69,3 +69,12 @@ python skills/procwright/scripts/pcg.py sfx --chip APPLE2 --preset coin --range 
 ```
 
 See [Apple II speaker sounds](Generator-chip-APPLE2).
+
+## Sound effects and a jingle for the PC speaker
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip PCSPK --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip PCSPK --preset coin --range 100   # 0 breaks expected
+```
+
+See [PC speaker sounds](Generator-chip-PCSPK).
