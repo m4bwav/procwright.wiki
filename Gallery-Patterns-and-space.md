@@ -145,3 +145,13 @@ The same slices with eye spots: small ring-and-pupil circles set into the outer 
 ```sh
 python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --eyes 5 --png agate-eyes.png
 ```
+
+## [Pixel sprites](Generator-sprite)
+
+Seeded pixel characters, monsters and ships from mirrored half templates, each outlined and checked.
+
+![sprite](images/sprite.png)
+
+```sh
+python skills/procwright/scripts/sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
+```

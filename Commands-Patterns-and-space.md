@@ -285,6 +285,14 @@ damage 7.1  rate 6.3  range 9.7  heat 2.9  mass 9.3
 check: ok
 ```
 
+### sprite.py gen / sheet / range
+
+Pixel sprites (separate script `scripts/sprite.py`, since 0.100.0): mirrored-mask templates for humanoid, monster and ship, largest body piece kept, auto outline, self-check. Options `--kind --scale`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Pixel sprites](Generator-sprite).
+
+```sh
+python sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
+```
+
 ### agate.py gen / sheet / range
 
 Agate and geode cross-sections (separate script `scripts/agate.py`, since 0.95.0): distance-transform bands bent by noise, rind, Voronoi crystal lining for geodes, self-check. Options `--style --palette --warp --size`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Agate and geode slices](Generator-agate).

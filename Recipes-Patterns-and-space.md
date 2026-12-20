@@ -103,3 +103,11 @@ python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --png agate.p
 ```
 
 See [Agate and geode slices](Generator-agate).
+
+## Pixel-art enemies, NPCs and ships
+
+```
+python skills/procwright/scripts/sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
+```
+
+See [Pixel sprites](Generator-sprite).

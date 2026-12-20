@@ -10,7 +10,7 @@ The generator commands are split into sub-pages by family, the same families as 
 | [Levels, tracks and courses](Commands-Levels) | `path`, `dmap`, `populate` |
 | [Music](Commands-Audio) | `rhythm` |
 | [Terrain and nature](Commands-Terrain-and-nature) | `noise`, `erode`, `voronoi`, `poisson`, `roads`, `streets`, `ecosim`, `forest`, `voxcave` |
-| [Patterns, tiles and space](Commands-Patterns-and-space) | `dla`, `spacecol`, `wfc`, `lsys`, `creature`, `galaxy`, `life`, `texsynth`, `autotile`, `pcb.py`, `raygun.py`, `agate.py` |
+| [Patterns, tiles and space](Commands-Patterns-and-space) | `dla`, `spacecol`, `wfc`, `lsys`, `creature`, `galaxy`, `life`, `texsynth`, `autotile`, `pcb.py`, `raygun.py`, `agate.py`, `sprite.py` |
 | [Text and tables](Commands-Text) | `grammar`, `markov`, `loot`, `quest`, `affix`, `dialogue`, `saga`, `verse`, `conlang`, `history` |
 
 ## Seeding
