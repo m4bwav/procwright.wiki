@@ -6,13 +6,25 @@ Chip-era sound: seeded sounds that obey one console or computer sound chip, each
 
 https://github.com/user-attachments/assets/833d3ae0-d489-4f11-b300-6b8ce0e798aa
 
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip NES --preset jingle --seed 1 --mp4 nes-jingle-seed1.mp4
+```
+
 **▶ coin**
 
 https://github.com/user-attachments/assets/b69fa6b1-494e-49c8-83e1-f4710fba5a2b
 
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip NES --preset coin --seed 1 --mp4 nes-coin-seed1.mp4
+```
+
 **▶ explosion (noise LFSR)**
 
 https://github.com/user-attachments/assets/c7f89d59-dbe0-4986-afab-c02afadf2a3d
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip NES --preset explosion --seed 1 --mp4 nes-explosion-seed1.mp4
+```
 
 ## [Game Boy chip sounds](Generator-chip-GB)
 
@@ -20,13 +32,25 @@ https://github.com/user-attachments/assets/c7f89d59-dbe0-4986-afab-c02afadf2a3d
 
 https://github.com/user-attachments/assets/164f1c36-3f69-4404-995f-c851967ff3f1
 
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip GB --preset jingle --seed 1 --mp4 gb-jingle-seed1.mp4
+```
+
 **▶ laser**
 
 https://github.com/user-attachments/assets/ff30f4f4-4789-4ed3-af8c-be72b3b6ae24
 
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip GB --preset laser --seed 1 --mp4 gb-laser-seed1.mp4
+```
+
 **▶ hit (7-bit noise)**
 
 https://github.com/user-attachments/assets/8caeb039-4324-46a7-af32-eac1f1483f46
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip GB --preset hit --seed 1 --mp4 gb-hit-seed1.mp4
+```
 
 ## [SNES chip sounds](Generator-chip-SNES)
 
