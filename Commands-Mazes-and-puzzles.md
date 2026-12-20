@@ -157,3 +157,14 @@ H.1----2.
 ```
 
 `-`/`|` are single bridges, `=`/`H` double. `--solve` reads rows of island totals (1-8, `.` for water) and prints the solution count and bridges; exit 0 only when unique. Over 20 seeds at 13x13 with 30 islands: 20 made, 0 rule breaks, 20 distinct, 13 easy and 7 medium.
+
+### norinori.py (Norinori puzzles)
+
+Separate script. Shade two cells per region so the shaded cells form side-isolated dominoes; every puzzle has exactly one answer, checked by search.
+
+```
+python norinori.py gen --seed 1 --solution --png nori.png
+python norinori.py sheet --seed 1 --count 4 --png norinori.png
+python norinori.py range --seeds 100
+python norinori.py solve my-puzzle.txt
+```

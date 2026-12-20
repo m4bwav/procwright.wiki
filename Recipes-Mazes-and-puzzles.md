@@ -80,6 +80,14 @@ python skills/procwright/scripts/pcg.py hashi --seed 1 --blank
 
 See [Hashi (bridges) puzzles](Generator-hashi).
 
+## Norinori puzzles with one answer
+
+```
+python skills/procwright/scripts/norinori.py gen --seed 1 --solution --png nori.png
+```
+
+See [Norinori puzzles](Generator-norinori).
+
 ## Crosswords that fill with real words
 
 ```

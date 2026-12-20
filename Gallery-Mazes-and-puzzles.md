@@ -120,6 +120,16 @@ python skills/procwright/scripts/pcg.py hashi --seed 1
 # picture: python tools/wiki_gallery.py images --only hashi
 ```
 
+## [Norinori puzzles](Generator-norinori)
+
+Packs isolated dominoes densely, grows and pairs regions around them, and repairs the regions until the search finds exactly one shading; each puzzle is shown beside its answer.
+
+![norinori](images/norinori.png)
+
+```sh
+python skills/procwright/scripts/norinori.py sheet --seed 1 --count 4 --png norinori.png
+```
+
 ## [Crossword fills](Generator-crossword)
 
 Lays 180-degree symmetric blocks so every entry runs 3 to 5 letters, then fills the grid by backtracking from a bundled two-tier word list: most-constrained slot first, forward checking, no word used twice.

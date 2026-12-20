@@ -6,7 +6,7 @@ The generator commands are split into sub-pages by family, the same families as 
 |---|---|
 | [Dungeons and caves](Commands-Dungeons) | `cave`, `bsp`, `walk`, `sieve`, `ruin`, `herringbone`, `floorplan`, `rogue`, `rooms`, `prefab` |
 | [Dungeon graphs](Commands-Dungeon-graphs) | `lockkey`, `cyclic`, `mission` |
-| [Mazes and puzzles](Commands-Mazes-and-puzzles) | `maze`, `prim`, `nonogram`, `sokoban`, `hashi` |
+| [Mazes and puzzles](Commands-Mazes-and-puzzles) | `maze`, `prim`, `nonogram`, `sokoban`, `hashi`, `norinori` |
 | [Levels, tracks and courses](Commands-Levels) | `path`, `dmap`, `populate` |
 | [Music](Commands-Audio) | `rhythm` |
 | [Terrain and nature](Commands-Terrain-and-nature) | `noise`, `erode`, `voronoi`, `poisson`, `roads`, `streets`, `ecosim`, `forest`, `voxcave` |

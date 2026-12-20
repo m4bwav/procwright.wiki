@@ -6,7 +6,7 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 <a href="Gallery-Dungeons"><img src="images/cave.png" width="160" align="left"></a> **[Dungeons and caves](Gallery-Dungeons)**: rooms, corridors, caves and dungeon structure (13).<br clear="left">
 
-<a href="Gallery-Mazes-and-puzzles"><img src="images/maze.png" width="160" align="left"></a> **[Mazes and puzzles](Gallery-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (11).<br clear="left">
+<a href="Gallery-Mazes-and-puzzles"><img src="images/maze.png" width="160" align="left"></a> **[Mazes and puzzles](Gallery-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (12).<br clear="left">
 
 <a href="Gallery-Levels"><img src="images/platform.png" width="160" align="left"></a> **[Levels, tracks and courses](Gallery-Levels)**: platformers, golf, racetracks, ships, paths and pacing (7).<br clear="left">
 
