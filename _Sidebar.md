@@ -4,6 +4,13 @@ Using it
 
 - [Getting started](Getting-Started)
 - [Commands](Commands)
+  - [Dungeons and caves](Commands-Dungeons)
+  - [Mazes and puzzles](Commands-Mazes-and-puzzles)
+  - [Levels, tracks and courses](Commands-Levels)
+  - [Music](Commands-Audio)
+  - [Terrain and nature](Commands-Terrain-and-nature)
+  - [Patterns, tiles and space](Commands-Patterns-and-space)
+  - [Text and tables](Commands-Text)
 - [Determinism](Determinism)
 - [Evaluation](Evaluation)
 - [Recipes](Recipes)
