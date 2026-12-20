@@ -81,3 +81,20 @@ https://github.com/user-attachments/assets/833d3ae0-d489-4f11-b300-6b8ce0e798aa
 https://github.com/user-attachments/assets/1b2d470d-4589-4535-908a-f4fd33c87fdf
 
 See [NES chip sounds](Generator-chip-NES).
+
+## Sound effects and a jingle that obey the Game Boy chip
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip GB --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip GB --preset coin --range 100   # 0 breaks expected
+```
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/164f1c36-3f69-4404-995f-c851967ff3f1
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/4356fb0a-6366-49aa-9ef3-5d858b033937
+
+See [Game Boy chip sounds](Generator-chip-GB).

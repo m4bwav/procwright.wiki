@@ -10,7 +10,7 @@ python skills/procwright/scripts/pcg.py sfx --chip NES --preset coin --seed 1 --
 python skills/procwright/scripts/pcg.py sfx --chip NES --preset explosion --range 100   # breaks, distinct, channels, tuning error
 ```
 
-Categories: jump, coin, laser, explosion, powerup, hit, blip (menu), select, hurt, teleport, jingle. The jingle video lights each channel's row while it sounds; one-shots show the waveform with a moving playhead. Generic sounds only. Limits, recipes and sources: `skills/procwright/kb/chip-era.md`. Next chips in the series: Game Boy, SNES, Genesis, C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
+Categories: jump, coin, laser, explosion, powerup, hit, blip (menu), select, hurt, teleport, jingle. The jingle video lights each channel's row while it sounds; one-shots show the waveform with a moving playhead. Generic sounds only. Limits, recipes and sources: `skills/procwright/kb/chip-era.md`. Next: [Game Boy](Generator-chip-GB) (0.81.0), then SNES, Genesis, C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
 
 ## Listen
 
