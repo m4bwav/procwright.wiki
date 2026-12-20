@@ -1,6 +1,6 @@
 # Noise and fBm
 
-`noise`: Value, Perlin, Worley or simplex noise with fBm octaves, ridged mode and domain warp; writes a PNG or PGM plus stats. The second image adds `--warp 40`.
+`noise`: Value, Perlin, Worley or simplex noise with fBm octaves, ridged mode and domain warp; writes a PNG or PGM plus stats. The second image adds `--warp 1` (marbled; 0.5-2 is the useful range, above about 3 it turns to static).
 
 **Use it for:** Heightmaps, clouds, textures, biome masks.
 

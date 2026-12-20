@@ -14,10 +14,13 @@ python skills/procwright/scripts/pcg.py lsys --axiom X --rules '{"X":"F+[[X]-X]-
 
 The simple tiled model: every cell starts with every tile allowed, the lowest-entropy cell is collapsed to a weighted tile choice, and the adjacency rules (`R` and `D`, with `L` and `U` derived) are propagated until the grid is solved or a contradiction triggers a restart.
 
+Drawn with `examples/tubes.json`: 16 pipe pieces whose open sides must meet, so corners, tees, crossings and dead ends (gold) all appear.
+
 ![wfc](images/wfc.png)
 
 ```sh
-# pcg as a library: pcg.wfc(1, ts, 32, 20)
+# shows: examples/tubes.json, 16 pipe tiles that must meet open side to open side.
+# pcg as a library: pcg.wfc(1, ts, 40, 24)
 # picture: python tools/wiki_gallery.py images --only wfc
 ```
 

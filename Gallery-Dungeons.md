@@ -62,7 +62,7 @@ python skills/procwright/scripts/pcg.py sheet ruin --seeds 8 --cols 4 --out ruin
 
 ## [Lock-and-key dungeon](Generator-lockkey)
 
-Mission first, after Dormans: a `sieve` room tree, start S, exit E in the farthest room, doors A, B, C on the S-to-E path with keys a, b, c placed before their doors.
+Mission first, after Dormans: a `sieve` room tree, start S, exit E in the farthest room, doors A, B, C on the S-to-E path with keys a, b, c placed before their doors. On the sheet: start green, exit blue, locks red, keys gold.
 
 ![lockkey](images/lockkey.png)
 
