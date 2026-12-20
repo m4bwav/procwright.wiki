@@ -64,3 +64,20 @@ https://github.com/user-attachments/assets/db28f5e3-2933-4ac7-960f-8e60f6ec93a0
 https://github.com/user-attachments/assets/2d59d0ef-13ad-491a-a83f-ec3aed2a8c2c
 
 See [Retro sound effects](Generator-sfx).
+
+## Sound effects and a jingle that obey the NES chip
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip NES --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip NES --preset laser --range 100   # 0 breaks expected
+```
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/833d3ae0-d489-4f11-b300-6b8ce0e798aa
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/1b2d470d-4589-4535-908a-f4fd33c87fdf
+
+See [NES chip sounds](Generator-chip-NES).

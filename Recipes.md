@@ -13,7 +13,7 @@ One line per goal: what you want, the command, and the generator page with the p
 
 ## Audio
 
-**[Audio](Recipes-Audio)**: chords, drum rhythms, melodies and sound effects, each with a player (4).<br clear="left">
+**[Audio](Recipes-Audio)**: chords, drum rhythms, melodies and sound effects (also on the NES chip), each with a player (5).<br clear="left">
 
 
 ## Visual

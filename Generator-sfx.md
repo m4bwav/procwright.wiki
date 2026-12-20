@@ -14,6 +14,8 @@ python skills/procwright/scripts/pcg.py sfx --preset laser --range 200 --mutate 
 
 The image lists seed 1 of every preset: wave, length, start and end pitch, and the pitch over time (darker glyph = higher).
 
+Real-chip versions of these presets, checked against the NES 2A03's limits: [NES chip sounds](Generator-chip-NES) (`--chip NES`).
+
 ## Listen
 
 **▶ coin, seed 1**

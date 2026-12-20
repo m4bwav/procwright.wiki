@@ -71,3 +71,17 @@ https://github.com/user-attachments/assets/4a206ccc-ea57-449f-a54a-dd4c7ac64274
 **▶ blip**
 
 https://github.com/user-attachments/assets/f1d93099-c074-4818-85ab-0d869ac22ca4
+
+## [NES chip sounds](Generator-chip-NES)
+
+**▶ jingle, all four 2A03 channels**
+
+https://github.com/user-attachments/assets/833d3ae0-d489-4f11-b300-6b8ce0e798aa
+
+**▶ coin**
+
+https://github.com/user-attachments/assets/b69fa6b1-494e-49c8-83e1-f4710fba5a2b
+
+**▶ explosion (noise LFSR)**
+
+https://github.com/user-attachments/assets/c7f89d59-dbe0-4986-afab-c02afadf2a3d

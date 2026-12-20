@@ -13,7 +13,7 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 ## Audio
 
-<a href="Gallery-Audio"><img src="images/rhythm.svg" width="160" align="left"></a> **[Audio](Gallery-Audio)**: chords, drum rhythms, melodies and sound effects, each with a player (4).<br clear="left">
+<a href="Gallery-Audio"><img src="images/rhythm.svg" width="160" align="left"></a> **[Audio](Gallery-Audio)**: chords, drum rhythms, melodies and sound effects (also on the NES chip), each with a player (5).<br clear="left">
 
 
 ## Visual
