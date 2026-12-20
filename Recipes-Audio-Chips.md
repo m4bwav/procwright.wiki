@@ -51,3 +51,12 @@ python skills/procwright/scripts/pcg.py sfx --chip GEN --preset laser --range 10
 ```
 
 See [Genesis chip sounds](Generator-chip-GEN).
+
+## Sound effects and a jingle that obey the Commodore 64 SID
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip SID --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip SID --preset laser --range 100   # 0 breaks expected
+```
+
+See [Commodore 64 SID chip sounds](Generator-chip-SID).

@@ -63,3 +63,11 @@ YM2612 FM patches with the SN76489 PSG; players pending upload (see the generato
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip GEN --preset jingle --seed 1 --mp4 gen-jingle-seed1.mp4
 ```
+
+## [Commodore 64 SID chip sounds](Generator-chip-SID)
+
+Three SID voices with ADSR, ring mod, hard sync and the resonant filter; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip SID --preset jingle --seed 1 --mp4 sid-jingle-seed1.mp4
+```
