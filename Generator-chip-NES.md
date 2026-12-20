@@ -46,4 +46,4 @@ https://github.com/user-attachments/assets/c2e26e68-a34d-4b13-9727-b37d259c8e24
 
 https://github.com/user-attachments/assets/833d3ae0-d489-4f11-b300-6b8ce0e798aa
 
-See also [Retro sound effects](Generator-sfx), [Gallery: Audio](Gallery-Audio), [Recipes: Audio](Recipes-Audio).
+See also [Retro sound effects](Generator-sfx), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

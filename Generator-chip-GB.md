@@ -10,7 +10,7 @@ python skills/procwright/scripts/pcg.py sfx --chip GB --preset laser --seed 1 --
 python skills/procwright/scripts/pcg.py sfx --chip GB --preset hit --range 100   # breaks, distinct, channels, tuning error
 ```
 
-Differences from `--chip NES`: saw and sine sounds go to the wave channel (saw or sine table) instead of a thin pulse or the triangle; the wave channel fades in 4 coarse steps; hit uses the 7-bit noise; the jingle's bass plays on the wave channel with a seeded table (triangle, sine, organ or 25 % square) and the noise tick alternates 15- and 7-bit. Categories: jump, coin, laser, explosion, powerup, hit, blip (menu), select, hurt, teleport, jingle. Generic sounds only. Limits, recipes and sources (Pan Docs, gbdev wiki): `skills/procwright/kb/chip-era.md`. Next chips in the series: SNES, Genesis, C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
+Differences from `--chip NES`: saw and sine sounds go to the wave channel (saw or sine table) instead of a thin pulse or the triangle; the wave channel fades in 4 coarse steps; hit uses the 7-bit noise; the jingle's bass plays on the wave channel with a seeded table (triangle, sine, organ or 25 % square) and the noise tick alternates 15- and 7-bit. Categories: jump, coin, laser, explosion, powerup, hit, blip (menu), select, hurt, teleport, jingle. Generic sounds only. Limits, recipes and sources (Pan Docs, gbdev wiki): `skills/procwright/kb/chip-era.md`. Next chips in the series: Genesis, C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
 
 ## Listen
 
@@ -46,4 +46,4 @@ https://github.com/user-attachments/assets/04b6da1a-2cf4-4588-a7ae-4f9d6eaff26d
 
 https://github.com/user-attachments/assets/164f1c36-3f69-4404-995f-c851967ff3f1
 
-See also [NES chip sounds](Generator-chip-NES), [Retro sound effects](Generator-sfx), [Gallery: Audio](Gallery-Audio), [Recipes: Audio](Recipes-Audio).
+See also [NES chip sounds](Generator-chip-NES), [Retro sound effects](Generator-sfx), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).
