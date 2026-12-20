@@ -71,3 +71,11 @@ Three SID voices with ADSR, ring mod, hard sync and the resonant filter; players
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip SID --preset jingle --seed 1 --mp4 sid-jingle-seed1.mp4
 ```
+
+## [Apple II speaker sounds](Generator-chip-APPLE2)
+
+One bit and a 6502 counting cycles: square tones that fade by narrowing the pulse, LFSR noise and a two-voice duet; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip APPLE2 --preset jingle --seed 1 --mp4 apple2-jingle-seed1.mp4
+```

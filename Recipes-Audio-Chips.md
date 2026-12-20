@@ -60,3 +60,12 @@ python skills/procwright/scripts/pcg.py sfx --chip SID --preset laser --range 10
 ```
 
 See [Commodore 64 SID chip sounds](Generator-chip-SID).
+
+## Sound effects and a duet jingle for the Apple II speaker
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip APPLE2 --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip APPLE2 --preset coin --range 100   # 0 breaks expected
+```
+
+See [Apple II speaker sounds](Generator-chip-APPLE2).
