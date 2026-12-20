@@ -269,3 +269,17 @@ python pcb.py gen --seed 3 --png pcb.png
 pcb seed 3: 64x40, 17 parts, 34/34 nets routed (100%), 7 vias, 56 bends, wire 557.929, best ordering 0
 check: ok
 ```
+
+### raygun.py gen / sheet / range
+
+Ray guns from typed parts (separate script `scripts/raygun.py`, since 0.94.0): creature socket assembly with a weapon part library, per-part stat rolls, rarity and name, self-check. Options `--budget --parts`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Ray guns from parts](Generator-raygun).
+
+```sh
+python raygun.py gen --seed 1-1
+```
+
+```text
+Longshot Blaster [uncommon]
+damage 7.1  rate 6.3  range 9.7  heat 2.9  mass 9.3
+check: ok
+```

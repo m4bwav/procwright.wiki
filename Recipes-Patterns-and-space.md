@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures and circuit boards. One part of the [Recipes](Recipes); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and ray guns. One part of the [Recipes](Recipes); the others are in the sidebar.
 
 ## Plants, trees, fractal curves
 
@@ -87,3 +87,11 @@ python skills/procwright/scripts/pcb.py gen --seed 3 --png pcb.png
 ```
 
 See [Circuit boards](Generator-pcb).
+
+## Loot ray guns built from parts, with rarity and stats
+
+```
+python skills/procwright/scripts/raygun.py sheet --seed 1 --count 8 --png raygun.png
+```
+
+See [Ray guns from parts](Generator-raygun).
