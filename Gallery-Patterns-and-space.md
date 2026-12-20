@@ -26,12 +26,13 @@ Drawn with `examples/tubes.json`: 16 pipe pieces whose open sides must meet, so 
 
 ## [Autotiling (47 blob, 16 Wang, corner)](Generator-autotile)
 
-Reads each cell's neighbours and picks the tile index: the 47-tile blob set (8 neighbours, corners only count when both sides are solid), the 16-tile Wang edge set, or the corner set on the dual grid (marching squares), with `--terrain` for several terrain levels.
+Reads each cell's neighbours and picks the tile index: the 47-tile blob set (8 neighbours, corners only count when both sides are solid), the 16-tile Wang edge set, or the corner set on the dual grid (marching squares), with `--terrain` for several terrain levels. The picture shows all 47 blob tiles across the top, then a seed-1 cave with every wall cell drawn as the tile it picked, in that tile's colour (solid interior grey).
 
 ![autotile](images/autotile.png)
 
 ```sh
-python skills/procwright/scripts/pcg.py autotile --gen cave --seed 1 --png autotile.png
+python skills/procwright/scripts/pcg.py cave --seed 1 --width 40 --height 18
+# picture: python tools/wiki_gallery.py images --only autotile
 ```
 
 ## [Cellular automata: Life, Generations, Larger than Life](Generator-life)
@@ -73,7 +74,7 @@ Scatters stars with a power-law magnitude count, joins the bright ones by a mini
 ![constellation](images/constellation.png)
 
 ```sh
-# shows: Seed 1 sky: stars sized and lit by magnitude, figure lines in gold.
+# shows: Seed 1 sky: stars sized and lit by magnitude, figure lines in bright gold, figure stars ringed.
 # pcg as a library: pcg.constellation(1)
 # picture: python tools/wiki_gallery.py images --only constellation
 ```

@@ -95,12 +95,12 @@ An individual-based gap model: trees on a grid compete for light, shaded by tall
 
 ## [Predator, prey and grass ecosystem](Generator-ecosim)
 
-Wilensky's wolf-sheep-grass agent model on a torus with a seeded, shuffled agent order.
+Wilensky's wolf-sheep-grass agent model on a torus with a seeded, shuffled agent order. The picture shows each species on its own scale (grass, sheep, wolves) and, on the right, sheep against wolves: the predator-prey cycle as a loop from the green start dot to the dark end dot.
 
 ![ecosim](images/ecosim.png)
 
 ```sh
-# shows: Seed 1 wolf-sheep-grass census over 800 steps: grass green, sheep gold, wolves red.
+# shows: Seed 1 wolf-sheep-grass run over 800 steps. Left: one panel per species, each scaled
 # pcg as a library: pcg.ecosim(1)
 # picture: python tools/wiki_gallery.py images --only ecosim
 ```
