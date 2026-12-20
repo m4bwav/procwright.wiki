@@ -17,7 +17,7 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 <a href="Gallery-Audio-Sfx"><img src="images/sfx.svg" width="160" align="left"></a> **[Sound effects](Gallery-Audio-Sfx)**: seeded retro sound effects, each with a player (1).<br clear="left">
 
-**[Chip-era sound](Gallery-Audio-Chips)**: seeded sounds that obey one console or computer sound chip, each with a player (3).<br clear="left">
+**[Chip-era sound](Gallery-Audio-Chips)**: seeded sounds that obey one console or computer sound chip, each with a player (9).<br clear="left">
 
 
 ## Visual

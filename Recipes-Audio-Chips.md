@@ -96,3 +96,12 @@ python skills/procwright/scripts/pcg.py sfx --chip SB --preset explosion --range
 ```
 
 See [Sound Blaster sounds](Generator-chip-SB).
+
+## Sound effects and a tracker jingle for the Amiga
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip PAULA --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip PAULA --preset explosion --range 100   # 0 breaks expected
+```
+
+See [Amiga Paula sounds](Generator-chip-PAULA).

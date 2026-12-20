@@ -103,3 +103,11 @@ OPL2 FM for tonal sounds, 8-bit PCM noise bursts through the DSP for explosions 
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip SB --preset jingle --seed 1 --mp4 sb-jingle-seed1.mp4
 ```
+
+## [Amiga Paula sounds](Generator-chip-PAULA)
+
+Four 8-bit sample channels with hard stereo: generated single-cycle instruments and noise one-shots, and a four-channel tracker jingle (lead, harmony, bass, drums); players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip PAULA --preset jingle --seed 1 --mp4 paula-jingle-seed1.mp4
+```
