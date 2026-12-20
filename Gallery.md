@@ -24,7 +24,9 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 <a href="Gallery-Terrain-and-nature"><img src="images/noise.png" width="160" align="left"></a> **[Terrain and nature](Gallery-Terrain-and-nature)**: noise, erosion, regions, roads, planets, scatter and living systems (10).<br clear="left">
 
-<a href="Gallery-Patterns-and-space"><img src="images/lsys.svg" width="160" align="left"></a> **[Patterns, tiles and space](Gallery-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards, ray guns and agates (15).<br clear="left">
+<a href="Gallery-Patterns-and-space"><img src="images/lsys.svg" width="160" align="left"></a> **[Patterns, tiles and space](Gallery-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and agates (13).<br clear="left">
+
+<a href="Gallery-Items-and-sprites"><img src="images/sprite.png" width="160" align="left"></a> **[Items and sprites](Gallery-Items-and-sprites)**: pixel sprites, item icons and ray guns (3).<br clear="left">
 
 
 ## Text

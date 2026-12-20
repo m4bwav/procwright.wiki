@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards, ray guns and agates. One part of the [Gallery](Gallery); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and agates. One part of the [Gallery](Gallery); the others are in the sidebar.
 
 ## [L-system](Generator-lsys)
 
@@ -116,16 +116,6 @@ Chips, parts and nets routed on two copper layers with 45-degree traces and vias
 python skills/procwright/scripts/pcb.py gen --seed 3 --png pcb.png
 ```
 
-## [Ray guns from parts](Generator-raygun)
-
-Sci-fi guns assembled from typed parts with rolled stats; the strip is the rarity, the bars the stats.
-
-![raygun](images/raygun.png)
-
-```sh
-python skills/procwright/scripts/raygun.py sheet --seed 1 --count 8 --png raygun.png
-```
-
 ## [Agate and geode slices](Generator-agate)
 
 Banded agate slices: offset rings of the distance from the stone's wall, bent by smooth noise, with a crust on the outside.
@@ -144,14 +134,4 @@ The same slices with eye spots: small ring-and-pupil circles set into the outer 
 
 ```sh
 python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --eyes 5 --png agate-eyes.png
-```
-
-## [Pixel sprites](Generator-sprite)
-
-Seeded pixel characters, monsters and ships from mirrored half templates, each outlined and checked.
-
-![sprite](images/sprite.png)
-
-```sh
-python skills/procwright/scripts/sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
 ```

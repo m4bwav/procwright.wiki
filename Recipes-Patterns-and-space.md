@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards, ray guns and agates. One part of the [Recipes](Recipes); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and agates. One part of the [Recipes](Recipes); the others are in the sidebar.
 
 ## Plants, trees, fractal curves
 
@@ -88,14 +88,6 @@ python skills/procwright/scripts/pcb.py gen --seed 3 --png pcb.png
 
 See [Circuit boards](Generator-pcb).
 
-## Loot ray guns built from parts, with rarity and stats
-
-```
-python skills/procwright/scripts/raygun.py sheet --seed 1 --count 8 --png raygun.png
-```
-
-See [Ray guns from parts](Generator-raygun).
-
 ## Banded agate and crystal geode slices for item art
 
 ```
@@ -103,11 +95,3 @@ python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --png agate.p
 ```
 
 See [Agate and geode slices](Generator-agate).
-
-## Pixel-art enemies, NPCs and ships
-
-```
-python skills/procwright/scripts/sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
-```
-
-See [Pixel sprites](Generator-sprite).

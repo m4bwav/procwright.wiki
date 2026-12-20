@@ -54,4 +54,4 @@ Knobs: `--kind humanoid|monster|ship|mix`, `--scale` (pixels per cell, default 8
 
 Same seed, same version, same output on every OS. See [Determinism](Determinism) and [Evaluation](Evaluation).
 
-Back to the [Gallery](Gallery-Patterns-and-space) or the [Recipes](Recipes-Patterns-and-space).
+Back to the [Gallery](Gallery-Items-and-sprites) or the [Recipes](Recipes-Items-and-sprites).

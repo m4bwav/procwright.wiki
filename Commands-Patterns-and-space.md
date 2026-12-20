@@ -293,6 +293,14 @@ Pixel sprites (separate script `scripts/sprite.py`, since 0.100.0): mirrored-mas
 python sprite.py sheet --seed 1 --count 16 --kind mix --png sprite.png
 ```
 
+### icon.py gen / sheet / range
+
+Item icons (separate script `scripts/icon.py`, since 0.101.0): parametric potion, sword, shield and gem silhouettes, mirrored, outlined, coloured by material and rarity, self-check. Options `--kind --scale`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Item icons](Generator-icon).
+
+```sh
+python icon.py sheet --seed 1 --count 16 --kind mix --png icon.png
+```
+
 ### agate.py gen / sheet / range
 
 Agate and geode cross-sections (separate script `scripts/agate.py`, since 0.95.0): distance-transform bands bent by noise, rind, Voronoi crystal lining for geodes, self-check. Options `--style --palette --warp --size`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Agate and geode slices](Generator-agate).
