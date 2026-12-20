@@ -8,7 +8,7 @@ One line per goal: what you want, the command, and the generator page with the p
 
 **[Mazes and puzzles](Recipes-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (14).<br clear="left">
 
-**[Levels, tracks and courses](Recipes-Levels)**: platformers, golf, racetracks, ships, paths and pacing (7).<br clear="left">
+**[Levels, tracks and courses](Recipes-Levels)**: platformers, golf, racetracks, ships, paths and pacing (8).<br clear="left">
 
 
 ## Audio

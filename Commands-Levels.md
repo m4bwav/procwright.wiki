@@ -65,3 +65,15 @@ python pcg.py populate --gen bsp --range 20 --patrol 3
 ```json
 {"seeds": 20, "enemies_placed_min": 8, "treasure_placed_min": 4, "far_third_share_p50": 0.625, "enemy_depth_p50": 0.745, "min_enemy_depth": 0.169, "treasure_dead_end_share": 0.0, "patrol": {"loop_len_p50": 20, "loop_len_min": 16, "loop_len_max": 24, "static_total": 0, "safe_intrusions_total": 0}}
 ```
+
+### dress
+
+Furniture dressing by room role on any dungeon grid. Since 0.104.0. Rooms are open-floor regions; entrance holds `S` (else top-left), the farthest room by path is the boss room, the next the treasure room, the rest hall, barracks, library, storage, shrine or crypt. Blocking items never disconnect the walkable cells or stand in a doorway; `dress_check` re-verifies. Pass a grid file or `--gen NAME` with `--seed`, `--width`, `--height`; `--density`, `--clutter N`, `--png`, `--out`; `--range N` with `--gen` reports totals over seeds 1..N.
+
+```sh
+python pcg.py dress --gen bsp --range 20
+```
+
+```json
+{"gen": "bsp", "seeds": 20, "rule_breaks": 0, "distinct": 20, "roles": {"barracks": 36, "boss": 20, "crypt": 28, "entrance": 20, "hall": 32, "library": 37, "shrine": 46, "storage": 32, "treasure": 20}}
+```

@@ -85,3 +85,13 @@ Places enemies (`m`), treasure (`$`) and checkpoints (`P`) on any level grid, pa
 ```sh
 # picture: python tools/wiki_gallery.py images --only populate
 ```
+
+## [Dress a dungeon with furniture](Generator-dress)
+
+Furnishes any dungeon grid by room role: torches, tables, beds, bookshelves, altars, coffins, chests, a throne and corridor rubble, never blocking a path.
+
+![dress](images/dress.png)
+
+```sh
+python skills/procwright/scripts/pcg.py dress --gen lockkey --seed 1 --png dress.png
+```

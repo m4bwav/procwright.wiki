@@ -8,7 +8,7 @@ Every image is a fixed-seed `pcg.py` run, rendered by `tools/wiki_gallery.py` in
 
 <a href="Gallery-Mazes-and-puzzles"><img src="images/maze.png" width="160" align="left"></a> **[Mazes and puzzles](Gallery-Mazes-and-puzzles)**: mazes and logic puzzles with one answer (14).<br clear="left">
 
-<a href="Gallery-Levels"><img src="images/platform.png" width="160" align="left"></a> **[Levels, tracks and courses](Gallery-Levels)**: platformers, golf, racetracks, ships, paths and pacing (7).<br clear="left">
+<a href="Gallery-Levels"><img src="images/platform.png" width="160" align="left"></a> **[Levels, tracks and courses](Gallery-Levels)**: platformers, golf, racetracks, ships, paths and pacing (8).<br clear="left">
 
 
 ## Audio

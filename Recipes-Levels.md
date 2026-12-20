@@ -55,3 +55,11 @@ python skills/procwright/scripts/pcg.py populate --gen bsp --seed 1 --width 60 -
 ```
 
 See [Populate a level](Generator-populate).
+
+## Furnish a dungeon by room role
+
+```sh
+python skills/procwright/scripts/pcg.py dress --gen bsp --seed 3 --out dressed.txt
+```
+
+See [Dress a dungeon with furniture](Generator-dress).
