@@ -1,15 +1,3 @@
-A bare absolute wiki URL:
+User attachment bare URL:
 
-https://github.com/m4bwav/procwright/wiki/audio/chords-seed1.mp4
-
-Raw URL:
-
-https://raw.githubusercontent.com/wiki/m4bwav/procwright/audio/chords-seed1.mp4
-
-Image syntax:
-
-![chords](audio/chords-seed1.mp4)
-
-Video tag:
-
-<video src="https://raw.githubusercontent.com/wiki/m4bwav/procwright/audio/chords-seed1.mp4" controls></video>
+https://github.com/user-attachments/assets/2033609a-01a6-44c3-a45b-97a99ce23022
