@@ -78,3 +78,12 @@ python skills/procwright/scripts/pcg.py sfx --chip PCSPK --preset coin --range 1
 ```
 
 See [PC speaker sounds](Generator-chip-PCSPK).
+
+## Sound effects and a jingle for the AdLib OPL2
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip OPL2 --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip OPL2 --preset coin --range 100   # 0 breaks expected
+```
+
+See [AdLib OPL2 sounds](Generator-chip-OPL2).

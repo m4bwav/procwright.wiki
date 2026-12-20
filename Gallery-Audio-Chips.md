@@ -87,3 +87,11 @@ The 8253 timer's one square wave, cut off rather than faded, plus PWM-played noi
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip PCSPK --preset jingle --seed 1 --mp4 pcspk-jingle-seed1.mp4
 ```
+
+## [AdLib OPL2 sounds](Generator-chip-OPL2)
+
+Two-operator FM on the AdLib card: odd-harmonic squares, feedback saws and noise, and a jingle with rhythm-mode drums; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip OPL2 --preset jingle --seed 1 --mp4 opl2-jingle-seed1.mp4
+```
