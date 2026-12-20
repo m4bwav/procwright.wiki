@@ -87,3 +87,12 @@ python skills/procwright/scripts/pcg.py sfx --chip OPL2 --preset coin --range 10
 ```
 
 See [AdLib OPL2 sounds](Generator-chip-OPL2).
+
+## Sound effects and a jingle for the Sound Blaster
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip SB --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip SB --preset explosion --range 100   # 0 breaks expected
+```
+
+See [Sound Blaster sounds](Generator-chip-SB).

@@ -95,3 +95,11 @@ Two-operator FM on the AdLib card: odd-harmonic squares, feedback saws and noise
 ```sh
 python skills/procwright/scripts/pcg.py sfx --chip OPL2 --preset jingle --seed 1 --mp4 opl2-jingle-seed1.mp4
 ```
+
+## [Sound Blaster sounds](Generator-chip-SB)
+
+OPL2 FM for tonal sounds, 8-bit PCM noise bursts through the DSP for explosions and hits, and a jingle with sampled kick and snare; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip SB --preset jingle --seed 1 --mp4 sb-jingle-seed1.mp4
+```
