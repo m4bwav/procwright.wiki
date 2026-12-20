@@ -5,6 +5,7 @@ Using it
 - [Getting started](Getting-Started)
 - [Commands](Commands)
   - [Dungeons and caves](Commands-Dungeons)
+  - [Dungeon graphs](Commands-Dungeon-graphs)
   - [Mazes and puzzles](Commands-Mazes-and-puzzles)
   - [Levels, tracks and courses](Commands-Levels)
   - [Music](Commands-Audio)
