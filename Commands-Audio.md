@@ -28,7 +28,7 @@ python pcg.py rhythm --range 50 --bars 4
 
 ### ambience.py
 
-Seamless weather and day-night ambience loops (since 0.105.0, a sibling script of pcg.py). Presets rain, wind, thunder, crickets, storm, night; `--seconds` sets the loop length, `--wav`/`--mp4` render it, `--json` prints layers, events and the seam check. See [Weather and night ambience loops](Generator-ambience).
+Seamless weather and day-night ambience loops (since 0.106.0, a sibling script of pcg.py). Presets rain, wind, thunder, crickets, storm, night; `--seconds` sets the loop length, `--wav`/`--mp4` render it, `--json` prints layers, events and the seam check. See [Weather and night ambience loops](Generator-ambience).
 
 ```sh
 python ambience.py gen --preset storm --seed 1 --seconds 4

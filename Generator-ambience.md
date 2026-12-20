@@ -1,6 +1,6 @@
 # Weather and night ambience loops (ambience.py)
 
-`skills/procwright/scripts/ambience.py` (since 0.105.0) makes seeded background loops that repeat without a click or a level jump: rain, wind, thunder, crickets, and the mixes storm (rain + wind + thunder) and night (crickets + soft wind). Everything is synthesized from noise and sines, with no samples.
+`skills/procwright/scripts/ambience.py` (since 0.106.0) makes seeded background loops that repeat without a click or a level jump: rain, wind, thunder, crickets, and the mixes storm (rain + wind + thunder) and night (crickets + soft wind). Everything is synthesized from noise and sines, with no samples.
 
 **Use it for:** a game's weather or day-night background bed, an ambient layer under music, or a placeholder until recorded ambience arrives. Same preset and seed, same loop on every machine.
 
