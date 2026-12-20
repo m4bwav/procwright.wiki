@@ -42,3 +42,12 @@ python skills/procwright/scripts/pcg.py sfx --chip SNES --preset laser --range 1
 ```
 
 See [SNES chip sounds](Generator-chip-SNES).
+
+## Sound effects and a jingle that obey the Genesis chips
+
+```
+python skills/procwright/scripts/pcg.py sfx --chip GEN --preset jingle --seed 1 --mp4 jingle.mp4
+python skills/procwright/scripts/pcg.py sfx --chip GEN --preset laser --range 100   # 0 breaks expected
+```
+
+See [Genesis chip sounds](Generator-chip-GEN).

@@ -55,3 +55,11 @@ python skills/procwright/scripts/pcg.py sfx --chip GB --preset hit --seed 1 --mp
 ## [SNES chip sounds](Generator-chip-SNES)
 
 BRR sample voices with ADSR and the S-DSP echo; players pending upload (see the generator page).
+
+## [Genesis chip sounds](Generator-chip-GEN)
+
+YM2612 FM patches with the SN76489 PSG; players pending upload (see the generator page).
+
+```sh
+python skills/procwright/scripts/pcg.py sfx --chip GEN --preset jingle --seed 1 --mp4 gen-jingle-seed1.mp4
+```

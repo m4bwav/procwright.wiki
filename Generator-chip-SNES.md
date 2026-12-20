@@ -10,7 +10,7 @@ python skills/procwright/scripts/pcg.py sfx --chip SNES --preset laser --seed 1 
 python skills/procwright/scripts/pcg.py sfx --chip SNES --preset coin --range 100   # breaks, distinct, voices, tuning, ARAM
 ```
 
-Differences from `--chip NES` and `--chip GB`: timbre comes from samples, so square, saw and sine all keep their shape; laser, coin, powerup, teleport and explosion get a seeded echo (32-96 ms, flat, lowpass, soft or bright FIR); the jingle uses four voices (additive lead, a third-below harmony, sine bass, noise snare) with echo on the lead. Simplified: linear interpolation where the chip uses a 4-tap Gaussian, and a mono mix. Limits, recipes and sources (fullsnes, SNESdev wiki, the SNES Development Manual): `skills/procwright/kb/chip-era.md`. Next chips in the series: Genesis, C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
+Differences from `--chip NES` and `--chip GB`: timbre comes from samples, so square, saw and sine all keep their shape; laser, coin, powerup, teleport and explosion get a seeded echo (32-96 ms, flat, lowpass, soft or bright FIR); the jingle uses four voices (additive lead, a third-below harmony, sine bass, noise snare) with echo on the lead. Simplified: linear interpolation where the chip uses a 4-tap Gaussian, and a mono mix. Limits, recipes and sources (fullsnes, SNESdev wiki, the SNES Development Manual): `skills/procwright/kb/chip-era.md`. Next chips in the series: [Genesis](Generator-chip-GEN), C64 SID, Apple II, PC speaker, AdLib, Sound Blaster, Amiga.
 
 ## Listen
 
