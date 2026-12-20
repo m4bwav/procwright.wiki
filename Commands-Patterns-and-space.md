@@ -256,3 +256,16 @@ python pcg.py autotile map.txt --terrain "~,.,^#" --out tiles.txt --png tiles.pn
 ```
 
 Over 20 seeds at 60x30 the edge set reaches 16 of 16 tiles on cave and ruin, and the corner set 16 on ruin, 15 on cave, 14 on sieve and 13 on maze, all with 0 rule breaks.
+
+### pcb.py gen / range
+
+Circuit boards (separate script `scripts/pcb.py`, since 0.93.0): parts, nets, two-layer A* routing with 45-degree turns and vias, self-check. Options `--width --height --parts --density --tries`, `gen --seed --png --json`, `range --seeds`. See [Circuit boards](Generator-pcb).
+
+```sh
+python pcb.py gen --seed 3 --png pcb.png
+```
+
+```text
+pcb seed 3: 64x40, 17 parts, 34/34 nets routed (100%), 7 vias, 56 bends, wire 557.929, best ordering 0
+check: ok
+```

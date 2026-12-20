@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations and creatures. One part of the [Recipes](Recipes); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures and circuit boards. One part of the [Recipes](Recipes); the others are in the sidebar.
 
 ## Plants, trees, fractal curves
 
@@ -79,3 +79,11 @@ python skills/procwright/scripts/pcg.py spacecol --seed 1 --width 48 --height 32
 ```
 
 See [Space colonization](Generator-spacecol).
+
+## Circuit-board backgrounds, wiring and hacking minigames
+
+```
+python skills/procwright/scripts/pcb.py gen --seed 3 --png pcb.png
+```
+
+See [Circuit boards](Generator-pcb).

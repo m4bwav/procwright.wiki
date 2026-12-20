@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations and creatures. One part of the [Gallery](Gallery); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures and circuit boards. One part of the [Gallery](Gallery); the others are in the sidebar.
 
 ## [L-system](Generator-lsys)
 
@@ -104,4 +104,14 @@ Runions et al.
 
 ```sh
 python skills/procwright/scripts/pcg.py sheet spacecol --seeds 8 --cols 4 --out spacecol.png
+```
+
+## [Circuit boards](Generator-pcb)
+
+Chips, parts and nets routed on two copper layers with 45-degree traces and vias; never crossing.
+
+![pcb](images/pcb.png)
+
+```sh
+python skills/procwright/scripts/pcb.py gen --seed 3 --png pcb.png
 ```

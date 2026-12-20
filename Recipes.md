@@ -17,14 +17,14 @@ One line per goal: what you want, the command, and the generator page with the p
 
 **[Sound effects](Recipes-Audio-Sfx)**: seeded retro sound effects, each with a player (1).<br clear="left">
 
-**[Chip-era sound](Recipes-Audio-Chips)**: seeded sounds that obey one console or computer sound chip, each with a player (9).<br clear="left">
+**[Chip-era sound](Recipes-Audio-Chips)**: seeded sounds that obey one console or computer sound chip, each with a player (10).<br clear="left">
 
 
 ## Visual
 
 **[Terrain and nature](Recipes-Terrain-and-nature)**: noise, erosion, regions, roads, planets, scatter and living systems (10).<br clear="left">
 
-**[Patterns, tiles and space](Recipes-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations and creatures (10).<br clear="left">
+**[Patterns, tiles and space](Recipes-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations, creatures and circuit boards (11).<br clear="left">
 
 
 ## Text
