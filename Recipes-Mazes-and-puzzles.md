@@ -96,6 +96,14 @@ python skills/procwright/scripts/lits.py gen --seed 1 --solution --png lits.png
 
 See [LITS puzzles](Generator-lits).
 
+## Heyawake puzzles with one answer
+
+```
+python skills/procwright/scripts/heyawake.py gen --seed 1 --solution --png heyawake.png
+```
+
+See [Heyawake puzzles](Generator-heyawake).
+
 ## Crosswords that fill with real words
 
 ```

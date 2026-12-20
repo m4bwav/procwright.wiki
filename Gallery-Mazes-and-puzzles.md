@@ -140,6 +140,16 @@ Plants connected tetrominoes, grows a region around each, then anneals the regio
 python skills/procwright/scripts/lits.py sheet --seed 1 --count 4 --png lits.png
 ```
 
+## [Heyawake puzzles](Generator-heyawake)
+
+Cuts the grid into rectangular rooms, takes the clue-free solver's first shading as the answer, cuts rooms where a second answer differs, then drops spare clues; each puzzle is shown beside its answer.
+
+![heyawake](images/heyawake.png)
+
+```sh
+python skills/procwright/scripts/heyawake.py sheet --seed 1 --count 4 --png heyawake.png
+```
+
 ## [Crossword fills](Generator-crossword)
 
 Lays 180-degree symmetric blocks so every entry runs 3 to 5 letters, then fills the grid by backtracking from a bundled two-tier word list: most-constrained slot first, forward checking, no word used twice.

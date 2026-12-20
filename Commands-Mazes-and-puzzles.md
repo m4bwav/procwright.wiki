@@ -179,3 +179,14 @@ python lits.py sheet --seed 1 --count 4 --png lits.png
 python lits.py range --seeds 40
 python lits.py solve my-puzzle.txt
 ```
+
+### heyawake.py (Heyawake puzzles)
+
+Separate script, built on norinori.py. Shade cells so numbered rooms hold that many, shaded cells never touch side to side, white cells stay connected and no white run crosses two room walls; every puzzle has exactly one answer, checked by search.
+
+```
+python heyawake.py gen --seed 1 --solution --png heyawake.png
+python heyawake.py sheet --seed 1 --count 4 --png heyawake.png
+python heyawake.py range --seeds 50
+python heyawake.py solve my-puzzle.txt
+```

@@ -6,7 +6,7 @@
 
 **How it works.** The answer is planted first: dominoes are packed greedily to about half the cells, each step taking the domino that rules out the fewest others (sparser packings gave big regions with hundreds of answers). Every shaded cell seeds a patch; the patches grow by random frontier steps and are paired into regions, preferring two cells from different dominoes, with an augmenting-path fallback so the pairing always succeeds. Then a propagate-and-branch search counts answers. While it finds a second one, a cell shaded only in that answer (or next to one) moves into a neighbouring region, keeping the move that leaves the fewest answers; regions are regrown, and at worst the dominoes re-packed, if that stalls. Every puzzle re-checks itself from the grids: regions connected, two shaded cells each, dominoes isolated, the search finds exactly the planted answer.
 
-**Use it for:** a daily puzzle feed, a pencil-puzzle app, a minigame inside a larger game, or a scaffold for related region puzzles (LITS, heyawake).
+**Use it for:** a daily puzzle feed, a pencil-puzzle app, a minigame inside a larger game, or a scaffold for related region puzzles ([LITS](Generator-lits), [heyawake](Generator-heyawake)).
 
 ```
 python skills/procwright/scripts/norinori.py gen --seed 1 --width 6 --height 6 --solution
