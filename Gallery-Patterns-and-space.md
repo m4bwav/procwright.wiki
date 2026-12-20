@@ -1,4 +1,4 @@
-Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and ray guns. One part of the [Gallery](Gallery); the others are in the sidebar.
+Patterns, tiles and space: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards, ray guns and agates. One part of the [Gallery](Gallery); the others are in the sidebar.
 
 ## [L-system](Generator-lsys)
 
@@ -124,4 +124,14 @@ Sci-fi guns assembled from typed parts with rolled stats; the strip is the rarit
 
 ```sh
 python skills/procwright/scripts/raygun.py sheet --seed 1 --count 8 --png raygun.png
+```
+
+## [Agate and geode slices](Generator-agate)
+
+Banded agate slices: offset rings of the distance from the stone's wall, bent by smooth noise, with a crust on the outside.
+
+![agate](images/agate.png)
+
+```sh
+python skills/procwright/scripts/agate.py sheet --seed 1 --count 8 --png agate.png
 ```

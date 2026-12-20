@@ -283,3 +283,16 @@ Longshot Blaster [uncommon]
 damage 7.1  rate 6.3  range 9.7  heat 2.9  mass 9.3
 check: ok
 ```
+
+### agate.py gen / sheet / range
+
+Agate and geode cross-sections (separate script `scripts/agate.py`, since 0.95.0): distance-transform bands bent by noise, rind, Voronoi crystal lining for geodes, self-check. Options `--style --palette --warp --size`, `gen --seed --json --png`, `sheet --seed --count --png`, `range --seeds`. See [Agate and geode slices](Generator-agate).
+
+```sh
+python agate.py gen --seed 1-1
+```
+
+```text
+agate 1-1: fort carnelian, 12 bands, core 17%, 0 crystals, re-rolls 0
+check: ok
+```

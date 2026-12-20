@@ -24,7 +24,7 @@ One line per goal: what you want, the command, and the generator page with the p
 
 **[Terrain and nature](Recipes-Terrain-and-nature)**: noise, erosion, regions, roads, planets, scatter and living systems (10).<br clear="left">
 
-**[Patterns, tiles and space](Recipes-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards and ray guns (12).<br clear="left">
+**[Patterns, tiles and space](Recipes-Patterns-and-space)**: L-systems, tiles, automata, textures, galaxies, constellations, creatures, circuit boards, ray guns and agates (13).<br clear="left">
 
 
 ## Text
