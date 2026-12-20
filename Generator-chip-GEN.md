@@ -14,6 +14,36 @@ Mapping: square sounds play on a PSG tone (a true square), saw on a one-operator
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only gen`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/2a8dc3e5-ac0d-4aaa-902b-23e7f430b5df
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/1ba3eaf1-3149-4843-918c-00b61898d2d3
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/a43a5a32-606a-4174-8432-80c5f4cc528f
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/1b496c7d-257a-4f31-aa50-1d83e186b3d3
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/693e6965-15b1-40d7-8bb6-104aa8a24649
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/eb56f1d7-3cb5-4064-a2a4-f6da13274162
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/5b062dd2-554e-4313-ba3d-56551eb4cf09
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/7b0d5e0d-e6ae-413b-9ef8-d37cfbf6c006
 
 See also [SNES chip sounds](Generator-chip-SNES), [Game Boy chip sounds](Generator-chip-GB), [NES chip sounds](Generator-chip-NES), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

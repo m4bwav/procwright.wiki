@@ -75,7 +75,33 @@ python skills/procwright/scripts/pcg.py sfx --preset blip --seed 1 --mp4 sfx-bli
 
 ## [Weather and night ambience loops](Generator-ambience)
 
-Seamless rain, wind, thunder and cricket loops; the strip lights whichever part sounds (frames from rain, storm and night, seed 1). Players pending upload (see the generator page).
+Seamless rain, wind, thunder and cricket loops; the strip lights whichever part sounds (frames from rain, storm and night, seed 1).
+
+**▶ storm**
+
+https://github.com/user-attachments/assets/ce899dd3-cab7-42e7-88d6-2221d3b33abf
+
+```sh
+python skills/procwright/scripts/ambience.py gen --preset storm --seed 1 --mp4 ambience-storm-seed1.mp4
+```
+
+**▶ rain**
+
+https://github.com/user-attachments/assets/ed134cc2-c883-4f17-865e-4e300aa1974c
+
+```sh
+python skills/procwright/scripts/ambience.py gen --preset rain --seed 1 --mp4 ambience-rain-seed1.mp4
+```
+
+**▶ night**
+
+https://github.com/user-attachments/assets/05e07330-fcd3-4d38-9a2e-a43b1e24ddff
+
+```sh
+python skills/procwright/scripts/ambience.py gen --preset night --seed 1 --mp4 ambience-night-seed1.mp4
+```
+
+Still frames from rain, storm and night, seed 1: the strip names the part that sounds.
 
 ![ambience](images/ambience.png)
 

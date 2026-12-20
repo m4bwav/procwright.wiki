@@ -14,6 +14,36 @@ Mapping: square is FM with the modulator at twice the carrier (odd harmonics onl
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only opl2`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/13785753-e921-4f53-a461-d23e8d3e273a
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/b25fac0f-75d9-4fd1-82e0-65ba75b92401
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/1a958178-4e71-4288-a1e2-292d9b34dd2c
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/cf813aac-3c85-4f69-96a2-828c35355417
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/54dae621-f765-4418-b2c3-5f1468d96b71
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/527110ce-3aec-448e-82fc-c0a080a15031
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/fb30ff78-90d2-46ec-a64f-5e765cced3a9
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/36e2e4b8-0ec1-4dd9-b557-05c81cbbc88a
 
 See also [PC speaker sounds](Generator-chip-PCSPK), [Genesis chip sounds](Generator-chip-GEN), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

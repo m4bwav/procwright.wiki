@@ -29,4 +29,14 @@ python skills/procwright/scripts/ambience.py gen --preset night --seed 2 --secon
 python skills/procwright/scripts/ambience.py range --preset rain --seeds 30   # 0 seam failures expected
 ```
 
-Layer presets: storm = rain + wind + thunder, night = crickets + soft wind. Players pending upload. See [Weather and night ambience loops](Generator-ambience).
+Layer presets: storm = rain + wind + thunder, night = crickets + soft wind.
+
+**▶ storm, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/ce899dd3-cab7-42e7-88d6-2221d3b33abf
+
+```sh
+python skills/procwright/scripts/ambience.py gen --preset storm --seed 1 --seconds 8 --mp4 storm.mp4
+```
+
+See [Weather and night ambience loops](Generator-ambience).

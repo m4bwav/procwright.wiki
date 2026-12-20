@@ -14,6 +14,36 @@ Differences from `--chip NES` and `--chip GB`: timbre comes from samples, so squ
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only snes`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/c101b92b-896c-49e2-b89a-824d25ba2d3c
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/464248ea-e826-42ae-8107-4bbc91ba7a1f
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/824dc3a9-2102-4b29-b635-34521f525107
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/bda14b31-cdf9-4ba7-9af4-32018de5c578
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/188995b0-d577-44b4-b501-364dce91b4a4
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/85317b47-4499-46cc-a9b5-459fdbac0532
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/fd2541a0-dbda-4279-9de2-1c17ffc66076
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/8baff355-3e59-49ff-b9a0-3b9a3ff0c04d
 
 See also [Game Boy chip sounds](Generator-chip-GB), [NES chip sounds](Generator-chip-NES), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

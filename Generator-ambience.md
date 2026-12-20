@@ -35,6 +35,28 @@ Every run checks itself and prints OK or FAIL. The step from the last sample to 
 
 ## Listen
 
-Players for rain, wind, thunder, crickets, storm and night (seed 1, 8 s) are rendered (files in this wiki's audio/ folder, `ambience-<preset>-seed1.mp4`) and wait for their inline upload.
+**▶ rain, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/ed134cc2-c883-4f17-865e-4e300aa1974c
+
+**▶ wind, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/9eddd754-b68f-4d2b-8bf8-bb3f909493cf
+
+**▶ thunder, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/0c3f350f-2b02-4a0f-8020-fdf133f7195e
+
+**▶ crickets, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/ff85897b-1ae0-45ff-a46a-5c645715ee8c
+
+**▶ storm, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/ce899dd3-cab7-42e7-88d6-2221d3b33abf
+
+**▶ night, seed 1, 8 s**
+
+https://github.com/user-attachments/assets/05e07330-fcd3-4d38-9a2e-a43b1e24ddff
 
 See also [Retro sound effects](Generator-sfx), [Gallery: Sound effects](Gallery-Audio-Sfx), [Recipes: Sound effects](Recipes-Audio-Sfx).

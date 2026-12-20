@@ -14,6 +14,36 @@ Mapping: square, saw and sine all become the timer square, tuned to within 2 cen
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only pcspk`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/4182d0be-7711-4e5a-93d6-666bb700928e
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/6ceff6d2-62d3-4ff0-916d-4f8353763d34
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/a21201a9-a1b4-433e-b08f-86eafc13e095
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/7ea54d52-6b12-4cdd-98de-ae4463ced2f7
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/2031b1a7-52ae-4fbc-b938-9cc271627609
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/31e448bc-1987-4604-8b9c-44ed99363bd7
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/71f0f3ab-db98-46a4-a082-b4d25c3ac7dd
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/0642830c-6964-424a-8e67-e0cd1fc4c573
 
 See also [Apple II speaker sounds](Generator-chip-APPLE2), [Commodore 64 SID chip sounds](Generator-chip-SID), [NES chip sounds](Generator-chip-NES), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

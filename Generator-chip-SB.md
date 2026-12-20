@@ -14,6 +14,36 @@ Mapping: tonal presets use the OPL2 mapping unchanged (the FM part renders byte 
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only sb`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/6e7ea8df-9165-443f-80ec-dfa7103757c4
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/0e5dd9b6-892f-4bc3-8ad2-1cd2b57210f2
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/29448f4f-834e-4e42-9b30-0e3d15dcc3e4
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/84281dda-6dbc-458a-8336-ac02a95698d9
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/1ce57652-6172-4458-b0a9-cc0a9387336a
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/d946d15e-7a5e-4557-8139-846e14436dce
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/78daad4d-97e2-4b8a-9f90-c89078f7357d
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/d761138a-456e-4000-8ab3-4f377f474d61
 
 See also [AdLib OPL2 sounds](Generator-chip-OPL2), [PC speaker sounds](Generator-chip-PCSPK), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

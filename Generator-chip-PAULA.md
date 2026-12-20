@@ -14,6 +14,36 @@ Mapping: tonal presets loop a procedural single cycle (square with the preset's 
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only paula`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/3c2f6752-3fae-4d97-ab72-5a89aa6f7557
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/bdfc7f25-132d-4bc2-bd64-9198c4d357b0
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/90ddcc4d-1166-4415-883e-e3be5db06898
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/23bcb0ab-93d2-45dd-b4d5-59766636851d
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/bf7d21eb-5597-406e-8618-3f3c8dbbd0ec
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/16c5d645-628f-4ce6-b22d-72d3812de5cf
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/666be05c-c3c4-454d-8ec4-8ef2ab5189b6
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/d7173926-3176-44df-b8e1-33b6e684c92c
 
 See also [Sound Blaster sounds](Generator-chip-SB), [SNES sounds](Generator-chip-SNES), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).

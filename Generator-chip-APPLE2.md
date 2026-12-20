@@ -14,6 +14,36 @@ Mapping: each half of a tone lasts 13 + 5 n cycles (n a 16-bit count), so pitch 
 
 ## Listen
 
-Players for jump, coin, laser, explosion, powerup, hit, blip and jingle (seed 1) are rendered (`tools/wiki_gallery.py --only apple2`, files in this wiki's audio/ folder) and wait for their inline upload.
+**▶ jump, seed 1**
+
+https://github.com/user-attachments/assets/1988f13a-7dc6-4cf2-ae93-1eff7057c4c8
+
+**▶ coin, seed 1**
+
+https://github.com/user-attachments/assets/3689bba1-59a5-4385-b335-8c2263d8a389
+
+**▶ laser, seed 1**
+
+https://github.com/user-attachments/assets/aee971dc-2ce2-4a5f-920c-b93f27e0d9d2
+
+**▶ explosion, seed 1**
+
+https://github.com/user-attachments/assets/12374b18-e0fa-4d6d-be7c-0e536bcfb327
+
+**▶ powerup, seed 1**
+
+https://github.com/user-attachments/assets/ce075fba-6454-4caf-8cfb-84f5acef6d28
+
+**▶ hit, seed 1**
+
+https://github.com/user-attachments/assets/e4d95fd4-65bc-44e7-927a-43c5c491c2f7
+
+**▶ blip, seed 1**
+
+https://github.com/user-attachments/assets/e921ebad-e0e1-45c4-9dec-820382fb1583
+
+**▶ jingle, seed 1**
+
+https://github.com/user-attachments/assets/f7334767-b93f-43ff-9907-4b245a3443ad
 
 See also [Commodore 64 SID chip sounds](Generator-chip-SID), [Genesis chip sounds](Generator-chip-GEN), [NES chip sounds](Generator-chip-NES), [Gallery: Chip-era sound](Gallery-Audio-Chips), [Recipes: Chip-era sound](Recipes-Audio-Chips).
