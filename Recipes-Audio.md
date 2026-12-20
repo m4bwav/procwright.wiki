@@ -31,6 +31,7 @@ See [Four-part chord progressions](Generator-chords).
 ```
 python skills/procwright/scripts/pcg.py melody --seed 1
 python skills/procwright/scripts/pcg.py melody --seed 1 --song song.wav   # chords + bass + drums + melody
+python skills/procwright/scripts/pcg.py melody --seed 1 --song song.wav --mid song.mid   # same song as MIDI tracks for a DAW
 ```
 
 **▶ song**

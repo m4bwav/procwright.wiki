@@ -33,6 +33,11 @@ https://github.com/user-attachments/assets/777365c7-242b-45d7-9fd6-5dac3ff7f3c6
 
 Each clip is an MP4 made by `--mp4 PATH` (0.74.0, `avclip.py`): a piano roll with the chord strip on top, bass and drum rows below; the sounding note, chord and hit light up under the playhead.
 
+
+## MIDI export
+
+`--mid PATH` (0.79.0) writes the same notes as a Standard MIDI File type 1 at `--bpm`, for a DAW or musicwright (`mw.py render x.mid`): track 0 holds the tempo and 4/4 meter, then the melody alone, or with `--song` the whole arrangement: a chords pad track, the bass an octave down, one drum track per voice on channel 10 (General MIDI keys) and the melody. `pcg.py melody --seed 1 --song song.wav --mid song.mid`. 480 ticks per quarter note; the same seed gives the same bytes.
+
 ## Checks
 
 `melody_stats` counts strong-beat notes off the chord and out-of-scale notes (both must be 0), and reports whether it ends on the final chord's root, the largest leap, the share of steps (2 semitones or less), where the highest note falls and the span. `--range 200` (0.72.0): 200 distinct melodies, 0 rule breaks, all 200 end on the root, largest leap 7 semitones, step share p50 0.92, peak at p50 0.55, span p50 13 semitones, about 61 notes over 8 bars.
