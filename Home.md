@@ -6,6 +6,8 @@ This wiki covers procwright 0.9.0.
 
 - [Getting started](Getting-Started): install the skill and run `pcg.py` for the first time.
 - [Commands](Commands): every `pcg.py` subcommand with its options, an example and the output it printed.
+- [Command list: pcg.py](Command-List): every command of `pcg.py` 0.106.0 with its options, from the tool's own help.
+- [Command list: planet.py](Command-List-Planet): every command of `planet.py` 0.106.0 with its options, from the tool's own help.
 - [Determinism](Determinism): what "same seed, same output" means here, and how to check it.
 - [Evaluation](Evaluation): connectivity, solvability, expressive range, diversity and contact sheets.
 - [Versions](Versions): what each release added and whether any seeded output moved.

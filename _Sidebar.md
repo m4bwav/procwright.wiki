@@ -12,6 +12,8 @@ Using it
   - [Terrain and nature](Commands-Terrain-and-nature)
   - [Patterns, tiles and space](Commands-Patterns-and-space)
   - [Text and tables](Commands-Text)
+  - [Command list: pcg.py](Command-List)
+  - [Command list: planet.py](Command-List-Planet)
 - [Determinism](Determinism)
 - [Evaluation](Evaluation)
 - [Recipes](Recipes)
